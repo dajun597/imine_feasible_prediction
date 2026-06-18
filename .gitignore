@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# Outputs / generated data
+outputs/
+*.csv
+*.pkl
+*.joblib
+*.npy
+*.npz
+
+# Computational chemistry raw outputs
+aldehyde/
+amine/
+imine/
+
+*.out
+*.log
+*.tmp
+*.chk
+*.fchk
+*.hessian
+*.xtboptok
+xtbrestart
+xtbtopo.mol
+charges
+wbo
+hessian
+vibspectrum
+g98.out
+xtb.out
+xtbopt
+xtbopt.xyz
+struc.xyz
+coord
+coord.original
+crest*
+gfnff*
+
+# OS files
+.DS_Store
+Thumbs.db

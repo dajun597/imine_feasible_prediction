@@ -1,0 +1,2799 @@
+[ZVOWQGICYLDQBW-UHFFFAOYSA-N]
+imine_smiles = "COC(=O)c1ccc(N=Cc2cccnc2Cl)cc1"
+aldehyde_smiles = "O=Cc1cccnc1Cl"
+aldehyde_inchikey = "KHPAGGHFIDLUMB-UHFFFAOYSA-N"
+amine_smiles = "COC(=O)c1ccc(N)cc1"
+amine_inchikey = "LZXXNPOYQCLXRS-UHFFFAOYSA-N"
+
+[UZMCUODYHWIYCD-UHFFFAOYSA-N]
+imine_smiles = "CCN(CC)CCOC(=O)c1ccc(N=Cc2cccnc2Cl)cc1"
+aldehyde_smiles = "O=Cc1cccnc1Cl"
+aldehyde_inchikey = "KHPAGGHFIDLUMB-UHFFFAOYSA-N"
+amine_smiles = "CCN(CC)CCOC(=O)c1ccc(N)cc1"
+amine_inchikey = "MFDFERRIHVXMIY-UHFFFAOYSA-N"
+
+[KWSOFDOHHXULJV-UHFFFAOYSA-N]
+imine_smiles = "CC(C)c1ccc(N=Cc2cccnc2Cl)cc1"
+aldehyde_smiles = "O=Cc1cccnc1Cl"
+aldehyde_inchikey = "KHPAGGHFIDLUMB-UHFFFAOYSA-N"
+amine_smiles = "CC(C)c1ccc(N)cc1"
+amine_inchikey = "LRTFPLFDLJYEKT-UHFFFAOYSA-N"
+
+[QKBKGLXHRWXXGO-UHFFFAOYSA-N]
+imine_smiles = "CC(C)CN=Cc1cccnc1Cl"
+aldehyde_smiles = "O=Cc1cccnc1Cl"
+aldehyde_inchikey = "KHPAGGHFIDLUMB-UHFFFAOYSA-N"
+amine_smiles = "CC(C)CN"
+amine_inchikey = "KDSNLYIMUZNERS-UHFFFAOYSA-N"
+
+[ZCLBWTKTCOEWRD-UHFFFAOYSA-N]
+imine_smiles = "Clc1ncccc1C=NCCN1CCNCC1"
+aldehyde_smiles = "O=Cc1cccnc1Cl"
+aldehyde_inchikey = "KHPAGGHFIDLUMB-UHFFFAOYSA-N"
+amine_smiles = "NCCN1CCNCC1"
+amine_inchikey = "IMUDHTPIFIBORV-UHFFFAOYSA-N"
+
+[IXYLGMHFWFLUJE-UHFFFAOYSA-N]
+imine_smiles = "Clc1ncccc1C=NC(c1ccccc1)c1ccccc1"
+aldehyde_smiles = "O=Cc1cccnc1Cl"
+aldehyde_inchikey = "KHPAGGHFIDLUMB-UHFFFAOYSA-N"
+amine_smiles = "NC(c1ccccc1)c1ccccc1"
+amine_inchikey = "MGHPNCMVUAKAIE-UHFFFAOYSA-N"
+
+[DPNWYXCQRWTSHF-UHFFFAOYSA-N]
+imine_smiles = "COc1cccc(CN=Cc2cccnc2Cl)c1"
+aldehyde_smiles = "O=Cc1cccnc1Cl"
+aldehyde_inchikey = "KHPAGGHFIDLUMB-UHFFFAOYSA-N"
+amine_smiles = "COc1cccc(CN)c1"
+amine_inchikey = "GRRIMVWABNHKBX-UHFFFAOYSA-N"
+
+[SGWAKABTQWKKKD-UHFFFAOYSA-N]
+imine_smiles = "Clc1ncccc1C=Nc1cccc(Br)c1"
+aldehyde_smiles = "O=Cc1cccnc1Cl"
+aldehyde_inchikey = "KHPAGGHFIDLUMB-UHFFFAOYSA-N"
+amine_smiles = "Nc1cccc(Br)c1"
+amine_inchikey = "DHYHYLGCQVVLOQ-UHFFFAOYSA-N"
+
+[YNIMQTNOUDIMPG-UHFFFAOYSA-N]
+imine_smiles = "CC(C)c1cccc(C(C)C)c1N=Cc1cccnc1Cl"
+aldehyde_smiles = "O=Cc1cccnc1Cl"
+aldehyde_inchikey = "KHPAGGHFIDLUMB-UHFFFAOYSA-N"
+amine_smiles = "CC(C)c1cccc(C(C)C)c1N"
+amine_inchikey = "WKBALTUBRZPIPZ-UHFFFAOYSA-N"
+
+[IOYOZXFYSFXZJN-UHFFFAOYSA-N]
+imine_smiles = "CN(C)CCCN=Cc1cccnc1Cl"
+aldehyde_smiles = "O=Cc1cccnc1Cl"
+aldehyde_inchikey = "KHPAGGHFIDLUMB-UHFFFAOYSA-N"
+amine_smiles = "CN(C)CCCN"
+amine_inchikey = "IUNMPGNGSSIWFP-UHFFFAOYSA-N"
+
+[FBORJMDOLRANKC-UHFFFAOYSA-N]
+imine_smiles = "Fc1ccc(N=Cc2cccnc2Cl)cc1F"
+aldehyde_smiles = "O=Cc1cccnc1Cl"
+aldehyde_inchikey = "KHPAGGHFIDLUMB-UHFFFAOYSA-N"
+amine_smiles = "Nc1ccc(F)c(F)c1"
+amine_inchikey = "AXNUZKSSQHTNPZ-UHFFFAOYSA-N"
+
+[WKCNZXHBIDCJEQ-UHFFFAOYSA-N]
+imine_smiles = "CCCCCCCN=Cc1cccnc1Cl"
+aldehyde_smiles = "O=Cc1cccnc1Cl"
+aldehyde_inchikey = "KHPAGGHFIDLUMB-UHFFFAOYSA-N"
+amine_smiles = "CCCCCCCN"
+amine_inchikey = "WJYIASZWHGOTOU-UHFFFAOYSA-N"
+
+[JVNLQJAZZUVWRK-UHFFFAOYSA-N]
+imine_smiles = "Clc1ncccc1C=Nc1cccc(Br)n1"
+aldehyde_smiles = "O=Cc1cccnc1Cl"
+aldehyde_inchikey = "KHPAGGHFIDLUMB-UHFFFAOYSA-N"
+amine_smiles = "Nc1cccc(Br)n1"
+amine_inchikey = "BKLJUYPLUWUEOQ-UHFFFAOYSA-N"
+
+[JIKTVPBLYRJQON-UHFFFAOYSA-N]
+imine_smiles = "CCOC(=O)c1ccc(N=Cc2cccnc2Cl)cc1"
+aldehyde_smiles = "O=Cc1cccnc1Cl"
+aldehyde_inchikey = "KHPAGGHFIDLUMB-UHFFFAOYSA-N"
+amine_smiles = "CCOC(=O)c1ccc(N)cc1"
+amine_inchikey = "BLFLLBZGZJTVJG-UHFFFAOYSA-N"
+
+[JPPOBILBBZLEKX-UHFFFAOYSA-N]
+imine_smiles = "COc1ccc(OC)c(N=Cc2cccnc2Cl)c1"
+aldehyde_smiles = "O=Cc1cccnc1Cl"
+aldehyde_inchikey = "KHPAGGHFIDLUMB-UHFFFAOYSA-N"
+amine_smiles = "COc1ccc(OC)c(N)c1"
+amine_inchikey = "NAZDVUBIEPVUKE-UHFFFAOYSA-N"
+
+[OHYKQAFIFSGQNR-UHFFFAOYSA-N]
+imine_smiles = "N#Cc1ccc(N=Cc2cccnc2Cl)cc1"
+aldehyde_smiles = "O=Cc1cccnc1Cl"
+aldehyde_inchikey = "KHPAGGHFIDLUMB-UHFFFAOYSA-N"
+amine_smiles = "N#Cc1ccc(N)cc1"
+amine_inchikey = "YBAZINRZQSAIAY-UHFFFAOYSA-N"
+
+[CTCMISSOVORYKD-UHFFFAOYSA-N]
+imine_smiles = "Clc1cccc(Cl)c1N=Cc1cccnc1Cl"
+aldehyde_smiles = "O=Cc1cccnc1Cl"
+aldehyde_inchikey = "KHPAGGHFIDLUMB-UHFFFAOYSA-N"
+amine_smiles = "Nc1c(Cl)cccc1Cl"
+amine_inchikey = "JDMFXJULNGEPOI-UHFFFAOYSA-N"
+
+[FASWMURIWQDSTB-UHFFFAOYSA-N]
+imine_smiles = "Cc1cc(N=Cc2cccnc2Cl)n(C)n1"
+aldehyde_smiles = "O=Cc1cccnc1Cl"
+aldehyde_inchikey = "KHPAGGHFIDLUMB-UHFFFAOYSA-N"
+amine_smiles = "Cc1cc(N)n(C)n1"
+amine_inchikey = "ZFDGMMZLXSFNFU-UHFFFAOYSA-N"
+
+[ZDKSZFONBAXQCK-UHFFFAOYSA-N]
+imine_smiles = "CCOC(=O)c1c(C)csc1N=Cc1cccnc1Cl"
+aldehyde_smiles = "O=Cc1cccnc1Cl"
+aldehyde_inchikey = "KHPAGGHFIDLUMB-UHFFFAOYSA-N"
+amine_smiles = "CCOC(=O)c1c(C)csc1N"
+amine_inchikey = "ILYCZKOBLRJJSW-UHFFFAOYSA-N"
+
+[MLJLYZLATWBOGT-UHFFFAOYSA-N]
+imine_smiles = "Clc1ncccc1C=NCc1ccccc1"
+aldehyde_smiles = "O=Cc1cccnc1Cl"
+aldehyde_inchikey = "KHPAGGHFIDLUMB-UHFFFAOYSA-N"
+amine_smiles = "NCc1ccccc1"
+amine_inchikey = "WGQKYBSKWIADBV-UHFFFAOYSA-N"
+
+[QNCNYUXTFBTOTP-UHFFFAOYSA-N]
+imine_smiles = "COC(=O)c1ccc(N=Cc2c(O)cc(O)cc2O)cc1"
+aldehyde_smiles = "O=Cc1c(O)cc(O)cc1O"
+aldehyde_inchikey = "BTQAJGSMXCDDAJ-UHFFFAOYSA-N"
+amine_smiles = "COC(=O)c1ccc(N)cc1"
+amine_inchikey = "LZXXNPOYQCLXRS-UHFFFAOYSA-N"
+
+[XZUQUBLSLGFSAE-UHFFFAOYSA-N]
+imine_smiles = "CCN(CC)CCOC(=O)c1ccc(N=Cc2c(O)cc(O)cc2O)cc1"
+aldehyde_smiles = "O=Cc1c(O)cc(O)cc1O"
+aldehyde_inchikey = "BTQAJGSMXCDDAJ-UHFFFAOYSA-N"
+amine_smiles = "CCN(CC)CCOC(=O)c1ccc(N)cc1"
+amine_inchikey = "MFDFERRIHVXMIY-UHFFFAOYSA-N"
+
+[DKTLCHWONHWPHP-UHFFFAOYSA-N]
+imine_smiles = "CC(C)c1ccc(N=Cc2c(O)cc(O)cc2O)cc1"
+aldehyde_smiles = "O=Cc1c(O)cc(O)cc1O"
+aldehyde_inchikey = "BTQAJGSMXCDDAJ-UHFFFAOYSA-N"
+amine_smiles = "CC(C)c1ccc(N)cc1"
+amine_inchikey = "LRTFPLFDLJYEKT-UHFFFAOYSA-N"
+
+[WYDSLMHNODFXGI-UHFFFAOYSA-N]
+imine_smiles = "CC(C)CN=Cc1c(O)cc(O)cc1O"
+aldehyde_smiles = "O=Cc1c(O)cc(O)cc1O"
+aldehyde_inchikey = "BTQAJGSMXCDDAJ-UHFFFAOYSA-N"
+amine_smiles = "CC(C)CN"
+amine_inchikey = "KDSNLYIMUZNERS-UHFFFAOYSA-N"
+
+[ZMMADQUDRFYVJV-UHFFFAOYSA-N]
+imine_smiles = "Oc1cc(O)c(C=NCCN2CCNCC2)c(O)c1"
+aldehyde_smiles = "O=Cc1c(O)cc(O)cc1O"
+aldehyde_inchikey = "BTQAJGSMXCDDAJ-UHFFFAOYSA-N"
+amine_smiles = "NCCN1CCNCC1"
+amine_inchikey = "IMUDHTPIFIBORV-UHFFFAOYSA-N"
+
+[DXJOBKWWXVXXAP-UHFFFAOYSA-N]
+imine_smiles = "Oc1cc(O)c(C=NC(c2ccccc2)c2ccccc2)c(O)c1"
+aldehyde_smiles = "O=Cc1c(O)cc(O)cc1O"
+aldehyde_inchikey = "BTQAJGSMXCDDAJ-UHFFFAOYSA-N"
+amine_smiles = "NC(c1ccccc1)c1ccccc1"
+amine_inchikey = "MGHPNCMVUAKAIE-UHFFFAOYSA-N"
+
+[JFPZWQAKLGVYJJ-UHFFFAOYSA-N]
+imine_smiles = "COc1cccc(CN=Cc2c(O)cc(O)cc2O)c1"
+aldehyde_smiles = "O=Cc1c(O)cc(O)cc1O"
+aldehyde_inchikey = "BTQAJGSMXCDDAJ-UHFFFAOYSA-N"
+amine_smiles = "COc1cccc(CN)c1"
+amine_inchikey = "GRRIMVWABNHKBX-UHFFFAOYSA-N"
+
+[PXOQGYWAVFZHIS-UHFFFAOYSA-N]
+imine_smiles = "Oc1cc(O)c(C=Nc2cccc(Br)c2)c(O)c1"
+aldehyde_smiles = "O=Cc1c(O)cc(O)cc1O"
+aldehyde_inchikey = "BTQAJGSMXCDDAJ-UHFFFAOYSA-N"
+amine_smiles = "Nc1cccc(Br)c1"
+amine_inchikey = "DHYHYLGCQVVLOQ-UHFFFAOYSA-N"
+
+[RNYMJUUIGGXKCO-UHFFFAOYSA-N]
+imine_smiles = "CC(C)c1cccc(C(C)C)c1N=Cc1c(O)cc(O)cc1O"
+aldehyde_smiles = "O=Cc1c(O)cc(O)cc1O"
+aldehyde_inchikey = "BTQAJGSMXCDDAJ-UHFFFAOYSA-N"
+amine_smiles = "CC(C)c1cccc(C(C)C)c1N"
+amine_inchikey = "WKBALTUBRZPIPZ-UHFFFAOYSA-N"
+
+[JFEUBCJTYUQEEW-UHFFFAOYSA-N]
+imine_smiles = "CN(C)CCCN=Cc1c(O)cc(O)cc1O"
+aldehyde_smiles = "O=Cc1c(O)cc(O)cc1O"
+aldehyde_inchikey = "BTQAJGSMXCDDAJ-UHFFFAOYSA-N"
+amine_smiles = "CN(C)CCCN"
+amine_inchikey = "IUNMPGNGSSIWFP-UHFFFAOYSA-N"
+
+[FPRRJPYERGNCAR-UHFFFAOYSA-N]
+imine_smiles = "Oc1cc(O)c(C=Nc2ccc(F)c(F)c2)c(O)c1"
+aldehyde_smiles = "O=Cc1c(O)cc(O)cc1O"
+aldehyde_inchikey = "BTQAJGSMXCDDAJ-UHFFFAOYSA-N"
+amine_smiles = "Nc1ccc(F)c(F)c1"
+amine_inchikey = "AXNUZKSSQHTNPZ-UHFFFAOYSA-N"
+
+[PBJYLULLBPXIGH-UHFFFAOYSA-N]
+imine_smiles = "CCCCCCCN=Cc1c(O)cc(O)cc1O"
+aldehyde_smiles = "O=Cc1c(O)cc(O)cc1O"
+aldehyde_inchikey = "BTQAJGSMXCDDAJ-UHFFFAOYSA-N"
+amine_smiles = "CCCCCCCN"
+amine_inchikey = "WJYIASZWHGOTOU-UHFFFAOYSA-N"
+
+[LCMJGPWTOZBKMD-UHFFFAOYSA-N]
+imine_smiles = "Oc1cc(O)c(C=Nc2cccc(Br)n2)c(O)c1"
+aldehyde_smiles = "O=Cc1c(O)cc(O)cc1O"
+aldehyde_inchikey = "BTQAJGSMXCDDAJ-UHFFFAOYSA-N"
+amine_smiles = "Nc1cccc(Br)n1"
+amine_inchikey = "BKLJUYPLUWUEOQ-UHFFFAOYSA-N"
+
+[CHMHGHJCGGEJKI-UHFFFAOYSA-N]
+imine_smiles = "CCOC(=O)c1ccc(N=Cc2c(O)cc(O)cc2O)cc1"
+aldehyde_smiles = "O=Cc1c(O)cc(O)cc1O"
+aldehyde_inchikey = "BTQAJGSMXCDDAJ-UHFFFAOYSA-N"
+amine_smiles = "CCOC(=O)c1ccc(N)cc1"
+amine_inchikey = "BLFLLBZGZJTVJG-UHFFFAOYSA-N"
+
+[RHALBTHBJQITSP-UHFFFAOYSA-N]
+imine_smiles = "COc1ccc(OC)c(N=Cc2c(O)cc(O)cc2O)c1"
+aldehyde_smiles = "O=Cc1c(O)cc(O)cc1O"
+aldehyde_inchikey = "BTQAJGSMXCDDAJ-UHFFFAOYSA-N"
+amine_smiles = "COc1ccc(OC)c(N)c1"
+amine_inchikey = "NAZDVUBIEPVUKE-UHFFFAOYSA-N"
+
+[BQRMYXDAXLFMBY-UHFFFAOYSA-N]
+imine_smiles = "N#Cc1ccc(N=Cc2c(O)cc(O)cc2O)cc1"
+aldehyde_smiles = "O=Cc1c(O)cc(O)cc1O"
+aldehyde_inchikey = "BTQAJGSMXCDDAJ-UHFFFAOYSA-N"
+amine_smiles = "N#Cc1ccc(N)cc1"
+amine_inchikey = "YBAZINRZQSAIAY-UHFFFAOYSA-N"
+
+[BMNQNZVJULABKH-UHFFFAOYSA-N]
+imine_smiles = "Oc1cc(O)c(C=Nc2c(Cl)cccc2Cl)c(O)c1"
+aldehyde_smiles = "O=Cc1c(O)cc(O)cc1O"
+aldehyde_inchikey = "BTQAJGSMXCDDAJ-UHFFFAOYSA-N"
+amine_smiles = "Nc1c(Cl)cccc1Cl"
+amine_inchikey = "JDMFXJULNGEPOI-UHFFFAOYSA-N"
+
+[GOEJJUOEKYOYJJ-UHFFFAOYSA-N]
+imine_smiles = "Cc1cc(N=Cc2c(O)cc(O)cc2O)n(C)n1"
+aldehyde_smiles = "O=Cc1c(O)cc(O)cc1O"
+aldehyde_inchikey = "BTQAJGSMXCDDAJ-UHFFFAOYSA-N"
+amine_smiles = "Cc1cc(N)n(C)n1"
+amine_inchikey = "ZFDGMMZLXSFNFU-UHFFFAOYSA-N"
+
+[CODJROJQSPEZIV-UHFFFAOYSA-N]
+imine_smiles = "CCOC(=O)c1c(C)csc1N=Cc1c(O)cc(O)cc1O"
+aldehyde_smiles = "O=Cc1c(O)cc(O)cc1O"
+aldehyde_inchikey = "BTQAJGSMXCDDAJ-UHFFFAOYSA-N"
+amine_smiles = "CCOC(=O)c1c(C)csc1N"
+amine_inchikey = "ILYCZKOBLRJJSW-UHFFFAOYSA-N"
+
+[GEJZIIVOXOPJMN-UHFFFAOYSA-N]
+imine_smiles = "Oc1cc(O)c(C=NCc2ccccc2)c(O)c1"
+aldehyde_smiles = "O=Cc1c(O)cc(O)cc1O"
+aldehyde_inchikey = "BTQAJGSMXCDDAJ-UHFFFAOYSA-N"
+amine_smiles = "NCc1ccccc1"
+amine_inchikey = "WGQKYBSKWIADBV-UHFFFAOYSA-N"
+
+[UQMJEHHDHWTPDH-UHFFFAOYSA-N]
+imine_smiles = "CCN(CC)c1ccc(C=Nc2ccc(C(=O)OC)cc2)c(O)c1"
+aldehyde_smiles = "CCN(CC)c1ccc(C=O)c(O)c1"
+aldehyde_inchikey = "XFVZSRRZZNLWBW-UHFFFAOYSA-N"
+amine_smiles = "COC(=O)c1ccc(N)cc1"
+amine_inchikey = "LZXXNPOYQCLXRS-UHFFFAOYSA-N"
+
+[HGZFKRPIHWYRGS-UHFFFAOYSA-N]
+imine_smiles = "CCN(CC)CCOC(=O)c1ccc(N=Cc2ccc(N(CC)CC)cc2O)cc1"
+aldehyde_smiles = "CCN(CC)c1ccc(C=O)c(O)c1"
+aldehyde_inchikey = "XFVZSRRZZNLWBW-UHFFFAOYSA-N"
+amine_smiles = "CCN(CC)CCOC(=O)c1ccc(N)cc1"
+amine_inchikey = "MFDFERRIHVXMIY-UHFFFAOYSA-N"
+
+[PJLQBVNPHGRVCU-UHFFFAOYSA-N]
+imine_smiles = "CCN(CC)c1ccc(C=Nc2ccc(C(C)C)cc2)c(O)c1"
+aldehyde_smiles = "CCN(CC)c1ccc(C=O)c(O)c1"
+aldehyde_inchikey = "XFVZSRRZZNLWBW-UHFFFAOYSA-N"
+amine_smiles = "CC(C)c1ccc(N)cc1"
+amine_inchikey = "LRTFPLFDLJYEKT-UHFFFAOYSA-N"
+
+[CNKBQLONZYORPU-UHFFFAOYSA-N]
+imine_smiles = "CCN(CC)c1ccc(C=NCC(C)C)c(O)c1"
+aldehyde_smiles = "CCN(CC)c1ccc(C=O)c(O)c1"
+aldehyde_inchikey = "XFVZSRRZZNLWBW-UHFFFAOYSA-N"
+amine_smiles = "CC(C)CN"
+amine_inchikey = "KDSNLYIMUZNERS-UHFFFAOYSA-N"
+
+[CMPZIUSEFIZGQZ-UHFFFAOYSA-N]
+imine_smiles = "CCN(CC)c1ccc(C=NCCN2CCNCC2)c(O)c1"
+aldehyde_smiles = "CCN(CC)c1ccc(C=O)c(O)c1"
+aldehyde_inchikey = "XFVZSRRZZNLWBW-UHFFFAOYSA-N"
+amine_smiles = "NCCN1CCNCC1"
+amine_inchikey = "IMUDHTPIFIBORV-UHFFFAOYSA-N"
+
+[LLJJTYJMCAXNGK-UHFFFAOYSA-N]
+imine_smiles = "CCN(CC)c1ccc(C=NC(c2ccccc2)c2ccccc2)c(O)c1"
+aldehyde_smiles = "CCN(CC)c1ccc(C=O)c(O)c1"
+aldehyde_inchikey = "XFVZSRRZZNLWBW-UHFFFAOYSA-N"
+amine_smiles = "NC(c1ccccc1)c1ccccc1"
+amine_inchikey = "MGHPNCMVUAKAIE-UHFFFAOYSA-N"
+
+[WUJODNWOQRVZSI-UHFFFAOYSA-N]
+imine_smiles = "CCN(CC)c1ccc(C=NCc2cccc(OC)c2)c(O)c1"
+aldehyde_smiles = "CCN(CC)c1ccc(C=O)c(O)c1"
+aldehyde_inchikey = "XFVZSRRZZNLWBW-UHFFFAOYSA-N"
+amine_smiles = "COc1cccc(CN)c1"
+amine_inchikey = "GRRIMVWABNHKBX-UHFFFAOYSA-N"
+
+[WWVXMTJLRFAZPX-UHFFFAOYSA-N]
+imine_smiles = "CCN(CC)c1ccc(C=Nc2cccc(Br)c2)c(O)c1"
+aldehyde_smiles = "CCN(CC)c1ccc(C=O)c(O)c1"
+aldehyde_inchikey = "XFVZSRRZZNLWBW-UHFFFAOYSA-N"
+amine_smiles = "Nc1cccc(Br)c1"
+amine_inchikey = "DHYHYLGCQVVLOQ-UHFFFAOYSA-N"
+
+[NYBWTFVGJZOJFX-UHFFFAOYSA-N]
+imine_smiles = "CCN(CC)c1ccc(C=Nc2c(C(C)C)cccc2C(C)C)c(O)c1"
+aldehyde_smiles = "CCN(CC)c1ccc(C=O)c(O)c1"
+aldehyde_inchikey = "XFVZSRRZZNLWBW-UHFFFAOYSA-N"
+amine_smiles = "CC(C)c1cccc(C(C)C)c1N"
+amine_inchikey = "WKBALTUBRZPIPZ-UHFFFAOYSA-N"
+
+[GSZBRKVBZWAPJW-UHFFFAOYSA-N]
+imine_smiles = "CCN(CC)c1ccc(C=NCCCN(C)C)c(O)c1"
+aldehyde_smiles = "CCN(CC)c1ccc(C=O)c(O)c1"
+aldehyde_inchikey = "XFVZSRRZZNLWBW-UHFFFAOYSA-N"
+amine_smiles = "CN(C)CCCN"
+amine_inchikey = "IUNMPGNGSSIWFP-UHFFFAOYSA-N"
+
+[UXMKDPKEALBICT-UHFFFAOYSA-N]
+imine_smiles = "CCN(CC)c1ccc(C=Nc2ccc(F)c(F)c2)c(O)c1"
+aldehyde_smiles = "CCN(CC)c1ccc(C=O)c(O)c1"
+aldehyde_inchikey = "XFVZSRRZZNLWBW-UHFFFAOYSA-N"
+amine_smiles = "Nc1ccc(F)c(F)c1"
+amine_inchikey = "AXNUZKSSQHTNPZ-UHFFFAOYSA-N"
+
+[KRMTXHIPDAVJQK-UHFFFAOYSA-N]
+imine_smiles = "CCCCCCCN=Cc1ccc(N(CC)CC)cc1O"
+aldehyde_smiles = "CCN(CC)c1ccc(C=O)c(O)c1"
+aldehyde_inchikey = "XFVZSRRZZNLWBW-UHFFFAOYSA-N"
+amine_smiles = "CCCCCCCN"
+amine_inchikey = "WJYIASZWHGOTOU-UHFFFAOYSA-N"
+
+[QJJNGTPQWHPDGL-UHFFFAOYSA-N]
+imine_smiles = "CCN(CC)c1ccc(C=Nc2cccc(Br)n2)c(O)c1"
+aldehyde_smiles = "CCN(CC)c1ccc(C=O)c(O)c1"
+aldehyde_inchikey = "XFVZSRRZZNLWBW-UHFFFAOYSA-N"
+amine_smiles = "Nc1cccc(Br)n1"
+amine_inchikey = "BKLJUYPLUWUEOQ-UHFFFAOYSA-N"
+
+[WRBLWMIBQCVEIL-UHFFFAOYSA-N]
+imine_smiles = "CCOC(=O)c1ccc(N=Cc2ccc(N(CC)CC)cc2O)cc1"
+aldehyde_smiles = "CCN(CC)c1ccc(C=O)c(O)c1"
+aldehyde_inchikey = "XFVZSRRZZNLWBW-UHFFFAOYSA-N"
+amine_smiles = "CCOC(=O)c1ccc(N)cc1"
+amine_inchikey = "BLFLLBZGZJTVJG-UHFFFAOYSA-N"
+
+[MONRJKQCVFQHPE-UHFFFAOYSA-N]
+imine_smiles = "CCN(CC)c1ccc(C=Nc2cc(OC)ccc2OC)c(O)c1"
+aldehyde_smiles = "CCN(CC)c1ccc(C=O)c(O)c1"
+aldehyde_inchikey = "XFVZSRRZZNLWBW-UHFFFAOYSA-N"
+amine_smiles = "COc1ccc(OC)c(N)c1"
+amine_inchikey = "NAZDVUBIEPVUKE-UHFFFAOYSA-N"
+
+[PPBBWBWEKMLMHL-UHFFFAOYSA-N]
+imine_smiles = "CCN(CC)c1ccc(C=Nc2ccc(C#N)cc2)c(O)c1"
+aldehyde_smiles = "CCN(CC)c1ccc(C=O)c(O)c1"
+aldehyde_inchikey = "XFVZSRRZZNLWBW-UHFFFAOYSA-N"
+amine_smiles = "N#Cc1ccc(N)cc1"
+amine_inchikey = "YBAZINRZQSAIAY-UHFFFAOYSA-N"
+
+[VFIXACPOTVOALE-UHFFFAOYSA-N]
+imine_smiles = "CCN(CC)c1ccc(C=Nc2c(Cl)cccc2Cl)c(O)c1"
+aldehyde_smiles = "CCN(CC)c1ccc(C=O)c(O)c1"
+aldehyde_inchikey = "XFVZSRRZZNLWBW-UHFFFAOYSA-N"
+amine_smiles = "Nc1c(Cl)cccc1Cl"
+amine_inchikey = "JDMFXJULNGEPOI-UHFFFAOYSA-N"
+
+[HEALIGAKSAEJEI-UHFFFAOYSA-N]
+imine_smiles = "CCN(CC)c1ccc(C=Nc2cc(C)nn2C)c(O)c1"
+aldehyde_smiles = "CCN(CC)c1ccc(C=O)c(O)c1"
+aldehyde_inchikey = "XFVZSRRZZNLWBW-UHFFFAOYSA-N"
+amine_smiles = "Cc1cc(N)n(C)n1"
+amine_inchikey = "ZFDGMMZLXSFNFU-UHFFFAOYSA-N"
+
+[GDIVAWAWDXNGHC-UHFFFAOYSA-N]
+imine_smiles = "CCOC(=O)c1c(C)csc1N=Cc1ccc(N(CC)CC)cc1O"
+aldehyde_smiles = "CCN(CC)c1ccc(C=O)c(O)c1"
+aldehyde_inchikey = "XFVZSRRZZNLWBW-UHFFFAOYSA-N"
+amine_smiles = "CCOC(=O)c1c(C)csc1N"
+amine_inchikey = "ILYCZKOBLRJJSW-UHFFFAOYSA-N"
+
+[ZOTIHUBKRCGAPC-UHFFFAOYSA-N]
+imine_smiles = "CCN(CC)c1ccc(C=NCc2ccccc2)c(O)c1"
+aldehyde_smiles = "CCN(CC)c1ccc(C=O)c(O)c1"
+aldehyde_inchikey = "XFVZSRRZZNLWBW-UHFFFAOYSA-N"
+amine_smiles = "NCc1ccccc1"
+amine_inchikey = "WGQKYBSKWIADBV-UHFFFAOYSA-N"
+
+[BGEDINXVAZFFKY-UHFFFAOYSA-N]
+imine_smiles = "COC(=O)c1ccc(N=Cc2ccco2)cc1"
+aldehyde_smiles = "O=Cc1ccco1"
+aldehyde_inchikey = "HYBBIBNJHNGZAN-UHFFFAOYSA-N"
+amine_smiles = "COC(=O)c1ccc(N)cc1"
+amine_inchikey = "LZXXNPOYQCLXRS-UHFFFAOYSA-N"
+
+[PUCRJXIPIYQHDH-UHFFFAOYSA-N]
+imine_smiles = "CCN(CC)CCOC(=O)c1ccc(N=Cc2ccco2)cc1"
+aldehyde_smiles = "O=Cc1ccco1"
+aldehyde_inchikey = "HYBBIBNJHNGZAN-UHFFFAOYSA-N"
+amine_smiles = "CCN(CC)CCOC(=O)c1ccc(N)cc1"
+amine_inchikey = "MFDFERRIHVXMIY-UHFFFAOYSA-N"
+
+[NIBLKEHSOQUEKF-UHFFFAOYSA-N]
+imine_smiles = "CC(C)c1ccc(N=Cc2ccco2)cc1"
+aldehyde_smiles = "O=Cc1ccco1"
+aldehyde_inchikey = "HYBBIBNJHNGZAN-UHFFFAOYSA-N"
+amine_smiles = "CC(C)c1ccc(N)cc1"
+amine_inchikey = "LRTFPLFDLJYEKT-UHFFFAOYSA-N"
+
+[VPYYBUQTJFKWHQ-UHFFFAOYSA-N]
+imine_smiles = "CC(C)CN=Cc1ccco1"
+aldehyde_smiles = "O=Cc1ccco1"
+aldehyde_inchikey = "HYBBIBNJHNGZAN-UHFFFAOYSA-N"
+amine_smiles = "CC(C)CN"
+amine_inchikey = "KDSNLYIMUZNERS-UHFFFAOYSA-N"
+
+[JUSAXLGUCUUKGG-UHFFFAOYSA-N]
+imine_smiles = "C(=NCCN1CCNCC1)c1ccco1"
+aldehyde_smiles = "O=Cc1ccco1"
+aldehyde_inchikey = "HYBBIBNJHNGZAN-UHFFFAOYSA-N"
+amine_smiles = "NCCN1CCNCC1"
+amine_inchikey = "IMUDHTPIFIBORV-UHFFFAOYSA-N"
+
+[NUDJAGRGKRKASN-UHFFFAOYSA-N]
+imine_smiles = "C(=NC(c1ccccc1)c1ccccc1)c1ccco1"
+aldehyde_smiles = "O=Cc1ccco1"
+aldehyde_inchikey = "HYBBIBNJHNGZAN-UHFFFAOYSA-N"
+amine_smiles = "NC(c1ccccc1)c1ccccc1"
+amine_inchikey = "MGHPNCMVUAKAIE-UHFFFAOYSA-N"
+
+[BETLJTCIDCYDLR-UHFFFAOYSA-N]
+imine_smiles = "COc1cccc(CN=Cc2ccco2)c1"
+aldehyde_smiles = "O=Cc1ccco1"
+aldehyde_inchikey = "HYBBIBNJHNGZAN-UHFFFAOYSA-N"
+amine_smiles = "COc1cccc(CN)c1"
+amine_inchikey = "GRRIMVWABNHKBX-UHFFFAOYSA-N"
+
+[OUDKZRKXUYDDKI-UHFFFAOYSA-N]
+imine_smiles = "Brc1cccc(N=Cc2ccco2)c1"
+aldehyde_smiles = "O=Cc1ccco1"
+aldehyde_inchikey = "HYBBIBNJHNGZAN-UHFFFAOYSA-N"
+amine_smiles = "Nc1cccc(Br)c1"
+amine_inchikey = "DHYHYLGCQVVLOQ-UHFFFAOYSA-N"
+
+[FHPBQVHTSGGPAB-UHFFFAOYSA-N]
+imine_smiles = "CC(C)c1cccc(C(C)C)c1N=Cc1ccco1"
+aldehyde_smiles = "O=Cc1ccco1"
+aldehyde_inchikey = "HYBBIBNJHNGZAN-UHFFFAOYSA-N"
+amine_smiles = "CC(C)c1cccc(C(C)C)c1N"
+amine_inchikey = "WKBALTUBRZPIPZ-UHFFFAOYSA-N"
+
+[JSLDNPXNRFVVDQ-UHFFFAOYSA-N]
+imine_smiles = "CN(C)CCCN=Cc1ccco1"
+aldehyde_smiles = "O=Cc1ccco1"
+aldehyde_inchikey = "HYBBIBNJHNGZAN-UHFFFAOYSA-N"
+amine_smiles = "CN(C)CCCN"
+amine_inchikey = "IUNMPGNGSSIWFP-UHFFFAOYSA-N"
+
+[HAZSUNNEVUXXIJ-UHFFFAOYSA-N]
+imine_smiles = "Fc1ccc(N=Cc2ccco2)cc1F"
+aldehyde_smiles = "O=Cc1ccco1"
+aldehyde_inchikey = "HYBBIBNJHNGZAN-UHFFFAOYSA-N"
+amine_smiles = "Nc1ccc(F)c(F)c1"
+amine_inchikey = "AXNUZKSSQHTNPZ-UHFFFAOYSA-N"
+
+[URBKZCYRJDXSDM-UHFFFAOYSA-N]
+imine_smiles = "CCCCCCCN=Cc1ccco1"
+aldehyde_smiles = "O=Cc1ccco1"
+aldehyde_inchikey = "HYBBIBNJHNGZAN-UHFFFAOYSA-N"
+amine_smiles = "CCCCCCCN"
+amine_inchikey = "WJYIASZWHGOTOU-UHFFFAOYSA-N"
+
+[ZOPFCQCAROFNHA-UHFFFAOYSA-N]
+imine_smiles = "Brc1cccc(N=Cc2ccco2)n1"
+aldehyde_smiles = "O=Cc1ccco1"
+aldehyde_inchikey = "HYBBIBNJHNGZAN-UHFFFAOYSA-N"
+amine_smiles = "Nc1cccc(Br)n1"
+amine_inchikey = "BKLJUYPLUWUEOQ-UHFFFAOYSA-N"
+
+[ZNZCNBBSFAMRQB-UHFFFAOYSA-N]
+imine_smiles = "CCOC(=O)c1ccc(N=Cc2ccco2)cc1"
+aldehyde_smiles = "O=Cc1ccco1"
+aldehyde_inchikey = "HYBBIBNJHNGZAN-UHFFFAOYSA-N"
+amine_smiles = "CCOC(=O)c1ccc(N)cc1"
+amine_inchikey = "BLFLLBZGZJTVJG-UHFFFAOYSA-N"
+
+[SCPRDVNDNDOFEG-UHFFFAOYSA-N]
+imine_smiles = "COc1ccc(OC)c(N=Cc2ccco2)c1"
+aldehyde_smiles = "O=Cc1ccco1"
+aldehyde_inchikey = "HYBBIBNJHNGZAN-UHFFFAOYSA-N"
+amine_smiles = "COc1ccc(OC)c(N)c1"
+amine_inchikey = "NAZDVUBIEPVUKE-UHFFFAOYSA-N"
+
+[BXOUMJJCNMQXAU-UHFFFAOYSA-N]
+imine_smiles = "N#Cc1ccc(N=Cc2ccco2)cc1"
+aldehyde_smiles = "O=Cc1ccco1"
+aldehyde_inchikey = "HYBBIBNJHNGZAN-UHFFFAOYSA-N"
+amine_smiles = "N#Cc1ccc(N)cc1"
+amine_inchikey = "YBAZINRZQSAIAY-UHFFFAOYSA-N"
+
+[QNABIUZEAUVGSY-UHFFFAOYSA-N]
+imine_smiles = "Clc1cccc(Cl)c1N=Cc1ccco1"
+aldehyde_smiles = "O=Cc1ccco1"
+aldehyde_inchikey = "HYBBIBNJHNGZAN-UHFFFAOYSA-N"
+amine_smiles = "Nc1c(Cl)cccc1Cl"
+amine_inchikey = "JDMFXJULNGEPOI-UHFFFAOYSA-N"
+
+[CACIZZSROKIWJY-UHFFFAOYSA-N]
+imine_smiles = "Cc1cc(N=Cc2ccco2)n(C)n1"
+aldehyde_smiles = "O=Cc1ccco1"
+aldehyde_inchikey = "HYBBIBNJHNGZAN-UHFFFAOYSA-N"
+amine_smiles = "Cc1cc(N)n(C)n1"
+amine_inchikey = "ZFDGMMZLXSFNFU-UHFFFAOYSA-N"
+
+[KWOHIFGPLVULEV-UHFFFAOYSA-N]
+imine_smiles = "CCOC(=O)c1c(C)csc1N=Cc1ccco1"
+aldehyde_smiles = "O=Cc1ccco1"
+aldehyde_inchikey = "HYBBIBNJHNGZAN-UHFFFAOYSA-N"
+amine_smiles = "CCOC(=O)c1c(C)csc1N"
+amine_inchikey = "ILYCZKOBLRJJSW-UHFFFAOYSA-N"
+
+[HIQCRUMEJZHNBX-UHFFFAOYSA-N]
+imine_smiles = "C(=NCc1ccccc1)c1ccco1"
+aldehyde_smiles = "O=Cc1ccco1"
+aldehyde_inchikey = "HYBBIBNJHNGZAN-UHFFFAOYSA-N"
+amine_smiles = "NCc1ccccc1"
+amine_inchikey = "WGQKYBSKWIADBV-UHFFFAOYSA-N"
+
+[BASLJLFFLLVKRQ-UHFFFAOYSA-N]
+imine_smiles = "COC(=O)c1ccc(N=Cc2c3ccccc3cc3ccccc23)cc1"
+aldehyde_smiles = "O=Cc1c2ccccc2cc2ccccc12"
+aldehyde_inchikey = "YMNKUHIVVMFOFO-UHFFFAOYSA-N"
+amine_smiles = "COC(=O)c1ccc(N)cc1"
+amine_inchikey = "LZXXNPOYQCLXRS-UHFFFAOYSA-N"
+
+[LUXVNDIBZZOFGO-UHFFFAOYSA-N]
+imine_smiles = "CCN(CC)CCOC(=O)c1ccc(N=Cc2c3ccccc3cc3ccccc23)cc1"
+aldehyde_smiles = "O=Cc1c2ccccc2cc2ccccc12"
+aldehyde_inchikey = "YMNKUHIVVMFOFO-UHFFFAOYSA-N"
+amine_smiles = "CCN(CC)CCOC(=O)c1ccc(N)cc1"
+amine_inchikey = "MFDFERRIHVXMIY-UHFFFAOYSA-N"
+
+[NQEWECCFCYNMJX-UHFFFAOYSA-N]
+imine_smiles = "CC(C)c1ccc(N=Cc2c3ccccc3cc3ccccc23)cc1"
+aldehyde_smiles = "O=Cc1c2ccccc2cc2ccccc12"
+aldehyde_inchikey = "YMNKUHIVVMFOFO-UHFFFAOYSA-N"
+amine_smiles = "CC(C)c1ccc(N)cc1"
+amine_inchikey = "LRTFPLFDLJYEKT-UHFFFAOYSA-N"
+
+[YYMHBSAZYRNFFZ-UHFFFAOYSA-N]
+imine_smiles = "CC(C)CN=Cc1c2ccccc2cc2ccccc12"
+aldehyde_smiles = "O=Cc1c2ccccc2cc2ccccc12"
+aldehyde_inchikey = "YMNKUHIVVMFOFO-UHFFFAOYSA-N"
+amine_smiles = "CC(C)CN"
+amine_inchikey = "KDSNLYIMUZNERS-UHFFFAOYSA-N"
+
+[XVAOEDMSUKKJAQ-UHFFFAOYSA-N]
+imine_smiles = "C(=NCCN1CCNCC1)c1c2ccccc2cc2ccccc12"
+aldehyde_smiles = "O=Cc1c2ccccc2cc2ccccc12"
+aldehyde_inchikey = "YMNKUHIVVMFOFO-UHFFFAOYSA-N"
+amine_smiles = "NCCN1CCNCC1"
+amine_inchikey = "IMUDHTPIFIBORV-UHFFFAOYSA-N"
+
+[HIYDZZNUIULVKW-UHFFFAOYSA-N]
+imine_smiles = "C(=NC(c1ccccc1)c1ccccc1)c1c2ccccc2cc2ccccc12"
+aldehyde_smiles = "O=Cc1c2ccccc2cc2ccccc12"
+aldehyde_inchikey = "YMNKUHIVVMFOFO-UHFFFAOYSA-N"
+amine_smiles = "NC(c1ccccc1)c1ccccc1"
+amine_inchikey = "MGHPNCMVUAKAIE-UHFFFAOYSA-N"
+
+[WHXQSCNXEDRCIC-UHFFFAOYSA-N]
+imine_smiles = "COc1cccc(CN=Cc2c3ccccc3cc3ccccc23)c1"
+aldehyde_smiles = "O=Cc1c2ccccc2cc2ccccc12"
+aldehyde_inchikey = "YMNKUHIVVMFOFO-UHFFFAOYSA-N"
+amine_smiles = "COc1cccc(CN)c1"
+amine_inchikey = "GRRIMVWABNHKBX-UHFFFAOYSA-N"
+
+[XRWLGYQQQRPISF-UHFFFAOYSA-N]
+imine_smiles = "Brc1cccc(N=Cc2c3ccccc3cc3ccccc23)c1"
+aldehyde_smiles = "O=Cc1c2ccccc2cc2ccccc12"
+aldehyde_inchikey = "YMNKUHIVVMFOFO-UHFFFAOYSA-N"
+amine_smiles = "Nc1cccc(Br)c1"
+amine_inchikey = "DHYHYLGCQVVLOQ-UHFFFAOYSA-N"
+
+[BVTZMVBCBDYRFD-UHFFFAOYSA-N]
+imine_smiles = "CC(C)c1cccc(C(C)C)c1N=Cc1c2ccccc2cc2ccccc12"
+aldehyde_smiles = "O=Cc1c2ccccc2cc2ccccc12"
+aldehyde_inchikey = "YMNKUHIVVMFOFO-UHFFFAOYSA-N"
+amine_smiles = "CC(C)c1cccc(C(C)C)c1N"
+amine_inchikey = "WKBALTUBRZPIPZ-UHFFFAOYSA-N"
+
+[XRUNERPJTQXOKX-UHFFFAOYSA-N]
+imine_smiles = "CN(C)CCCN=Cc1c2ccccc2cc2ccccc12"
+aldehyde_smiles = "O=Cc1c2ccccc2cc2ccccc12"
+aldehyde_inchikey = "YMNKUHIVVMFOFO-UHFFFAOYSA-N"
+amine_smiles = "CN(C)CCCN"
+amine_inchikey = "IUNMPGNGSSIWFP-UHFFFAOYSA-N"
+
+[YKROHOKBESDLIW-UHFFFAOYSA-N]
+imine_smiles = "Fc1ccc(N=Cc2c3ccccc3cc3ccccc23)cc1F"
+aldehyde_smiles = "O=Cc1c2ccccc2cc2ccccc12"
+aldehyde_inchikey = "YMNKUHIVVMFOFO-UHFFFAOYSA-N"
+amine_smiles = "Nc1ccc(F)c(F)c1"
+amine_inchikey = "AXNUZKSSQHTNPZ-UHFFFAOYSA-N"
+
+[HCIWCMYAOUZABW-UHFFFAOYSA-N]
+imine_smiles = "CCCCCCCN=Cc1c2ccccc2cc2ccccc12"
+aldehyde_smiles = "O=Cc1c2ccccc2cc2ccccc12"
+aldehyde_inchikey = "YMNKUHIVVMFOFO-UHFFFAOYSA-N"
+amine_smiles = "CCCCCCCN"
+amine_inchikey = "WJYIASZWHGOTOU-UHFFFAOYSA-N"
+
+[KAFXTHBQMRYRAF-UHFFFAOYSA-N]
+imine_smiles = "Brc1cccc(N=Cc2c3ccccc3cc3ccccc23)n1"
+aldehyde_smiles = "O=Cc1c2ccccc2cc2ccccc12"
+aldehyde_inchikey = "YMNKUHIVVMFOFO-UHFFFAOYSA-N"
+amine_smiles = "Nc1cccc(Br)n1"
+amine_inchikey = "BKLJUYPLUWUEOQ-UHFFFAOYSA-N"
+
+[UQRGFVZIZCBTMJ-UHFFFAOYSA-N]
+imine_smiles = "CCOC(=O)c1ccc(N=Cc2c3ccccc3cc3ccccc23)cc1"
+aldehyde_smiles = "O=Cc1c2ccccc2cc2ccccc12"
+aldehyde_inchikey = "YMNKUHIVVMFOFO-UHFFFAOYSA-N"
+amine_smiles = "CCOC(=O)c1ccc(N)cc1"
+amine_inchikey = "BLFLLBZGZJTVJG-UHFFFAOYSA-N"
+
+[ASVIVJCNBUEITI-UHFFFAOYSA-N]
+imine_smiles = "COc1ccc(OC)c(N=Cc2c3ccccc3cc3ccccc23)c1"
+aldehyde_smiles = "O=Cc1c2ccccc2cc2ccccc12"
+aldehyde_inchikey = "YMNKUHIVVMFOFO-UHFFFAOYSA-N"
+amine_smiles = "COc1ccc(OC)c(N)c1"
+amine_inchikey = "NAZDVUBIEPVUKE-UHFFFAOYSA-N"
+
+[DVEKRFWBAHGMLG-UHFFFAOYSA-N]
+imine_smiles = "N#Cc1ccc(N=Cc2c3ccccc3cc3ccccc23)cc1"
+aldehyde_smiles = "O=Cc1c2ccccc2cc2ccccc12"
+aldehyde_inchikey = "YMNKUHIVVMFOFO-UHFFFAOYSA-N"
+amine_smiles = "N#Cc1ccc(N)cc1"
+amine_inchikey = "YBAZINRZQSAIAY-UHFFFAOYSA-N"
+
+[PZWQEZNZVSPAGA-UHFFFAOYSA-N]
+imine_smiles = "Clc1cccc(Cl)c1N=Cc1c2ccccc2cc2ccccc12"
+aldehyde_smiles = "O=Cc1c2ccccc2cc2ccccc12"
+aldehyde_inchikey = "YMNKUHIVVMFOFO-UHFFFAOYSA-N"
+amine_smiles = "Nc1c(Cl)cccc1Cl"
+amine_inchikey = "JDMFXJULNGEPOI-UHFFFAOYSA-N"
+
+[IFLXUFWDCJNTMM-UHFFFAOYSA-N]
+imine_smiles = "Cc1cc(N=Cc2c3ccccc3cc3ccccc23)n(C)n1"
+aldehyde_smiles = "O=Cc1c2ccccc2cc2ccccc12"
+aldehyde_inchikey = "YMNKUHIVVMFOFO-UHFFFAOYSA-N"
+amine_smiles = "Cc1cc(N)n(C)n1"
+amine_inchikey = "ZFDGMMZLXSFNFU-UHFFFAOYSA-N"
+
+[NRAZZLPTQXQCQA-UHFFFAOYSA-N]
+imine_smiles = "CCOC(=O)c1c(C)csc1N=Cc1c2ccccc2cc2ccccc12"
+aldehyde_smiles = "O=Cc1c2ccccc2cc2ccccc12"
+aldehyde_inchikey = "YMNKUHIVVMFOFO-UHFFFAOYSA-N"
+amine_smiles = "CCOC(=O)c1c(C)csc1N"
+amine_inchikey = "ILYCZKOBLRJJSW-UHFFFAOYSA-N"
+
+[SRPAVUMJGNILLC-UHFFFAOYSA-N]
+imine_smiles = "C(=NCc1ccccc1)c1c2ccccc2cc2ccccc12"
+aldehyde_smiles = "O=Cc1c2ccccc2cc2ccccc12"
+aldehyde_inchikey = "YMNKUHIVVMFOFO-UHFFFAOYSA-N"
+amine_smiles = "NCc1ccccc1"
+amine_inchikey = "WGQKYBSKWIADBV-UHFFFAOYSA-N"
+
+[NJVCGKRHLLYFHU-UHFFFAOYSA-N]
+imine_smiles = "COC(=O)c1ccc(N=Cc2cc(Br)ccc2F)cc1"
+aldehyde_smiles = "O=Cc1cc(Br)ccc1F"
+aldehyde_inchikey = "MMFGGDVQLQQQRX-UHFFFAOYSA-N"
+amine_smiles = "COC(=O)c1ccc(N)cc1"
+amine_inchikey = "LZXXNPOYQCLXRS-UHFFFAOYSA-N"
+
+[SELDJIKXGKKMFH-UHFFFAOYSA-N]
+imine_smiles = "CCN(CC)CCOC(=O)c1ccc(N=Cc2cc(Br)ccc2F)cc1"
+aldehyde_smiles = "O=Cc1cc(Br)ccc1F"
+aldehyde_inchikey = "MMFGGDVQLQQQRX-UHFFFAOYSA-N"
+amine_smiles = "CCN(CC)CCOC(=O)c1ccc(N)cc1"
+amine_inchikey = "MFDFERRIHVXMIY-UHFFFAOYSA-N"
+
+[TYETVBGSKRRPHN-UHFFFAOYSA-N]
+imine_smiles = "CC(C)c1ccc(N=Cc2cc(Br)ccc2F)cc1"
+aldehyde_smiles = "O=Cc1cc(Br)ccc1F"
+aldehyde_inchikey = "MMFGGDVQLQQQRX-UHFFFAOYSA-N"
+amine_smiles = "CC(C)c1ccc(N)cc1"
+amine_inchikey = "LRTFPLFDLJYEKT-UHFFFAOYSA-N"
+
+[KGVNMPIXKZOFQN-UHFFFAOYSA-N]
+imine_smiles = "CC(C)CN=Cc1cc(Br)ccc1F"
+aldehyde_smiles = "O=Cc1cc(Br)ccc1F"
+aldehyde_inchikey = "MMFGGDVQLQQQRX-UHFFFAOYSA-N"
+amine_smiles = "CC(C)CN"
+amine_inchikey = "KDSNLYIMUZNERS-UHFFFAOYSA-N"
+
+[VJWSMAAJUOGEKE-UHFFFAOYSA-N]
+imine_smiles = "Fc1ccc(Br)cc1C=NCCN1CCNCC1"
+aldehyde_smiles = "O=Cc1cc(Br)ccc1F"
+aldehyde_inchikey = "MMFGGDVQLQQQRX-UHFFFAOYSA-N"
+amine_smiles = "NCCN1CCNCC1"
+amine_inchikey = "IMUDHTPIFIBORV-UHFFFAOYSA-N"
+
+[WFKBCZGKNHATBX-UHFFFAOYSA-N]
+imine_smiles = "Fc1ccc(Br)cc1C=NC(c1ccccc1)c1ccccc1"
+aldehyde_smiles = "O=Cc1cc(Br)ccc1F"
+aldehyde_inchikey = "MMFGGDVQLQQQRX-UHFFFAOYSA-N"
+amine_smiles = "NC(c1ccccc1)c1ccccc1"
+amine_inchikey = "MGHPNCMVUAKAIE-UHFFFAOYSA-N"
+
+[CXEKYGQQYVVXRN-UHFFFAOYSA-N]
+imine_smiles = "COc1cccc(CN=Cc2cc(Br)ccc2F)c1"
+aldehyde_smiles = "O=Cc1cc(Br)ccc1F"
+aldehyde_inchikey = "MMFGGDVQLQQQRX-UHFFFAOYSA-N"
+amine_smiles = "COc1cccc(CN)c1"
+amine_inchikey = "GRRIMVWABNHKBX-UHFFFAOYSA-N"
+
+[DPWOXJRAJNYSOI-UHFFFAOYSA-N]
+imine_smiles = "Fc1ccc(Br)cc1C=Nc1cccc(Br)c1"
+aldehyde_smiles = "O=Cc1cc(Br)ccc1F"
+aldehyde_inchikey = "MMFGGDVQLQQQRX-UHFFFAOYSA-N"
+amine_smiles = "Nc1cccc(Br)c1"
+amine_inchikey = "DHYHYLGCQVVLOQ-UHFFFAOYSA-N"
+
+[UVVNCJYUPMLTOP-UHFFFAOYSA-N]
+imine_smiles = "CC(C)c1cccc(C(C)C)c1N=Cc1cc(Br)ccc1F"
+aldehyde_smiles = "O=Cc1cc(Br)ccc1F"
+aldehyde_inchikey = "MMFGGDVQLQQQRX-UHFFFAOYSA-N"
+amine_smiles = "CC(C)c1cccc(C(C)C)c1N"
+amine_inchikey = "WKBALTUBRZPIPZ-UHFFFAOYSA-N"
+
+[OFNBYDBHRFFJHV-UHFFFAOYSA-N]
+imine_smiles = "CN(C)CCCN=Cc1cc(Br)ccc1F"
+aldehyde_smiles = "O=Cc1cc(Br)ccc1F"
+aldehyde_inchikey = "MMFGGDVQLQQQRX-UHFFFAOYSA-N"
+amine_smiles = "CN(C)CCCN"
+amine_inchikey = "IUNMPGNGSSIWFP-UHFFFAOYSA-N"
+
+[VQULXNSLGNPOCX-UHFFFAOYSA-N]
+imine_smiles = "Fc1ccc(N=Cc2cc(Br)ccc2F)cc1F"
+aldehyde_smiles = "O=Cc1cc(Br)ccc1F"
+aldehyde_inchikey = "MMFGGDVQLQQQRX-UHFFFAOYSA-N"
+amine_smiles = "Nc1ccc(F)c(F)c1"
+amine_inchikey = "AXNUZKSSQHTNPZ-UHFFFAOYSA-N"
+
+[VIMXAIPXBSHCDD-UHFFFAOYSA-N]
+imine_smiles = "CCCCCCCN=Cc1cc(Br)ccc1F"
+aldehyde_smiles = "O=Cc1cc(Br)ccc1F"
+aldehyde_inchikey = "MMFGGDVQLQQQRX-UHFFFAOYSA-N"
+amine_smiles = "CCCCCCCN"
+amine_inchikey = "WJYIASZWHGOTOU-UHFFFAOYSA-N"
+
+[PWWPQRNPPIPOTF-UHFFFAOYSA-N]
+imine_smiles = "Fc1ccc(Br)cc1C=Nc1cccc(Br)n1"
+aldehyde_smiles = "O=Cc1cc(Br)ccc1F"
+aldehyde_inchikey = "MMFGGDVQLQQQRX-UHFFFAOYSA-N"
+amine_smiles = "Nc1cccc(Br)n1"
+amine_inchikey = "BKLJUYPLUWUEOQ-UHFFFAOYSA-N"
+
+[DFGXBLOZOSESIM-UHFFFAOYSA-N]
+imine_smiles = "CCOC(=O)c1ccc(N=Cc2cc(Br)ccc2F)cc1"
+aldehyde_smiles = "O=Cc1cc(Br)ccc1F"
+aldehyde_inchikey = "MMFGGDVQLQQQRX-UHFFFAOYSA-N"
+amine_smiles = "CCOC(=O)c1ccc(N)cc1"
+amine_inchikey = "BLFLLBZGZJTVJG-UHFFFAOYSA-N"
+
+[ZMDZTSVTEWUFAQ-UHFFFAOYSA-N]
+imine_smiles = "COc1ccc(OC)c(N=Cc2cc(Br)ccc2F)c1"
+aldehyde_smiles = "O=Cc1cc(Br)ccc1F"
+aldehyde_inchikey = "MMFGGDVQLQQQRX-UHFFFAOYSA-N"
+amine_smiles = "COc1ccc(OC)c(N)c1"
+amine_inchikey = "NAZDVUBIEPVUKE-UHFFFAOYSA-N"
+
+[NDBWPVUFFXYKBH-UHFFFAOYSA-N]
+imine_smiles = "N#Cc1ccc(N=Cc2cc(Br)ccc2F)cc1"
+aldehyde_smiles = "O=Cc1cc(Br)ccc1F"
+aldehyde_inchikey = "MMFGGDVQLQQQRX-UHFFFAOYSA-N"
+amine_smiles = "N#Cc1ccc(N)cc1"
+amine_inchikey = "YBAZINRZQSAIAY-UHFFFAOYSA-N"
+
+[RKWMQZWNZMUGQY-UHFFFAOYSA-N]
+imine_smiles = "Fc1ccc(Br)cc1C=Nc1c(Cl)cccc1Cl"
+aldehyde_smiles = "O=Cc1cc(Br)ccc1F"
+aldehyde_inchikey = "MMFGGDVQLQQQRX-UHFFFAOYSA-N"
+amine_smiles = "Nc1c(Cl)cccc1Cl"
+amine_inchikey = "JDMFXJULNGEPOI-UHFFFAOYSA-N"
+
+[DZIFVHSAZZPQMG-UHFFFAOYSA-N]
+imine_smiles = "Cc1cc(N=Cc2cc(Br)ccc2F)n(C)n1"
+aldehyde_smiles = "O=Cc1cc(Br)ccc1F"
+aldehyde_inchikey = "MMFGGDVQLQQQRX-UHFFFAOYSA-N"
+amine_smiles = "Cc1cc(N)n(C)n1"
+amine_inchikey = "ZFDGMMZLXSFNFU-UHFFFAOYSA-N"
+
+[BAQICQVWXMUQLR-UHFFFAOYSA-N]
+imine_smiles = "CCOC(=O)c1c(C)csc1N=Cc1cc(Br)ccc1F"
+aldehyde_smiles = "O=Cc1cc(Br)ccc1F"
+aldehyde_inchikey = "MMFGGDVQLQQQRX-UHFFFAOYSA-N"
+amine_smiles = "CCOC(=O)c1c(C)csc1N"
+amine_inchikey = "ILYCZKOBLRJJSW-UHFFFAOYSA-N"
+
+[LZNJYTSUQDTLFN-UHFFFAOYSA-N]
+imine_smiles = "Fc1ccc(Br)cc1C=NCc1ccccc1"
+aldehyde_smiles = "O=Cc1cc(Br)ccc1F"
+aldehyde_inchikey = "MMFGGDVQLQQQRX-UHFFFAOYSA-N"
+amine_smiles = "NCc1ccccc1"
+amine_inchikey = "WGQKYBSKWIADBV-UHFFFAOYSA-N"
+
+[FMJVDFJKWHCLEH-UHFFFAOYSA-N]
+imine_smiles = "COC(=O)c1ccc(N=Cc2ccc(C)s2)cc1"
+aldehyde_smiles = "Cc1ccc(C=O)s1"
+aldehyde_inchikey = "VAUMDUIUEPIGHM-UHFFFAOYSA-N"
+amine_smiles = "COC(=O)c1ccc(N)cc1"
+amine_inchikey = "LZXXNPOYQCLXRS-UHFFFAOYSA-N"
+
+[XLUDTOBTERFECI-UHFFFAOYSA-N]
+imine_smiles = "CCN(CC)CCOC(=O)c1ccc(N=Cc2ccc(C)s2)cc1"
+aldehyde_smiles = "Cc1ccc(C=O)s1"
+aldehyde_inchikey = "VAUMDUIUEPIGHM-UHFFFAOYSA-N"
+amine_smiles = "CCN(CC)CCOC(=O)c1ccc(N)cc1"
+amine_inchikey = "MFDFERRIHVXMIY-UHFFFAOYSA-N"
+
+[SELOKBKADVBLEX-UHFFFAOYSA-N]
+imine_smiles = "Cc1ccc(C=Nc2ccc(C(C)C)cc2)s1"
+aldehyde_smiles = "Cc1ccc(C=O)s1"
+aldehyde_inchikey = "VAUMDUIUEPIGHM-UHFFFAOYSA-N"
+amine_smiles = "CC(C)c1ccc(N)cc1"
+amine_inchikey = "LRTFPLFDLJYEKT-UHFFFAOYSA-N"
+
+[JZXYGXSWCNAEOQ-UHFFFAOYSA-N]
+imine_smiles = "Cc1ccc(C=NCC(C)C)s1"
+aldehyde_smiles = "Cc1ccc(C=O)s1"
+aldehyde_inchikey = "VAUMDUIUEPIGHM-UHFFFAOYSA-N"
+amine_smiles = "CC(C)CN"
+amine_inchikey = "KDSNLYIMUZNERS-UHFFFAOYSA-N"
+
+[JJEGVFQFZPFCEV-UHFFFAOYSA-N]
+imine_smiles = "Cc1ccc(C=NCCN2CCNCC2)s1"
+aldehyde_smiles = "Cc1ccc(C=O)s1"
+aldehyde_inchikey = "VAUMDUIUEPIGHM-UHFFFAOYSA-N"
+amine_smiles = "NCCN1CCNCC1"
+amine_inchikey = "IMUDHTPIFIBORV-UHFFFAOYSA-N"
+
+[NBTGULSLTGZXGB-UHFFFAOYSA-N]
+imine_smiles = "Cc1ccc(C=NC(c2ccccc2)c2ccccc2)s1"
+aldehyde_smiles = "Cc1ccc(C=O)s1"
+aldehyde_inchikey = "VAUMDUIUEPIGHM-UHFFFAOYSA-N"
+amine_smiles = "NC(c1ccccc1)c1ccccc1"
+amine_inchikey = "MGHPNCMVUAKAIE-UHFFFAOYSA-N"
+
+[PLSPWFUNSZSSPF-UHFFFAOYSA-N]
+imine_smiles = "COc1cccc(CN=Cc2ccc(C)s2)c1"
+aldehyde_smiles = "Cc1ccc(C=O)s1"
+aldehyde_inchikey = "VAUMDUIUEPIGHM-UHFFFAOYSA-N"
+amine_smiles = "COc1cccc(CN)c1"
+amine_inchikey = "GRRIMVWABNHKBX-UHFFFAOYSA-N"
+
+[CFLUXSUICYUNNF-UHFFFAOYSA-N]
+imine_smiles = "Cc1ccc(C=Nc2cccc(Br)c2)s1"
+aldehyde_smiles = "Cc1ccc(C=O)s1"
+aldehyde_inchikey = "VAUMDUIUEPIGHM-UHFFFAOYSA-N"
+amine_smiles = "Nc1cccc(Br)c1"
+amine_inchikey = "DHYHYLGCQVVLOQ-UHFFFAOYSA-N"
+
+[FZVDQTPKHBQJCA-UHFFFAOYSA-N]
+imine_smiles = "Cc1ccc(C=Nc2c(C(C)C)cccc2C(C)C)s1"
+aldehyde_smiles = "Cc1ccc(C=O)s1"
+aldehyde_inchikey = "VAUMDUIUEPIGHM-UHFFFAOYSA-N"
+amine_smiles = "CC(C)c1cccc(C(C)C)c1N"
+amine_inchikey = "WKBALTUBRZPIPZ-UHFFFAOYSA-N"
+
+[WRAGZLDJZMKVFT-UHFFFAOYSA-N]
+imine_smiles = "Cc1ccc(C=NCCCN(C)C)s1"
+aldehyde_smiles = "Cc1ccc(C=O)s1"
+aldehyde_inchikey = "VAUMDUIUEPIGHM-UHFFFAOYSA-N"
+amine_smiles = "CN(C)CCCN"
+amine_inchikey = "IUNMPGNGSSIWFP-UHFFFAOYSA-N"
+
+[WJMGVUMEZRRNLT-UHFFFAOYSA-N]
+imine_smiles = "Cc1ccc(C=Nc2ccc(F)c(F)c2)s1"
+aldehyde_smiles = "Cc1ccc(C=O)s1"
+aldehyde_inchikey = "VAUMDUIUEPIGHM-UHFFFAOYSA-N"
+amine_smiles = "Nc1ccc(F)c(F)c1"
+amine_inchikey = "AXNUZKSSQHTNPZ-UHFFFAOYSA-N"
+
+[KQOGLCVGJBAEQT-UHFFFAOYSA-N]
+imine_smiles = "CCCCCCCN=Cc1ccc(C)s1"
+aldehyde_smiles = "Cc1ccc(C=O)s1"
+aldehyde_inchikey = "VAUMDUIUEPIGHM-UHFFFAOYSA-N"
+amine_smiles = "CCCCCCCN"
+amine_inchikey = "WJYIASZWHGOTOU-UHFFFAOYSA-N"
+
+[WDEIQIMIOZKNRZ-UHFFFAOYSA-N]
+imine_smiles = "Cc1ccc(C=Nc2cccc(Br)n2)s1"
+aldehyde_smiles = "Cc1ccc(C=O)s1"
+aldehyde_inchikey = "VAUMDUIUEPIGHM-UHFFFAOYSA-N"
+amine_smiles = "Nc1cccc(Br)n1"
+amine_inchikey = "BKLJUYPLUWUEOQ-UHFFFAOYSA-N"
+
+[RBXZXNLEQMNXRH-UHFFFAOYSA-N]
+imine_smiles = "CCOC(=O)c1ccc(N=Cc2ccc(C)s2)cc1"
+aldehyde_smiles = "Cc1ccc(C=O)s1"
+aldehyde_inchikey = "VAUMDUIUEPIGHM-UHFFFAOYSA-N"
+amine_smiles = "CCOC(=O)c1ccc(N)cc1"
+amine_inchikey = "BLFLLBZGZJTVJG-UHFFFAOYSA-N"
+
+[KWXZNJCDCVHXPR-UHFFFAOYSA-N]
+imine_smiles = "COc1ccc(OC)c(N=Cc2ccc(C)s2)c1"
+aldehyde_smiles = "Cc1ccc(C=O)s1"
+aldehyde_inchikey = "VAUMDUIUEPIGHM-UHFFFAOYSA-N"
+amine_smiles = "COc1ccc(OC)c(N)c1"
+amine_inchikey = "NAZDVUBIEPVUKE-UHFFFAOYSA-N"
+
+[MEXGSVSJAJWMRG-UHFFFAOYSA-N]
+imine_smiles = "Cc1ccc(C=Nc2ccc(C#N)cc2)s1"
+aldehyde_smiles = "Cc1ccc(C=O)s1"
+aldehyde_inchikey = "VAUMDUIUEPIGHM-UHFFFAOYSA-N"
+amine_smiles = "N#Cc1ccc(N)cc1"
+amine_inchikey = "YBAZINRZQSAIAY-UHFFFAOYSA-N"
+
+[ISOVHPQEBIICIJ-UHFFFAOYSA-N]
+imine_smiles = "Cc1ccc(C=Nc2c(Cl)cccc2Cl)s1"
+aldehyde_smiles = "Cc1ccc(C=O)s1"
+aldehyde_inchikey = "VAUMDUIUEPIGHM-UHFFFAOYSA-N"
+amine_smiles = "Nc1c(Cl)cccc1Cl"
+amine_inchikey = "JDMFXJULNGEPOI-UHFFFAOYSA-N"
+
+[AFANGMCRFNIWQW-UHFFFAOYSA-N]
+imine_smiles = "Cc1cc(N=Cc2ccc(C)s2)n(C)n1"
+aldehyde_smiles = "Cc1ccc(C=O)s1"
+aldehyde_inchikey = "VAUMDUIUEPIGHM-UHFFFAOYSA-N"
+amine_smiles = "Cc1cc(N)n(C)n1"
+amine_inchikey = "ZFDGMMZLXSFNFU-UHFFFAOYSA-N"
+
+[UQJDWEBUBHVTLC-UHFFFAOYSA-N]
+imine_smiles = "CCOC(=O)c1c(C)csc1N=Cc1ccc(C)s1"
+aldehyde_smiles = "Cc1ccc(C=O)s1"
+aldehyde_inchikey = "VAUMDUIUEPIGHM-UHFFFAOYSA-N"
+amine_smiles = "CCOC(=O)c1c(C)csc1N"
+amine_inchikey = "ILYCZKOBLRJJSW-UHFFFAOYSA-N"
+
+[ZKXGLZJREJUHIG-UHFFFAOYSA-N]
+imine_smiles = "Cc1ccc(C=NCc2ccccc2)s1"
+aldehyde_smiles = "Cc1ccc(C=O)s1"
+aldehyde_inchikey = "VAUMDUIUEPIGHM-UHFFFAOYSA-N"
+amine_smiles = "NCc1ccccc1"
+amine_inchikey = "WGQKYBSKWIADBV-UHFFFAOYSA-N"
+
+[ALGVQTSDJUVOAO-UHFFFAOYSA-N]
+imine_smiles = "COC(=O)c1ccc(N=Cc2ccc([N+](=O)[O-])c(O)c2)cc1"
+aldehyde_smiles = "O=Cc1ccc([N+](=O)[O-])c(O)c1"
+aldehyde_inchikey = "AUBBVPIQUDFRQI-UHFFFAOYSA-N"
+amine_smiles = "COC(=O)c1ccc(N)cc1"
+amine_inchikey = "LZXXNPOYQCLXRS-UHFFFAOYSA-N"
+
+[PSFLMPSZUOHNRB-UHFFFAOYSA-N]
+imine_smiles = "CCN(CC)CCOC(=O)c1ccc(N=Cc2ccc([N+](=O)[O-])c(O)c2)cc1"
+aldehyde_smiles = "O=Cc1ccc([N+](=O)[O-])c(O)c1"
+aldehyde_inchikey = "AUBBVPIQUDFRQI-UHFFFAOYSA-N"
+amine_smiles = "CCN(CC)CCOC(=O)c1ccc(N)cc1"
+amine_inchikey = "MFDFERRIHVXMIY-UHFFFAOYSA-N"
+
+[BAPBPOZLVYDYTJ-UHFFFAOYSA-N]
+imine_smiles = "CC(C)c1ccc(N=Cc2ccc([N+](=O)[O-])c(O)c2)cc1"
+aldehyde_smiles = "O=Cc1ccc([N+](=O)[O-])c(O)c1"
+aldehyde_inchikey = "AUBBVPIQUDFRQI-UHFFFAOYSA-N"
+amine_smiles = "CC(C)c1ccc(N)cc1"
+amine_inchikey = "LRTFPLFDLJYEKT-UHFFFAOYSA-N"
+
+[ZSQMDNXGVYJJHC-UHFFFAOYSA-N]
+imine_smiles = "CC(C)CN=Cc1ccc([N+](=O)[O-])c(O)c1"
+aldehyde_smiles = "O=Cc1ccc([N+](=O)[O-])c(O)c1"
+aldehyde_inchikey = "AUBBVPIQUDFRQI-UHFFFAOYSA-N"
+amine_smiles = "CC(C)CN"
+amine_inchikey = "KDSNLYIMUZNERS-UHFFFAOYSA-N"
+
+[FHRUSNKSXIVFKS-UHFFFAOYSA-N]
+imine_smiles = "O=[N+]([O-])c1ccc(C=NCCN2CCNCC2)cc1O"
+aldehyde_smiles = "O=Cc1ccc([N+](=O)[O-])c(O)c1"
+aldehyde_inchikey = "AUBBVPIQUDFRQI-UHFFFAOYSA-N"
+amine_smiles = "NCCN1CCNCC1"
+amine_inchikey = "IMUDHTPIFIBORV-UHFFFAOYSA-N"
+
+[WUAVQFFJDBVESP-UHFFFAOYSA-N]
+imine_smiles = "O=[N+]([O-])c1ccc(C=NC(c2ccccc2)c2ccccc2)cc1O"
+aldehyde_smiles = "O=Cc1ccc([N+](=O)[O-])c(O)c1"
+aldehyde_inchikey = "AUBBVPIQUDFRQI-UHFFFAOYSA-N"
+amine_smiles = "NC(c1ccccc1)c1ccccc1"
+amine_inchikey = "MGHPNCMVUAKAIE-UHFFFAOYSA-N"
+
+[JEKDEAFMHAVFCJ-UHFFFAOYSA-N]
+imine_smiles = "COc1cccc(CN=Cc2ccc([N+](=O)[O-])c(O)c2)c1"
+aldehyde_smiles = "O=Cc1ccc([N+](=O)[O-])c(O)c1"
+aldehyde_inchikey = "AUBBVPIQUDFRQI-UHFFFAOYSA-N"
+amine_smiles = "COc1cccc(CN)c1"
+amine_inchikey = "GRRIMVWABNHKBX-UHFFFAOYSA-N"
+
+[CYLXBCKNBAPCLR-UHFFFAOYSA-N]
+imine_smiles = "O=[N+]([O-])c1ccc(C=Nc2cccc(Br)c2)cc1O"
+aldehyde_smiles = "O=Cc1ccc([N+](=O)[O-])c(O)c1"
+aldehyde_inchikey = "AUBBVPIQUDFRQI-UHFFFAOYSA-N"
+amine_smiles = "Nc1cccc(Br)c1"
+amine_inchikey = "DHYHYLGCQVVLOQ-UHFFFAOYSA-N"
+
+[XPVJOUMLPMZAHB-UHFFFAOYSA-N]
+imine_smiles = "CC(C)c1cccc(C(C)C)c1N=Cc1ccc([N+](=O)[O-])c(O)c1"
+aldehyde_smiles = "O=Cc1ccc([N+](=O)[O-])c(O)c1"
+aldehyde_inchikey = "AUBBVPIQUDFRQI-UHFFFAOYSA-N"
+amine_smiles = "CC(C)c1cccc(C(C)C)c1N"
+amine_inchikey = "WKBALTUBRZPIPZ-UHFFFAOYSA-N"
+
+[GMMNWHKWQKIPIM-UHFFFAOYSA-N]
+imine_smiles = "CN(C)CCCN=Cc1ccc([N+](=O)[O-])c(O)c1"
+aldehyde_smiles = "O=Cc1ccc([N+](=O)[O-])c(O)c1"
+aldehyde_inchikey = "AUBBVPIQUDFRQI-UHFFFAOYSA-N"
+amine_smiles = "CN(C)CCCN"
+amine_inchikey = "IUNMPGNGSSIWFP-UHFFFAOYSA-N"
+
+[LQXRMERYBUZRAP-UHFFFAOYSA-N]
+imine_smiles = "O=[N+]([O-])c1ccc(C=Nc2ccc(F)c(F)c2)cc1O"
+aldehyde_smiles = "O=Cc1ccc([N+](=O)[O-])c(O)c1"
+aldehyde_inchikey = "AUBBVPIQUDFRQI-UHFFFAOYSA-N"
+amine_smiles = "Nc1ccc(F)c(F)c1"
+amine_inchikey = "AXNUZKSSQHTNPZ-UHFFFAOYSA-N"
+
+[AUJLALFZMAZJGK-UHFFFAOYSA-N]
+imine_smiles = "CCCCCCCN=Cc1ccc([N+](=O)[O-])c(O)c1"
+aldehyde_smiles = "O=Cc1ccc([N+](=O)[O-])c(O)c1"
+aldehyde_inchikey = "AUBBVPIQUDFRQI-UHFFFAOYSA-N"
+amine_smiles = "CCCCCCCN"
+amine_inchikey = "WJYIASZWHGOTOU-UHFFFAOYSA-N"
+
+[PPPMUSUDYXARJH-UHFFFAOYSA-N]
+imine_smiles = "O=[N+]([O-])c1ccc(C=Nc2cccc(Br)n2)cc1O"
+aldehyde_smiles = "O=Cc1ccc([N+](=O)[O-])c(O)c1"
+aldehyde_inchikey = "AUBBVPIQUDFRQI-UHFFFAOYSA-N"
+amine_smiles = "Nc1cccc(Br)n1"
+amine_inchikey = "BKLJUYPLUWUEOQ-UHFFFAOYSA-N"
+
+[CJDJJJCOAUXQJL-UHFFFAOYSA-N]
+imine_smiles = "CCOC(=O)c1ccc(N=Cc2ccc([N+](=O)[O-])c(O)c2)cc1"
+aldehyde_smiles = "O=Cc1ccc([N+](=O)[O-])c(O)c1"
+aldehyde_inchikey = "AUBBVPIQUDFRQI-UHFFFAOYSA-N"
+amine_smiles = "CCOC(=O)c1ccc(N)cc1"
+amine_inchikey = "BLFLLBZGZJTVJG-UHFFFAOYSA-N"
+
+[ONDQBKANZBOTFS-UHFFFAOYSA-N]
+imine_smiles = "COc1ccc(OC)c(N=Cc2ccc([N+](=O)[O-])c(O)c2)c1"
+aldehyde_smiles = "O=Cc1ccc([N+](=O)[O-])c(O)c1"
+aldehyde_inchikey = "AUBBVPIQUDFRQI-UHFFFAOYSA-N"
+amine_smiles = "COc1ccc(OC)c(N)c1"
+amine_inchikey = "NAZDVUBIEPVUKE-UHFFFAOYSA-N"
+
+[VHGPBVIPTUOHBA-UHFFFAOYSA-N]
+imine_smiles = "N#Cc1ccc(N=Cc2ccc([N+](=O)[O-])c(O)c2)cc1"
+aldehyde_smiles = "O=Cc1ccc([N+](=O)[O-])c(O)c1"
+aldehyde_inchikey = "AUBBVPIQUDFRQI-UHFFFAOYSA-N"
+amine_smiles = "N#Cc1ccc(N)cc1"
+amine_inchikey = "YBAZINRZQSAIAY-UHFFFAOYSA-N"
+
+[KICJNMIZQFGRSU-UHFFFAOYSA-N]
+imine_smiles = "O=[N+]([O-])c1ccc(C=Nc2c(Cl)cccc2Cl)cc1O"
+aldehyde_smiles = "O=Cc1ccc([N+](=O)[O-])c(O)c1"
+aldehyde_inchikey = "AUBBVPIQUDFRQI-UHFFFAOYSA-N"
+amine_smiles = "Nc1c(Cl)cccc1Cl"
+amine_inchikey = "JDMFXJULNGEPOI-UHFFFAOYSA-N"
+
+[LIUCUIFPZFOTMS-UHFFFAOYSA-N]
+imine_smiles = "Cc1cc(N=Cc2ccc([N+](=O)[O-])c(O)c2)n(C)n1"
+aldehyde_smiles = "O=Cc1ccc([N+](=O)[O-])c(O)c1"
+aldehyde_inchikey = "AUBBVPIQUDFRQI-UHFFFAOYSA-N"
+amine_smiles = "Cc1cc(N)n(C)n1"
+amine_inchikey = "ZFDGMMZLXSFNFU-UHFFFAOYSA-N"
+
+[WMZNORSGGVXRQQ-UHFFFAOYSA-N]
+imine_smiles = "CCOC(=O)c1c(C)csc1N=Cc1ccc([N+](=O)[O-])c(O)c1"
+aldehyde_smiles = "O=Cc1ccc([N+](=O)[O-])c(O)c1"
+aldehyde_inchikey = "AUBBVPIQUDFRQI-UHFFFAOYSA-N"
+amine_smiles = "CCOC(=O)c1c(C)csc1N"
+amine_inchikey = "ILYCZKOBLRJJSW-UHFFFAOYSA-N"
+
+[AWRZBZJZAXMPPM-UHFFFAOYSA-N]
+imine_smiles = "O=[N+]([O-])c1ccc(C=NCc2ccccc2)cc1O"
+aldehyde_smiles = "O=Cc1ccc([N+](=O)[O-])c(O)c1"
+aldehyde_inchikey = "AUBBVPIQUDFRQI-UHFFFAOYSA-N"
+amine_smiles = "NCc1ccccc1"
+amine_inchikey = "WGQKYBSKWIADBV-UHFFFAOYSA-N"
+
+[VVKWUWADFMEBEZ-UHFFFAOYSA-N]
+imine_smiles = "COC(=O)c1ccc(N=Cc2cc(O)ccc2[N+](=O)[O-])cc1"
+aldehyde_smiles = "O=Cc1cc(O)ccc1[N+](=O)[O-]"
+aldehyde_inchikey = "XLYPHUGUKGMURE-UHFFFAOYSA-N"
+amine_smiles = "COC(=O)c1ccc(N)cc1"
+amine_inchikey = "LZXXNPOYQCLXRS-UHFFFAOYSA-N"
+
+[KWLBSKJXPURJPR-UHFFFAOYSA-N]
+imine_smiles = "CCN(CC)CCOC(=O)c1ccc(N=Cc2cc(O)ccc2[N+](=O)[O-])cc1"
+aldehyde_smiles = "O=Cc1cc(O)ccc1[N+](=O)[O-]"
+aldehyde_inchikey = "XLYPHUGUKGMURE-UHFFFAOYSA-N"
+amine_smiles = "CCN(CC)CCOC(=O)c1ccc(N)cc1"
+amine_inchikey = "MFDFERRIHVXMIY-UHFFFAOYSA-N"
+
+[IAZZLIRULOGNPM-UHFFFAOYSA-N]
+imine_smiles = "CC(C)c1ccc(N=Cc2cc(O)ccc2[N+](=O)[O-])cc1"
+aldehyde_smiles = "O=Cc1cc(O)ccc1[N+](=O)[O-]"
+aldehyde_inchikey = "XLYPHUGUKGMURE-UHFFFAOYSA-N"
+amine_smiles = "CC(C)c1ccc(N)cc1"
+amine_inchikey = "LRTFPLFDLJYEKT-UHFFFAOYSA-N"
+
+[OGMAGOLIGMKVAV-UHFFFAOYSA-N]
+imine_smiles = "CC(C)CN=Cc1cc(O)ccc1[N+](=O)[O-]"
+aldehyde_smiles = "O=Cc1cc(O)ccc1[N+](=O)[O-]"
+aldehyde_inchikey = "XLYPHUGUKGMURE-UHFFFAOYSA-N"
+amine_smiles = "CC(C)CN"
+amine_inchikey = "KDSNLYIMUZNERS-UHFFFAOYSA-N"
+
+[ICURWAHSSRYWQE-UHFFFAOYSA-N]
+imine_smiles = "O=[N+]([O-])c1ccc(O)cc1C=NCCN1CCNCC1"
+aldehyde_smiles = "O=Cc1cc(O)ccc1[N+](=O)[O-]"
+aldehyde_inchikey = "XLYPHUGUKGMURE-UHFFFAOYSA-N"
+amine_smiles = "NCCN1CCNCC1"
+amine_inchikey = "IMUDHTPIFIBORV-UHFFFAOYSA-N"
+
+[JGJCQYLBMQWEQO-UHFFFAOYSA-N]
+imine_smiles = "O=[N+]([O-])c1ccc(O)cc1C=NC(c1ccccc1)c1ccccc1"
+aldehyde_smiles = "O=Cc1cc(O)ccc1[N+](=O)[O-]"
+aldehyde_inchikey = "XLYPHUGUKGMURE-UHFFFAOYSA-N"
+amine_smiles = "NC(c1ccccc1)c1ccccc1"
+amine_inchikey = "MGHPNCMVUAKAIE-UHFFFAOYSA-N"
+
+[QRSIFXUHOIPYSZ-UHFFFAOYSA-N]
+imine_smiles = "COc1cccc(CN=Cc2cc(O)ccc2[N+](=O)[O-])c1"
+aldehyde_smiles = "O=Cc1cc(O)ccc1[N+](=O)[O-]"
+aldehyde_inchikey = "XLYPHUGUKGMURE-UHFFFAOYSA-N"
+amine_smiles = "COc1cccc(CN)c1"
+amine_inchikey = "GRRIMVWABNHKBX-UHFFFAOYSA-N"
+
+[XUCALKOSSWHXTH-UHFFFAOYSA-N]
+imine_smiles = "O=[N+]([O-])c1ccc(O)cc1C=Nc1cccc(Br)c1"
+aldehyde_smiles = "O=Cc1cc(O)ccc1[N+](=O)[O-]"
+aldehyde_inchikey = "XLYPHUGUKGMURE-UHFFFAOYSA-N"
+amine_smiles = "Nc1cccc(Br)c1"
+amine_inchikey = "DHYHYLGCQVVLOQ-UHFFFAOYSA-N"
+
+[XJIQDJUWLJMFCU-UHFFFAOYSA-N]
+imine_smiles = "CC(C)c1cccc(C(C)C)c1N=Cc1cc(O)ccc1[N+](=O)[O-]"
+aldehyde_smiles = "O=Cc1cc(O)ccc1[N+](=O)[O-]"
+aldehyde_inchikey = "XLYPHUGUKGMURE-UHFFFAOYSA-N"
+amine_smiles = "CC(C)c1cccc(C(C)C)c1N"
+amine_inchikey = "WKBALTUBRZPIPZ-UHFFFAOYSA-N"
+
+[FIYKSFLZBBWZOB-UHFFFAOYSA-N]
+imine_smiles = "CN(C)CCCN=Cc1cc(O)ccc1[N+](=O)[O-]"
+aldehyde_smiles = "O=Cc1cc(O)ccc1[N+](=O)[O-]"
+aldehyde_inchikey = "XLYPHUGUKGMURE-UHFFFAOYSA-N"
+amine_smiles = "CN(C)CCCN"
+amine_inchikey = "IUNMPGNGSSIWFP-UHFFFAOYSA-N"
+
+[CHIJVIHOYQWSCW-UHFFFAOYSA-N]
+imine_smiles = "O=[N+]([O-])c1ccc(O)cc1C=Nc1ccc(F)c(F)c1"
+aldehyde_smiles = "O=Cc1cc(O)ccc1[N+](=O)[O-]"
+aldehyde_inchikey = "XLYPHUGUKGMURE-UHFFFAOYSA-N"
+amine_smiles = "Nc1ccc(F)c(F)c1"
+amine_inchikey = "AXNUZKSSQHTNPZ-UHFFFAOYSA-N"
+
+[HKPBNYDUONYDIA-UHFFFAOYSA-N]
+imine_smiles = "CCCCCCCN=Cc1cc(O)ccc1[N+](=O)[O-]"
+aldehyde_smiles = "O=Cc1cc(O)ccc1[N+](=O)[O-]"
+aldehyde_inchikey = "XLYPHUGUKGMURE-UHFFFAOYSA-N"
+amine_smiles = "CCCCCCCN"
+amine_inchikey = "WJYIASZWHGOTOU-UHFFFAOYSA-N"
+
+[GRJIQJHKNZAOEN-UHFFFAOYSA-N]
+imine_smiles = "O=[N+]([O-])c1ccc(O)cc1C=Nc1cccc(Br)n1"
+aldehyde_smiles = "O=Cc1cc(O)ccc1[N+](=O)[O-]"
+aldehyde_inchikey = "XLYPHUGUKGMURE-UHFFFAOYSA-N"
+amine_smiles = "Nc1cccc(Br)n1"
+amine_inchikey = "BKLJUYPLUWUEOQ-UHFFFAOYSA-N"
+
+[INLIFRKJDMEYSN-UHFFFAOYSA-N]
+imine_smiles = "CCOC(=O)c1ccc(N=Cc2cc(O)ccc2[N+](=O)[O-])cc1"
+aldehyde_smiles = "O=Cc1cc(O)ccc1[N+](=O)[O-]"
+aldehyde_inchikey = "XLYPHUGUKGMURE-UHFFFAOYSA-N"
+amine_smiles = "CCOC(=O)c1ccc(N)cc1"
+amine_inchikey = "BLFLLBZGZJTVJG-UHFFFAOYSA-N"
+
+[ZXQWPXFBPZQGKX-UHFFFAOYSA-N]
+imine_smiles = "COc1ccc(OC)c(N=Cc2cc(O)ccc2[N+](=O)[O-])c1"
+aldehyde_smiles = "O=Cc1cc(O)ccc1[N+](=O)[O-]"
+aldehyde_inchikey = "XLYPHUGUKGMURE-UHFFFAOYSA-N"
+amine_smiles = "COc1ccc(OC)c(N)c1"
+amine_inchikey = "NAZDVUBIEPVUKE-UHFFFAOYSA-N"
+
+[LCAJUKAHHVCETG-UHFFFAOYSA-N]
+imine_smiles = "N#Cc1ccc(N=Cc2cc(O)ccc2[N+](=O)[O-])cc1"
+aldehyde_smiles = "O=Cc1cc(O)ccc1[N+](=O)[O-]"
+aldehyde_inchikey = "XLYPHUGUKGMURE-UHFFFAOYSA-N"
+amine_smiles = "N#Cc1ccc(N)cc1"
+amine_inchikey = "YBAZINRZQSAIAY-UHFFFAOYSA-N"
+
+[UKRVIULONXGDTH-UHFFFAOYSA-N]
+imine_smiles = "O=[N+]([O-])c1ccc(O)cc1C=Nc1c(Cl)cccc1Cl"
+aldehyde_smiles = "O=Cc1cc(O)ccc1[N+](=O)[O-]"
+aldehyde_inchikey = "XLYPHUGUKGMURE-UHFFFAOYSA-N"
+amine_smiles = "Nc1c(Cl)cccc1Cl"
+amine_inchikey = "JDMFXJULNGEPOI-UHFFFAOYSA-N"
+
+[ADXYKDYKWYFANM-UHFFFAOYSA-N]
+imine_smiles = "Cc1cc(N=Cc2cc(O)ccc2[N+](=O)[O-])n(C)n1"
+aldehyde_smiles = "O=Cc1cc(O)ccc1[N+](=O)[O-]"
+aldehyde_inchikey = "XLYPHUGUKGMURE-UHFFFAOYSA-N"
+amine_smiles = "Cc1cc(N)n(C)n1"
+amine_inchikey = "ZFDGMMZLXSFNFU-UHFFFAOYSA-N"
+
+[MDEJJFDGAIVTJI-UHFFFAOYSA-N]
+imine_smiles = "CCOC(=O)c1c(C)csc1N=Cc1cc(O)ccc1[N+](=O)[O-]"
+aldehyde_smiles = "O=Cc1cc(O)ccc1[N+](=O)[O-]"
+aldehyde_inchikey = "XLYPHUGUKGMURE-UHFFFAOYSA-N"
+amine_smiles = "CCOC(=O)c1c(C)csc1N"
+amine_inchikey = "ILYCZKOBLRJJSW-UHFFFAOYSA-N"
+
+[ZTCKQSDYVXRJJB-UHFFFAOYSA-N]
+imine_smiles = "O=[N+]([O-])c1ccc(O)cc1C=NCc1ccccc1"
+aldehyde_smiles = "O=Cc1cc(O)ccc1[N+](=O)[O-]"
+aldehyde_inchikey = "XLYPHUGUKGMURE-UHFFFAOYSA-N"
+amine_smiles = "NCc1ccccc1"
+amine_inchikey = "WGQKYBSKWIADBV-UHFFFAOYSA-N"
+
+[LFOHBNTTYIWIDB-UHFFFAOYSA-N]
+imine_smiles = "COC(=O)c1ccc(N=Cc2ccc(OC(C)=O)c(OC)c2)cc1"
+aldehyde_smiles = "COc1cc(C=O)ccc1OC(C)=O"
+aldehyde_inchikey = "PZSJOBKRSVRODF-UHFFFAOYSA-N"
+amine_smiles = "COC(=O)c1ccc(N)cc1"
+amine_inchikey = "LZXXNPOYQCLXRS-UHFFFAOYSA-N"
+
+[KROQJAHYKGVFER-UHFFFAOYSA-N]
+imine_smiles = "CCN(CC)CCOC(=O)c1ccc(N=Cc2ccc(OC(C)=O)c(OC)c2)cc1"
+aldehyde_smiles = "COc1cc(C=O)ccc1OC(C)=O"
+aldehyde_inchikey = "PZSJOBKRSVRODF-UHFFFAOYSA-N"
+amine_smiles = "CCN(CC)CCOC(=O)c1ccc(N)cc1"
+amine_inchikey = "MFDFERRIHVXMIY-UHFFFAOYSA-N"
+
+[JMSMMVWQMZUDHR-UHFFFAOYSA-N]
+imine_smiles = "COc1cc(C=Nc2ccc(C(C)C)cc2)ccc1OC(C)=O"
+aldehyde_smiles = "COc1cc(C=O)ccc1OC(C)=O"
+aldehyde_inchikey = "PZSJOBKRSVRODF-UHFFFAOYSA-N"
+amine_smiles = "CC(C)c1ccc(N)cc1"
+amine_inchikey = "LRTFPLFDLJYEKT-UHFFFAOYSA-N"
+
+[CCLAIQAOXATYSY-UHFFFAOYSA-N]
+imine_smiles = "COc1cc(C=NCC(C)C)ccc1OC(C)=O"
+aldehyde_smiles = "COc1cc(C=O)ccc1OC(C)=O"
+aldehyde_inchikey = "PZSJOBKRSVRODF-UHFFFAOYSA-N"
+amine_smiles = "CC(C)CN"
+amine_inchikey = "KDSNLYIMUZNERS-UHFFFAOYSA-N"
+
+[PTYWRPIMRSIQSM-UHFFFAOYSA-N]
+imine_smiles = "COc1cc(C=NCCN2CCNCC2)ccc1OC(C)=O"
+aldehyde_smiles = "COc1cc(C=O)ccc1OC(C)=O"
+aldehyde_inchikey = "PZSJOBKRSVRODF-UHFFFAOYSA-N"
+amine_smiles = "NCCN1CCNCC1"
+amine_inchikey = "IMUDHTPIFIBORV-UHFFFAOYSA-N"
+
+[GTBKDAQUVGBHKK-UHFFFAOYSA-N]
+imine_smiles = "COc1cc(C=NC(c2ccccc2)c2ccccc2)ccc1OC(C)=O"
+aldehyde_smiles = "COc1cc(C=O)ccc1OC(C)=O"
+aldehyde_inchikey = "PZSJOBKRSVRODF-UHFFFAOYSA-N"
+amine_smiles = "NC(c1ccccc1)c1ccccc1"
+amine_inchikey = "MGHPNCMVUAKAIE-UHFFFAOYSA-N"
+
+[FDZDIXNGQQXUKH-UHFFFAOYSA-N]
+imine_smiles = "COc1cccc(CN=Cc2ccc(OC(C)=O)c(OC)c2)c1"
+aldehyde_smiles = "COc1cc(C=O)ccc1OC(C)=O"
+aldehyde_inchikey = "PZSJOBKRSVRODF-UHFFFAOYSA-N"
+amine_smiles = "COc1cccc(CN)c1"
+amine_inchikey = "GRRIMVWABNHKBX-UHFFFAOYSA-N"
+
+[IFNBFNOCMMVJJN-UHFFFAOYSA-N]
+imine_smiles = "COc1cc(C=Nc2cccc(Br)c2)ccc1OC(C)=O"
+aldehyde_smiles = "COc1cc(C=O)ccc1OC(C)=O"
+aldehyde_inchikey = "PZSJOBKRSVRODF-UHFFFAOYSA-N"
+amine_smiles = "Nc1cccc(Br)c1"
+amine_inchikey = "DHYHYLGCQVVLOQ-UHFFFAOYSA-N"
+
+[JYQUAMOSNBFBFM-UHFFFAOYSA-N]
+imine_smiles = "COc1cc(C=Nc2c(C(C)C)cccc2C(C)C)ccc1OC(C)=O"
+aldehyde_smiles = "COc1cc(C=O)ccc1OC(C)=O"
+aldehyde_inchikey = "PZSJOBKRSVRODF-UHFFFAOYSA-N"
+amine_smiles = "CC(C)c1cccc(C(C)C)c1N"
+amine_inchikey = "WKBALTUBRZPIPZ-UHFFFAOYSA-N"
+
+[FSGARXFYHPXOOX-UHFFFAOYSA-N]
+imine_smiles = "COc1cc(C=NCCCN(C)C)ccc1OC(C)=O"
+aldehyde_smiles = "COc1cc(C=O)ccc1OC(C)=O"
+aldehyde_inchikey = "PZSJOBKRSVRODF-UHFFFAOYSA-N"
+amine_smiles = "CN(C)CCCN"
+amine_inchikey = "IUNMPGNGSSIWFP-UHFFFAOYSA-N"
+
+[MGNFGAYZLHKHIA-UHFFFAOYSA-N]
+imine_smiles = "COc1cc(C=Nc2ccc(F)c(F)c2)ccc1OC(C)=O"
+aldehyde_smiles = "COc1cc(C=O)ccc1OC(C)=O"
+aldehyde_inchikey = "PZSJOBKRSVRODF-UHFFFAOYSA-N"
+amine_smiles = "Nc1ccc(F)c(F)c1"
+amine_inchikey = "AXNUZKSSQHTNPZ-UHFFFAOYSA-N"
+
+[ANKYRXHPDAQIHI-UHFFFAOYSA-N]
+imine_smiles = "CCCCCCCN=Cc1ccc(OC(C)=O)c(OC)c1"
+aldehyde_smiles = "COc1cc(C=O)ccc1OC(C)=O"
+aldehyde_inchikey = "PZSJOBKRSVRODF-UHFFFAOYSA-N"
+amine_smiles = "CCCCCCCN"
+amine_inchikey = "WJYIASZWHGOTOU-UHFFFAOYSA-N"
+
+[NFHFIIJYDXAYIG-UHFFFAOYSA-N]
+imine_smiles = "COc1cc(C=Nc2cccc(Br)n2)ccc1OC(C)=O"
+aldehyde_smiles = "COc1cc(C=O)ccc1OC(C)=O"
+aldehyde_inchikey = "PZSJOBKRSVRODF-UHFFFAOYSA-N"
+amine_smiles = "Nc1cccc(Br)n1"
+amine_inchikey = "BKLJUYPLUWUEOQ-UHFFFAOYSA-N"
+
+[RXAMRMUNDLTCJL-UHFFFAOYSA-N]
+imine_smiles = "CCOC(=O)c1ccc(N=Cc2ccc(OC(C)=O)c(OC)c2)cc1"
+aldehyde_smiles = "COc1cc(C=O)ccc1OC(C)=O"
+aldehyde_inchikey = "PZSJOBKRSVRODF-UHFFFAOYSA-N"
+amine_smiles = "CCOC(=O)c1ccc(N)cc1"
+amine_inchikey = "BLFLLBZGZJTVJG-UHFFFAOYSA-N"
+
+[ZOWFBBJGESGGRN-UHFFFAOYSA-N]
+imine_smiles = "COc1ccc(OC)c(N=Cc2ccc(OC(C)=O)c(OC)c2)c1"
+aldehyde_smiles = "COc1cc(C=O)ccc1OC(C)=O"
+aldehyde_inchikey = "PZSJOBKRSVRODF-UHFFFAOYSA-N"
+amine_smiles = "COc1ccc(OC)c(N)c1"
+amine_inchikey = "NAZDVUBIEPVUKE-UHFFFAOYSA-N"
+
+[KOXXTXYUTDEJOK-UHFFFAOYSA-N]
+imine_smiles = "COc1cc(C=Nc2ccc(C#N)cc2)ccc1OC(C)=O"
+aldehyde_smiles = "COc1cc(C=O)ccc1OC(C)=O"
+aldehyde_inchikey = "PZSJOBKRSVRODF-UHFFFAOYSA-N"
+amine_smiles = "N#Cc1ccc(N)cc1"
+amine_inchikey = "YBAZINRZQSAIAY-UHFFFAOYSA-N"
+
+[QNIWNQCVLCEAAC-UHFFFAOYSA-N]
+imine_smiles = "COc1cc(C=Nc2c(Cl)cccc2Cl)ccc1OC(C)=O"
+aldehyde_smiles = "COc1cc(C=O)ccc1OC(C)=O"
+aldehyde_inchikey = "PZSJOBKRSVRODF-UHFFFAOYSA-N"
+amine_smiles = "Nc1c(Cl)cccc1Cl"
+amine_inchikey = "JDMFXJULNGEPOI-UHFFFAOYSA-N"
+
+[VSZACSYAUQMGBS-UHFFFAOYSA-N]
+imine_smiles = "COc1cc(C=Nc2cc(C)nn2C)ccc1OC(C)=O"
+aldehyde_smiles = "COc1cc(C=O)ccc1OC(C)=O"
+aldehyde_inchikey = "PZSJOBKRSVRODF-UHFFFAOYSA-N"
+amine_smiles = "Cc1cc(N)n(C)n1"
+amine_inchikey = "ZFDGMMZLXSFNFU-UHFFFAOYSA-N"
+
+[NJONAQIYFCNFQK-UHFFFAOYSA-N]
+imine_smiles = "CCOC(=O)c1c(C)csc1N=Cc1ccc(OC(C)=O)c(OC)c1"
+aldehyde_smiles = "COc1cc(C=O)ccc1OC(C)=O"
+aldehyde_inchikey = "PZSJOBKRSVRODF-UHFFFAOYSA-N"
+amine_smiles = "CCOC(=O)c1c(C)csc1N"
+amine_inchikey = "ILYCZKOBLRJJSW-UHFFFAOYSA-N"
+
+[GXYVEYHIOUBLPE-UHFFFAOYSA-N]
+imine_smiles = "COc1cc(C=NCc2ccccc2)ccc1OC(C)=O"
+aldehyde_smiles = "COc1cc(C=O)ccc1OC(C)=O"
+aldehyde_inchikey = "PZSJOBKRSVRODF-UHFFFAOYSA-N"
+amine_smiles = "NCc1ccccc1"
+amine_inchikey = "WGQKYBSKWIADBV-UHFFFAOYSA-N"
+
+[PHVBMQQJELIBJC-UHFFFAOYSA-N]
+imine_smiles = "COC(=O)c1ccc(N=Cc2cc3c(cc2Br)OCO3)cc1"
+aldehyde_smiles = "O=Cc1cc2c(cc1Br)OCO2"
+aldehyde_inchikey = "CSQUXTSIDQURDV-UHFFFAOYSA-N"
+amine_smiles = "COC(=O)c1ccc(N)cc1"
+amine_inchikey = "LZXXNPOYQCLXRS-UHFFFAOYSA-N"
+
+[CUNWEIBJUNSEJW-UHFFFAOYSA-N]
+imine_smiles = "CCN(CC)CCOC(=O)c1ccc(N=Cc2cc3c(cc2Br)OCO3)cc1"
+aldehyde_smiles = "O=Cc1cc2c(cc1Br)OCO2"
+aldehyde_inchikey = "CSQUXTSIDQURDV-UHFFFAOYSA-N"
+amine_smiles = "CCN(CC)CCOC(=O)c1ccc(N)cc1"
+amine_inchikey = "MFDFERRIHVXMIY-UHFFFAOYSA-N"
+
+[GRTGZZYDTWOKBB-UHFFFAOYSA-N]
+imine_smiles = "CC(C)c1ccc(N=Cc2cc3c(cc2Br)OCO3)cc1"
+aldehyde_smiles = "O=Cc1cc2c(cc1Br)OCO2"
+aldehyde_inchikey = "CSQUXTSIDQURDV-UHFFFAOYSA-N"
+amine_smiles = "CC(C)c1ccc(N)cc1"
+amine_inchikey = "LRTFPLFDLJYEKT-UHFFFAOYSA-N"
+
+[SSHNMTSQGZYLPJ-UHFFFAOYSA-N]
+imine_smiles = "CC(C)CN=Cc1cc2c(cc1Br)OCO2"
+aldehyde_smiles = "O=Cc1cc2c(cc1Br)OCO2"
+aldehyde_inchikey = "CSQUXTSIDQURDV-UHFFFAOYSA-N"
+amine_smiles = "CC(C)CN"
+amine_inchikey = "KDSNLYIMUZNERS-UHFFFAOYSA-N"
+
+[DTFZAVPWEVHIQK-UHFFFAOYSA-N]
+imine_smiles = "Brc1cc2c(cc1C=NCCN1CCNCC1)OCO2"
+aldehyde_smiles = "O=Cc1cc2c(cc1Br)OCO2"
+aldehyde_inchikey = "CSQUXTSIDQURDV-UHFFFAOYSA-N"
+amine_smiles = "NCCN1CCNCC1"
+amine_inchikey = "IMUDHTPIFIBORV-UHFFFAOYSA-N"
+
+[ZLQLKMPIDXQGPX-UHFFFAOYSA-N]
+imine_smiles = "Brc1cc2c(cc1C=NC(c1ccccc1)c1ccccc1)OCO2"
+aldehyde_smiles = "O=Cc1cc2c(cc1Br)OCO2"
+aldehyde_inchikey = "CSQUXTSIDQURDV-UHFFFAOYSA-N"
+amine_smiles = "NC(c1ccccc1)c1ccccc1"
+amine_inchikey = "MGHPNCMVUAKAIE-UHFFFAOYSA-N"
+
+[CXAVBYUFJLFETP-UHFFFAOYSA-N]
+imine_smiles = "COc1cccc(CN=Cc2cc3c(cc2Br)OCO3)c1"
+aldehyde_smiles = "O=Cc1cc2c(cc1Br)OCO2"
+aldehyde_inchikey = "CSQUXTSIDQURDV-UHFFFAOYSA-N"
+amine_smiles = "COc1cccc(CN)c1"
+amine_inchikey = "GRRIMVWABNHKBX-UHFFFAOYSA-N"
+
+[ZXHHGUKKNWYGAL-UHFFFAOYSA-N]
+imine_smiles = "Brc1cccc(N=Cc2cc3c(cc2Br)OCO3)c1"
+aldehyde_smiles = "O=Cc1cc2c(cc1Br)OCO2"
+aldehyde_inchikey = "CSQUXTSIDQURDV-UHFFFAOYSA-N"
+amine_smiles = "Nc1cccc(Br)c1"
+amine_inchikey = "DHYHYLGCQVVLOQ-UHFFFAOYSA-N"
+
+[AANSCQPMGHRXBD-UHFFFAOYSA-N]
+imine_smiles = "CC(C)c1cccc(C(C)C)c1N=Cc1cc2c(cc1Br)OCO2"
+aldehyde_smiles = "O=Cc1cc2c(cc1Br)OCO2"
+aldehyde_inchikey = "CSQUXTSIDQURDV-UHFFFAOYSA-N"
+amine_smiles = "CC(C)c1cccc(C(C)C)c1N"
+amine_inchikey = "WKBALTUBRZPIPZ-UHFFFAOYSA-N"
+
+[KFRILYPKWIULIN-UHFFFAOYSA-N]
+imine_smiles = "CN(C)CCCN=Cc1cc2c(cc1Br)OCO2"
+aldehyde_smiles = "O=Cc1cc2c(cc1Br)OCO2"
+aldehyde_inchikey = "CSQUXTSIDQURDV-UHFFFAOYSA-N"
+amine_smiles = "CN(C)CCCN"
+amine_inchikey = "IUNMPGNGSSIWFP-UHFFFAOYSA-N"
+
+[GKSFNBKMBQWVST-UHFFFAOYSA-N]
+imine_smiles = "Fc1ccc(N=Cc2cc3c(cc2Br)OCO3)cc1F"
+aldehyde_smiles = "O=Cc1cc2c(cc1Br)OCO2"
+aldehyde_inchikey = "CSQUXTSIDQURDV-UHFFFAOYSA-N"
+amine_smiles = "Nc1ccc(F)c(F)c1"
+amine_inchikey = "AXNUZKSSQHTNPZ-UHFFFAOYSA-N"
+
+[RVCSVXWRQAAWIF-UHFFFAOYSA-N]
+imine_smiles = "CCCCCCCN=Cc1cc2c(cc1Br)OCO2"
+aldehyde_smiles = "O=Cc1cc2c(cc1Br)OCO2"
+aldehyde_inchikey = "CSQUXTSIDQURDV-UHFFFAOYSA-N"
+amine_smiles = "CCCCCCCN"
+amine_inchikey = "WJYIASZWHGOTOU-UHFFFAOYSA-N"
+
+[PHMUPXLOXNBIAF-UHFFFAOYSA-N]
+imine_smiles = "Brc1cccc(N=Cc2cc3c(cc2Br)OCO3)n1"
+aldehyde_smiles = "O=Cc1cc2c(cc1Br)OCO2"
+aldehyde_inchikey = "CSQUXTSIDQURDV-UHFFFAOYSA-N"
+amine_smiles = "Nc1cccc(Br)n1"
+amine_inchikey = "BKLJUYPLUWUEOQ-UHFFFAOYSA-N"
+
+[FMDBXBXRUUUZHQ-UHFFFAOYSA-N]
+imine_smiles = "CCOC(=O)c1ccc(N=Cc2cc3c(cc2Br)OCO3)cc1"
+aldehyde_smiles = "O=Cc1cc2c(cc1Br)OCO2"
+aldehyde_inchikey = "CSQUXTSIDQURDV-UHFFFAOYSA-N"
+amine_smiles = "CCOC(=O)c1ccc(N)cc1"
+amine_inchikey = "BLFLLBZGZJTVJG-UHFFFAOYSA-N"
+
+[YORFEPUXXBYHTR-UHFFFAOYSA-N]
+imine_smiles = "COc1ccc(OC)c(N=Cc2cc3c(cc2Br)OCO3)c1"
+aldehyde_smiles = "O=Cc1cc2c(cc1Br)OCO2"
+aldehyde_inchikey = "CSQUXTSIDQURDV-UHFFFAOYSA-N"
+amine_smiles = "COc1ccc(OC)c(N)c1"
+amine_inchikey = "NAZDVUBIEPVUKE-UHFFFAOYSA-N"
+
+[KCPDFWWADWVQPO-UHFFFAOYSA-N]
+imine_smiles = "N#Cc1ccc(N=Cc2cc3c(cc2Br)OCO3)cc1"
+aldehyde_smiles = "O=Cc1cc2c(cc1Br)OCO2"
+aldehyde_inchikey = "CSQUXTSIDQURDV-UHFFFAOYSA-N"
+amine_smiles = "N#Cc1ccc(N)cc1"
+amine_inchikey = "YBAZINRZQSAIAY-UHFFFAOYSA-N"
+
+[SFVIEKSPICMNOK-UHFFFAOYSA-N]
+imine_smiles = "Clc1cccc(Cl)c1N=Cc1cc2c(cc1Br)OCO2"
+aldehyde_smiles = "O=Cc1cc2c(cc1Br)OCO2"
+aldehyde_inchikey = "CSQUXTSIDQURDV-UHFFFAOYSA-N"
+amine_smiles = "Nc1c(Cl)cccc1Cl"
+amine_inchikey = "JDMFXJULNGEPOI-UHFFFAOYSA-N"
+
+[FXFIASFVPIQCPU-UHFFFAOYSA-N]
+imine_smiles = "Cc1cc(N=Cc2cc3c(cc2Br)OCO3)n(C)n1"
+aldehyde_smiles = "O=Cc1cc2c(cc1Br)OCO2"
+aldehyde_inchikey = "CSQUXTSIDQURDV-UHFFFAOYSA-N"
+amine_smiles = "Cc1cc(N)n(C)n1"
+amine_inchikey = "ZFDGMMZLXSFNFU-UHFFFAOYSA-N"
+
+[QVRQEZHHOLYMLY-UHFFFAOYSA-N]
+imine_smiles = "CCOC(=O)c1c(C)csc1N=Cc1cc2c(cc1Br)OCO2"
+aldehyde_smiles = "O=Cc1cc2c(cc1Br)OCO2"
+aldehyde_inchikey = "CSQUXTSIDQURDV-UHFFFAOYSA-N"
+amine_smiles = "CCOC(=O)c1c(C)csc1N"
+amine_inchikey = "ILYCZKOBLRJJSW-UHFFFAOYSA-N"
+
+[MGWNJZFYEFQBOZ-UHFFFAOYSA-N]
+imine_smiles = "Brc1cc2c(cc1C=NCc1ccccc1)OCO2"
+aldehyde_smiles = "O=Cc1cc2c(cc1Br)OCO2"
+aldehyde_inchikey = "CSQUXTSIDQURDV-UHFFFAOYSA-N"
+amine_smiles = "NCc1ccccc1"
+amine_inchikey = "WGQKYBSKWIADBV-UHFFFAOYSA-N"
+
+[ISHTYKSXOPWVLC-UHFFFAOYSA-N]
+imine_smiles = "COC(=O)c1ccc(N=Cc2cc(Cl)ccc2Cl)cc1"
+aldehyde_smiles = "O=Cc1cc(Cl)ccc1Cl"
+aldehyde_inchikey = "BUXHYMZMVMNDMG-UHFFFAOYSA-N"
+amine_smiles = "COC(=O)c1ccc(N)cc1"
+amine_inchikey = "LZXXNPOYQCLXRS-UHFFFAOYSA-N"
+
+[PCIQZNRFOCGZFO-UHFFFAOYSA-N]
+imine_smiles = "CCN(CC)CCOC(=O)c1ccc(N=Cc2cc(Cl)ccc2Cl)cc1"
+aldehyde_smiles = "O=Cc1cc(Cl)ccc1Cl"
+aldehyde_inchikey = "BUXHYMZMVMNDMG-UHFFFAOYSA-N"
+amine_smiles = "CCN(CC)CCOC(=O)c1ccc(N)cc1"
+amine_inchikey = "MFDFERRIHVXMIY-UHFFFAOYSA-N"
+
+[XBCQMCXZOVMCEY-UHFFFAOYSA-N]
+imine_smiles = "CC(C)c1ccc(N=Cc2cc(Cl)ccc2Cl)cc1"
+aldehyde_smiles = "O=Cc1cc(Cl)ccc1Cl"
+aldehyde_inchikey = "BUXHYMZMVMNDMG-UHFFFAOYSA-N"
+amine_smiles = "CC(C)c1ccc(N)cc1"
+amine_inchikey = "LRTFPLFDLJYEKT-UHFFFAOYSA-N"
+
+[SJENJVKXBWOYGH-UHFFFAOYSA-N]
+imine_smiles = "CC(C)CN=Cc1cc(Cl)ccc1Cl"
+aldehyde_smiles = "O=Cc1cc(Cl)ccc1Cl"
+aldehyde_inchikey = "BUXHYMZMVMNDMG-UHFFFAOYSA-N"
+amine_smiles = "CC(C)CN"
+amine_inchikey = "KDSNLYIMUZNERS-UHFFFAOYSA-N"
+
+[BOKCAPFHRGDXQC-UHFFFAOYSA-N]
+imine_smiles = "Clc1ccc(Cl)c(C=NCCN2CCNCC2)c1"
+aldehyde_smiles = "O=Cc1cc(Cl)ccc1Cl"
+aldehyde_inchikey = "BUXHYMZMVMNDMG-UHFFFAOYSA-N"
+amine_smiles = "NCCN1CCNCC1"
+amine_inchikey = "IMUDHTPIFIBORV-UHFFFAOYSA-N"
+
+[AHRCEWMQMVNUSY-UHFFFAOYSA-N]
+imine_smiles = "Clc1ccc(Cl)c(C=NC(c2ccccc2)c2ccccc2)c1"
+aldehyde_smiles = "O=Cc1cc(Cl)ccc1Cl"
+aldehyde_inchikey = "BUXHYMZMVMNDMG-UHFFFAOYSA-N"
+amine_smiles = "NC(c1ccccc1)c1ccccc1"
+amine_inchikey = "MGHPNCMVUAKAIE-UHFFFAOYSA-N"
+
+[DCLNWKPYOXEBSP-UHFFFAOYSA-N]
+imine_smiles = "COc1cccc(CN=Cc2cc(Cl)ccc2Cl)c1"
+aldehyde_smiles = "O=Cc1cc(Cl)ccc1Cl"
+aldehyde_inchikey = "BUXHYMZMVMNDMG-UHFFFAOYSA-N"
+amine_smiles = "COc1cccc(CN)c1"
+amine_inchikey = "GRRIMVWABNHKBX-UHFFFAOYSA-N"
+
+[PROWRZMVRRWHMZ-UHFFFAOYSA-N]
+imine_smiles = "Clc1ccc(Cl)c(C=Nc2cccc(Br)c2)c1"
+aldehyde_smiles = "O=Cc1cc(Cl)ccc1Cl"
+aldehyde_inchikey = "BUXHYMZMVMNDMG-UHFFFAOYSA-N"
+amine_smiles = "Nc1cccc(Br)c1"
+amine_inchikey = "DHYHYLGCQVVLOQ-UHFFFAOYSA-N"
+
+[BWWAJRWZFHFOCH-UHFFFAOYSA-N]
+imine_smiles = "CC(C)c1cccc(C(C)C)c1N=Cc1cc(Cl)ccc1Cl"
+aldehyde_smiles = "O=Cc1cc(Cl)ccc1Cl"
+aldehyde_inchikey = "BUXHYMZMVMNDMG-UHFFFAOYSA-N"
+amine_smiles = "CC(C)c1cccc(C(C)C)c1N"
+amine_inchikey = "WKBALTUBRZPIPZ-UHFFFAOYSA-N"
+
+[SHXWWXAJFUQTKR-UHFFFAOYSA-N]
+imine_smiles = "CN(C)CCCN=Cc1cc(Cl)ccc1Cl"
+aldehyde_smiles = "O=Cc1cc(Cl)ccc1Cl"
+aldehyde_inchikey = "BUXHYMZMVMNDMG-UHFFFAOYSA-N"
+amine_smiles = "CN(C)CCCN"
+amine_inchikey = "IUNMPGNGSSIWFP-UHFFFAOYSA-N"
+
+[GJYPQILCDVYUHK-UHFFFAOYSA-N]
+imine_smiles = "Fc1ccc(N=Cc2cc(Cl)ccc2Cl)cc1F"
+aldehyde_smiles = "O=Cc1cc(Cl)ccc1Cl"
+aldehyde_inchikey = "BUXHYMZMVMNDMG-UHFFFAOYSA-N"
+amine_smiles = "Nc1ccc(F)c(F)c1"
+amine_inchikey = "AXNUZKSSQHTNPZ-UHFFFAOYSA-N"
+
+[KQROIOMPPAMJAW-UHFFFAOYSA-N]
+imine_smiles = "CCCCCCCN=Cc1cc(Cl)ccc1Cl"
+aldehyde_smiles = "O=Cc1cc(Cl)ccc1Cl"
+aldehyde_inchikey = "BUXHYMZMVMNDMG-UHFFFAOYSA-N"
+amine_smiles = "CCCCCCCN"
+amine_inchikey = "WJYIASZWHGOTOU-UHFFFAOYSA-N"
+
+[PISQLOAJFOHNDM-UHFFFAOYSA-N]
+imine_smiles = "Clc1ccc(Cl)c(C=Nc2cccc(Br)n2)c1"
+aldehyde_smiles = "O=Cc1cc(Cl)ccc1Cl"
+aldehyde_inchikey = "BUXHYMZMVMNDMG-UHFFFAOYSA-N"
+amine_smiles = "Nc1cccc(Br)n1"
+amine_inchikey = "BKLJUYPLUWUEOQ-UHFFFAOYSA-N"
+
+[OACCVBPIUVBTOA-UHFFFAOYSA-N]
+imine_smiles = "CCOC(=O)c1ccc(N=Cc2cc(Cl)ccc2Cl)cc1"
+aldehyde_smiles = "O=Cc1cc(Cl)ccc1Cl"
+aldehyde_inchikey = "BUXHYMZMVMNDMG-UHFFFAOYSA-N"
+amine_smiles = "CCOC(=O)c1ccc(N)cc1"
+amine_inchikey = "BLFLLBZGZJTVJG-UHFFFAOYSA-N"
+
+[URPGIBWPVLJXQJ-UHFFFAOYSA-N]
+imine_smiles = "COc1ccc(OC)c(N=Cc2cc(Cl)ccc2Cl)c1"
+aldehyde_smiles = "O=Cc1cc(Cl)ccc1Cl"
+aldehyde_inchikey = "BUXHYMZMVMNDMG-UHFFFAOYSA-N"
+amine_smiles = "COc1ccc(OC)c(N)c1"
+amine_inchikey = "NAZDVUBIEPVUKE-UHFFFAOYSA-N"
+
+[LPQCIVXYNQBXGH-UHFFFAOYSA-N]
+imine_smiles = "N#Cc1ccc(N=Cc2cc(Cl)ccc2Cl)cc1"
+aldehyde_smiles = "O=Cc1cc(Cl)ccc1Cl"
+aldehyde_inchikey = "BUXHYMZMVMNDMG-UHFFFAOYSA-N"
+amine_smiles = "N#Cc1ccc(N)cc1"
+amine_inchikey = "YBAZINRZQSAIAY-UHFFFAOYSA-N"
+
+[OVBKQWCRPJNCIF-UHFFFAOYSA-N]
+imine_smiles = "Clc1ccc(Cl)c(C=Nc2c(Cl)cccc2Cl)c1"
+aldehyde_smiles = "O=Cc1cc(Cl)ccc1Cl"
+aldehyde_inchikey = "BUXHYMZMVMNDMG-UHFFFAOYSA-N"
+amine_smiles = "Nc1c(Cl)cccc1Cl"
+amine_inchikey = "JDMFXJULNGEPOI-UHFFFAOYSA-N"
+
+[SDWANBFCJTXYIR-UHFFFAOYSA-N]
+imine_smiles = "Cc1cc(N=Cc2cc(Cl)ccc2Cl)n(C)n1"
+aldehyde_smiles = "O=Cc1cc(Cl)ccc1Cl"
+aldehyde_inchikey = "BUXHYMZMVMNDMG-UHFFFAOYSA-N"
+amine_smiles = "Cc1cc(N)n(C)n1"
+amine_inchikey = "ZFDGMMZLXSFNFU-UHFFFAOYSA-N"
+
+[MEWWIPRGPHXXAZ-UHFFFAOYSA-N]
+imine_smiles = "CCOC(=O)c1c(C)csc1N=Cc1cc(Cl)ccc1Cl"
+aldehyde_smiles = "O=Cc1cc(Cl)ccc1Cl"
+aldehyde_inchikey = "BUXHYMZMVMNDMG-UHFFFAOYSA-N"
+amine_smiles = "CCOC(=O)c1c(C)csc1N"
+amine_inchikey = "ILYCZKOBLRJJSW-UHFFFAOYSA-N"
+
+[YGCFFEGTMOTPEM-UHFFFAOYSA-N]
+imine_smiles = "Clc1ccc(Cl)c(C=NCc2ccccc2)c1"
+aldehyde_smiles = "O=Cc1cc(Cl)ccc1Cl"
+aldehyde_inchikey = "BUXHYMZMVMNDMG-UHFFFAOYSA-N"
+amine_smiles = "NCc1ccccc1"
+amine_inchikey = "WGQKYBSKWIADBV-UHFFFAOYSA-N"
+
+[JSVZYUGNKDELSC-UHFFFAOYSA-N]
+imine_smiles = "COC(=O)c1ccc(N=Cc2cc(Br)cc(Br)c2O)cc1"
+aldehyde_smiles = "O=Cc1cc(Br)cc(Br)c1O"
+aldehyde_inchikey = "JHZOXYGFQMROFJ-UHFFFAOYSA-N"
+amine_smiles = "COC(=O)c1ccc(N)cc1"
+amine_inchikey = "LZXXNPOYQCLXRS-UHFFFAOYSA-N"
+
+[MHXSTFVXSGWPLI-UHFFFAOYSA-N]
+imine_smiles = "CCN(CC)CCOC(=O)c1ccc(N=Cc2cc(Br)cc(Br)c2O)cc1"
+aldehyde_smiles = "O=Cc1cc(Br)cc(Br)c1O"
+aldehyde_inchikey = "JHZOXYGFQMROFJ-UHFFFAOYSA-N"
+amine_smiles = "CCN(CC)CCOC(=O)c1ccc(N)cc1"
+amine_inchikey = "MFDFERRIHVXMIY-UHFFFAOYSA-N"
+
+[NHEFQINTSSSRMV-UHFFFAOYSA-N]
+imine_smiles = "CC(C)c1ccc(N=Cc2cc(Br)cc(Br)c2O)cc1"
+aldehyde_smiles = "O=Cc1cc(Br)cc(Br)c1O"
+aldehyde_inchikey = "JHZOXYGFQMROFJ-UHFFFAOYSA-N"
+amine_smiles = "CC(C)c1ccc(N)cc1"
+amine_inchikey = "LRTFPLFDLJYEKT-UHFFFAOYSA-N"
+
+[HPNSOUWAYHKTAI-UHFFFAOYSA-N]
+imine_smiles = "CC(C)CN=Cc1cc(Br)cc(Br)c1O"
+aldehyde_smiles = "O=Cc1cc(Br)cc(Br)c1O"
+aldehyde_inchikey = "JHZOXYGFQMROFJ-UHFFFAOYSA-N"
+amine_smiles = "CC(C)CN"
+amine_inchikey = "KDSNLYIMUZNERS-UHFFFAOYSA-N"
+
+[GVXLPDWGRZDNFY-UHFFFAOYSA-N]
+imine_smiles = "Oc1c(Br)cc(Br)cc1C=NCCN1CCNCC1"
+aldehyde_smiles = "O=Cc1cc(Br)cc(Br)c1O"
+aldehyde_inchikey = "JHZOXYGFQMROFJ-UHFFFAOYSA-N"
+amine_smiles = "NCCN1CCNCC1"
+amine_inchikey = "IMUDHTPIFIBORV-UHFFFAOYSA-N"
+
+[YEGSOUWAVHXBCP-UHFFFAOYSA-N]
+imine_smiles = "Oc1c(Br)cc(Br)cc1C=NC(c1ccccc1)c1ccccc1"
+aldehyde_smiles = "O=Cc1cc(Br)cc(Br)c1O"
+aldehyde_inchikey = "JHZOXYGFQMROFJ-UHFFFAOYSA-N"
+amine_smiles = "NC(c1ccccc1)c1ccccc1"
+amine_inchikey = "MGHPNCMVUAKAIE-UHFFFAOYSA-N"
+
+[TTYJNAHQWUHIJF-UHFFFAOYSA-N]
+imine_smiles = "COc1cccc(CN=Cc2cc(Br)cc(Br)c2O)c1"
+aldehyde_smiles = "O=Cc1cc(Br)cc(Br)c1O"
+aldehyde_inchikey = "JHZOXYGFQMROFJ-UHFFFAOYSA-N"
+amine_smiles = "COc1cccc(CN)c1"
+amine_inchikey = "GRRIMVWABNHKBX-UHFFFAOYSA-N"
+
+[KAKDXCHSIBMPGM-UHFFFAOYSA-N]
+imine_smiles = "Oc1c(Br)cc(Br)cc1C=Nc1cccc(Br)c1"
+aldehyde_smiles = "O=Cc1cc(Br)cc(Br)c1O"
+aldehyde_inchikey = "JHZOXYGFQMROFJ-UHFFFAOYSA-N"
+amine_smiles = "Nc1cccc(Br)c1"
+amine_inchikey = "DHYHYLGCQVVLOQ-UHFFFAOYSA-N"
+
+[SZLNIMRDANSTFY-UHFFFAOYSA-N]
+imine_smiles = "CC(C)c1cccc(C(C)C)c1N=Cc1cc(Br)cc(Br)c1O"
+aldehyde_smiles = "O=Cc1cc(Br)cc(Br)c1O"
+aldehyde_inchikey = "JHZOXYGFQMROFJ-UHFFFAOYSA-N"
+amine_smiles = "CC(C)c1cccc(C(C)C)c1N"
+amine_inchikey = "WKBALTUBRZPIPZ-UHFFFAOYSA-N"
+
+[GQDKGOHEECWMOP-UHFFFAOYSA-N]
+imine_smiles = "CN(C)CCCN=Cc1cc(Br)cc(Br)c1O"
+aldehyde_smiles = "O=Cc1cc(Br)cc(Br)c1O"
+aldehyde_inchikey = "JHZOXYGFQMROFJ-UHFFFAOYSA-N"
+amine_smiles = "CN(C)CCCN"
+amine_inchikey = "IUNMPGNGSSIWFP-UHFFFAOYSA-N"
+
+[KAPQETCFMCSDHC-UHFFFAOYSA-N]
+imine_smiles = "Oc1c(Br)cc(Br)cc1C=Nc1ccc(F)c(F)c1"
+aldehyde_smiles = "O=Cc1cc(Br)cc(Br)c1O"
+aldehyde_inchikey = "JHZOXYGFQMROFJ-UHFFFAOYSA-N"
+amine_smiles = "Nc1ccc(F)c(F)c1"
+amine_inchikey = "AXNUZKSSQHTNPZ-UHFFFAOYSA-N"
+
+[VGAXKYWIMMLWEF-UHFFFAOYSA-N]
+imine_smiles = "CCCCCCCN=Cc1cc(Br)cc(Br)c1O"
+aldehyde_smiles = "O=Cc1cc(Br)cc(Br)c1O"
+aldehyde_inchikey = "JHZOXYGFQMROFJ-UHFFFAOYSA-N"
+amine_smiles = "CCCCCCCN"
+amine_inchikey = "WJYIASZWHGOTOU-UHFFFAOYSA-N"
+
+[VHIXFCGJJGAQMP-UHFFFAOYSA-N]
+imine_smiles = "Oc1c(Br)cc(Br)cc1C=Nc1cccc(Br)n1"
+aldehyde_smiles = "O=Cc1cc(Br)cc(Br)c1O"
+aldehyde_inchikey = "JHZOXYGFQMROFJ-UHFFFAOYSA-N"
+amine_smiles = "Nc1cccc(Br)n1"
+amine_inchikey = "BKLJUYPLUWUEOQ-UHFFFAOYSA-N"
+
+[JYVHDSRUOTWITJ-UHFFFAOYSA-N]
+imine_smiles = "CCOC(=O)c1ccc(N=Cc2cc(Br)cc(Br)c2O)cc1"
+aldehyde_smiles = "O=Cc1cc(Br)cc(Br)c1O"
+aldehyde_inchikey = "JHZOXYGFQMROFJ-UHFFFAOYSA-N"
+amine_smiles = "CCOC(=O)c1ccc(N)cc1"
+amine_inchikey = "BLFLLBZGZJTVJG-UHFFFAOYSA-N"
+
+[LROCBVLCQOXGHD-UHFFFAOYSA-N]
+imine_smiles = "COc1ccc(OC)c(N=Cc2cc(Br)cc(Br)c2O)c1"
+aldehyde_smiles = "O=Cc1cc(Br)cc(Br)c1O"
+aldehyde_inchikey = "JHZOXYGFQMROFJ-UHFFFAOYSA-N"
+amine_smiles = "COc1ccc(OC)c(N)c1"
+amine_inchikey = "NAZDVUBIEPVUKE-UHFFFAOYSA-N"
+
+[GAUOEZHAYXXBJG-UHFFFAOYSA-N]
+imine_smiles = "N#Cc1ccc(N=Cc2cc(Br)cc(Br)c2O)cc1"
+aldehyde_smiles = "O=Cc1cc(Br)cc(Br)c1O"
+aldehyde_inchikey = "JHZOXYGFQMROFJ-UHFFFAOYSA-N"
+amine_smiles = "N#Cc1ccc(N)cc1"
+amine_inchikey = "YBAZINRZQSAIAY-UHFFFAOYSA-N"
+
+[LRESWKWYWJGXEH-UHFFFAOYSA-N]
+imine_smiles = "Oc1c(Br)cc(Br)cc1C=Nc1c(Cl)cccc1Cl"
+aldehyde_smiles = "O=Cc1cc(Br)cc(Br)c1O"
+aldehyde_inchikey = "JHZOXYGFQMROFJ-UHFFFAOYSA-N"
+amine_smiles = "Nc1c(Cl)cccc1Cl"
+amine_inchikey = "JDMFXJULNGEPOI-UHFFFAOYSA-N"
+
+[DXCMVPONUKIDJK-UHFFFAOYSA-N]
+imine_smiles = "Cc1cc(N=Cc2cc(Br)cc(Br)c2O)n(C)n1"
+aldehyde_smiles = "O=Cc1cc(Br)cc(Br)c1O"
+aldehyde_inchikey = "JHZOXYGFQMROFJ-UHFFFAOYSA-N"
+amine_smiles = "Cc1cc(N)n(C)n1"
+amine_inchikey = "ZFDGMMZLXSFNFU-UHFFFAOYSA-N"
+
+[BGIDSLYVVHOFHJ-UHFFFAOYSA-N]
+imine_smiles = "CCOC(=O)c1c(C)csc1N=Cc1cc(Br)cc(Br)c1O"
+aldehyde_smiles = "O=Cc1cc(Br)cc(Br)c1O"
+aldehyde_inchikey = "JHZOXYGFQMROFJ-UHFFFAOYSA-N"
+amine_smiles = "CCOC(=O)c1c(C)csc1N"
+amine_inchikey = "ILYCZKOBLRJJSW-UHFFFAOYSA-N"
+
+[MBAKLDOTTWOQOV-UHFFFAOYSA-N]
+imine_smiles = "Oc1c(Br)cc(Br)cc1C=NCc1ccccc1"
+aldehyde_smiles = "O=Cc1cc(Br)cc(Br)c1O"
+aldehyde_inchikey = "JHZOXYGFQMROFJ-UHFFFAOYSA-N"
+amine_smiles = "NCc1ccccc1"
+amine_inchikey = "WGQKYBSKWIADBV-UHFFFAOYSA-N"
+
+[BXVRUMDLZGDDGH-UHFFFAOYSA-N]
+imine_smiles = "COC(=O)c1ccc(N=Cc2ccc(C(C)C)cc2)cc1"
+aldehyde_smiles = "CC(C)c1ccc(C=O)cc1"
+aldehyde_inchikey = "WTWBUQJHJGUZCY-UHFFFAOYSA-N"
+amine_smiles = "COC(=O)c1ccc(N)cc1"
+amine_inchikey = "LZXXNPOYQCLXRS-UHFFFAOYSA-N"
+
+[MLLZASPONXBKQI-UHFFFAOYSA-N]
+imine_smiles = "CCN(CC)CCOC(=O)c1ccc(N=Cc2ccc(C(C)C)cc2)cc1"
+aldehyde_smiles = "CC(C)c1ccc(C=O)cc1"
+aldehyde_inchikey = "WTWBUQJHJGUZCY-UHFFFAOYSA-N"
+amine_smiles = "CCN(CC)CCOC(=O)c1ccc(N)cc1"
+amine_inchikey = "MFDFERRIHVXMIY-UHFFFAOYSA-N"
+
+[AGODBHAOKKOALU-UHFFFAOYSA-N]
+imine_smiles = "CC(C)c1ccc(C=Nc2ccc(C(C)C)cc2)cc1"
+aldehyde_smiles = "CC(C)c1ccc(C=O)cc1"
+aldehyde_inchikey = "WTWBUQJHJGUZCY-UHFFFAOYSA-N"
+amine_smiles = "CC(C)c1ccc(N)cc1"
+amine_inchikey = "LRTFPLFDLJYEKT-UHFFFAOYSA-N"
+
+[AKFISZPFHXYIEQ-UHFFFAOYSA-N]
+imine_smiles = "CC(C)CN=Cc1ccc(C(C)C)cc1"
+aldehyde_smiles = "CC(C)c1ccc(C=O)cc1"
+aldehyde_inchikey = "WTWBUQJHJGUZCY-UHFFFAOYSA-N"
+amine_smiles = "CC(C)CN"
+amine_inchikey = "KDSNLYIMUZNERS-UHFFFAOYSA-N"
+
+[QEJOODJRECBBCX-UHFFFAOYSA-N]
+imine_smiles = "CC(C)c1ccc(C=NCCN2CCNCC2)cc1"
+aldehyde_smiles = "CC(C)c1ccc(C=O)cc1"
+aldehyde_inchikey = "WTWBUQJHJGUZCY-UHFFFAOYSA-N"
+amine_smiles = "NCCN1CCNCC1"
+amine_inchikey = "IMUDHTPIFIBORV-UHFFFAOYSA-N"
+
+[IXVFTEIHMJZFKT-UHFFFAOYSA-N]
+imine_smiles = "CC(C)c1ccc(C=NC(c2ccccc2)c2ccccc2)cc1"
+aldehyde_smiles = "CC(C)c1ccc(C=O)cc1"
+aldehyde_inchikey = "WTWBUQJHJGUZCY-UHFFFAOYSA-N"
+amine_smiles = "NC(c1ccccc1)c1ccccc1"
+amine_inchikey = "MGHPNCMVUAKAIE-UHFFFAOYSA-N"
+
+[FXBGOCFJFDOXMZ-UHFFFAOYSA-N]
+imine_smiles = "COc1cccc(CN=Cc2ccc(C(C)C)cc2)c1"
+aldehyde_smiles = "CC(C)c1ccc(C=O)cc1"
+aldehyde_inchikey = "WTWBUQJHJGUZCY-UHFFFAOYSA-N"
+amine_smiles = "COc1cccc(CN)c1"
+amine_inchikey = "GRRIMVWABNHKBX-UHFFFAOYSA-N"
+
+[OVTXGEDQXQIQDA-UHFFFAOYSA-N]
+imine_smiles = "CC(C)c1ccc(C=Nc2cccc(Br)c2)cc1"
+aldehyde_smiles = "CC(C)c1ccc(C=O)cc1"
+aldehyde_inchikey = "WTWBUQJHJGUZCY-UHFFFAOYSA-N"
+amine_smiles = "Nc1cccc(Br)c1"
+amine_inchikey = "DHYHYLGCQVVLOQ-UHFFFAOYSA-N"
+
+[WRODGTWGUHPDNT-UHFFFAOYSA-N]
+imine_smiles = "CC(C)c1ccc(C=Nc2c(C(C)C)cccc2C(C)C)cc1"
+aldehyde_smiles = "CC(C)c1ccc(C=O)cc1"
+aldehyde_inchikey = "WTWBUQJHJGUZCY-UHFFFAOYSA-N"
+amine_smiles = "CC(C)c1cccc(C(C)C)c1N"
+amine_inchikey = "WKBALTUBRZPIPZ-UHFFFAOYSA-N"
+
+[XSXQTLFWNYUFIM-UHFFFAOYSA-N]
+imine_smiles = "CC(C)c1ccc(C=NCCCN(C)C)cc1"
+aldehyde_smiles = "CC(C)c1ccc(C=O)cc1"
+aldehyde_inchikey = "WTWBUQJHJGUZCY-UHFFFAOYSA-N"
+amine_smiles = "CN(C)CCCN"
+amine_inchikey = "IUNMPGNGSSIWFP-UHFFFAOYSA-N"
+
+[YICQZZQNPWMNDM-UHFFFAOYSA-N]
+imine_smiles = "CC(C)c1ccc(C=Nc2ccc(F)c(F)c2)cc1"
+aldehyde_smiles = "CC(C)c1ccc(C=O)cc1"
+aldehyde_inchikey = "WTWBUQJHJGUZCY-UHFFFAOYSA-N"
+amine_smiles = "Nc1ccc(F)c(F)c1"
+amine_inchikey = "AXNUZKSSQHTNPZ-UHFFFAOYSA-N"
+
+[XJHDDNOWUCMODF-UHFFFAOYSA-N]
+imine_smiles = "CCCCCCCN=Cc1ccc(C(C)C)cc1"
+aldehyde_smiles = "CC(C)c1ccc(C=O)cc1"
+aldehyde_inchikey = "WTWBUQJHJGUZCY-UHFFFAOYSA-N"
+amine_smiles = "CCCCCCCN"
+amine_inchikey = "WJYIASZWHGOTOU-UHFFFAOYSA-N"
+
+[ASTLXGZXWMBFLM-UHFFFAOYSA-N]
+imine_smiles = "CC(C)c1ccc(C=Nc2cccc(Br)n2)cc1"
+aldehyde_smiles = "CC(C)c1ccc(C=O)cc1"
+aldehyde_inchikey = "WTWBUQJHJGUZCY-UHFFFAOYSA-N"
+amine_smiles = "Nc1cccc(Br)n1"
+amine_inchikey = "BKLJUYPLUWUEOQ-UHFFFAOYSA-N"
+
+[YUVFLNRRSKHPJB-UHFFFAOYSA-N]
+imine_smiles = "CCOC(=O)c1ccc(N=Cc2ccc(C(C)C)cc2)cc1"
+aldehyde_smiles = "CC(C)c1ccc(C=O)cc1"
+aldehyde_inchikey = "WTWBUQJHJGUZCY-UHFFFAOYSA-N"
+amine_smiles = "CCOC(=O)c1ccc(N)cc1"
+amine_inchikey = "BLFLLBZGZJTVJG-UHFFFAOYSA-N"
+
+[RMFRRLYJIBRPNG-UHFFFAOYSA-N]
+imine_smiles = "COc1ccc(OC)c(N=Cc2ccc(C(C)C)cc2)c1"
+aldehyde_smiles = "CC(C)c1ccc(C=O)cc1"
+aldehyde_inchikey = "WTWBUQJHJGUZCY-UHFFFAOYSA-N"
+amine_smiles = "COc1ccc(OC)c(N)c1"
+amine_inchikey = "NAZDVUBIEPVUKE-UHFFFAOYSA-N"
+
+[GCUGWSZOFQYSPB-UHFFFAOYSA-N]
+imine_smiles = "CC(C)c1ccc(C=Nc2ccc(C#N)cc2)cc1"
+aldehyde_smiles = "CC(C)c1ccc(C=O)cc1"
+aldehyde_inchikey = "WTWBUQJHJGUZCY-UHFFFAOYSA-N"
+amine_smiles = "N#Cc1ccc(N)cc1"
+amine_inchikey = "YBAZINRZQSAIAY-UHFFFAOYSA-N"
+
+[BAAYGOSIIAABMN-UHFFFAOYSA-N]
+imine_smiles = "CC(C)c1ccc(C=Nc2c(Cl)cccc2Cl)cc1"
+aldehyde_smiles = "CC(C)c1ccc(C=O)cc1"
+aldehyde_inchikey = "WTWBUQJHJGUZCY-UHFFFAOYSA-N"
+amine_smiles = "Nc1c(Cl)cccc1Cl"
+amine_inchikey = "JDMFXJULNGEPOI-UHFFFAOYSA-N"
+
+[GHRHIPUPIZWIQU-UHFFFAOYSA-N]
+imine_smiles = "Cc1cc(N=Cc2ccc(C(C)C)cc2)n(C)n1"
+aldehyde_smiles = "CC(C)c1ccc(C=O)cc1"
+aldehyde_inchikey = "WTWBUQJHJGUZCY-UHFFFAOYSA-N"
+amine_smiles = "Cc1cc(N)n(C)n1"
+amine_inchikey = "ZFDGMMZLXSFNFU-UHFFFAOYSA-N"
+
+[OBAAGLFYTVQTMM-UHFFFAOYSA-N]
+imine_smiles = "CCOC(=O)c1c(C)csc1N=Cc1ccc(C(C)C)cc1"
+aldehyde_smiles = "CC(C)c1ccc(C=O)cc1"
+aldehyde_inchikey = "WTWBUQJHJGUZCY-UHFFFAOYSA-N"
+amine_smiles = "CCOC(=O)c1c(C)csc1N"
+amine_inchikey = "ILYCZKOBLRJJSW-UHFFFAOYSA-N"
+
+[IMPALWMMMKBTQP-UHFFFAOYSA-N]
+imine_smiles = "CC(C)c1ccc(C=NCc2ccccc2)cc1"
+aldehyde_smiles = "CC(C)c1ccc(C=O)cc1"
+aldehyde_inchikey = "WTWBUQJHJGUZCY-UHFFFAOYSA-N"
+amine_smiles = "NCc1ccccc1"
+amine_inchikey = "WGQKYBSKWIADBV-UHFFFAOYSA-N"
+
+[UCBLYOVKZZTBIF-UHFFFAOYSA-N]
+imine_smiles = "COC(=O)c1ccc(N=Cc2ccccc2C(=O)OC)cc1"
+aldehyde_smiles = "COC(=O)c1ccccc1C=O"
+aldehyde_inchikey = "YRMODRRGEUGHTF-UHFFFAOYSA-N"
+amine_smiles = "COC(=O)c1ccc(N)cc1"
+amine_inchikey = "LZXXNPOYQCLXRS-UHFFFAOYSA-N"
+
+[KKGIVRIDQCYEGI-UHFFFAOYSA-N]
+imine_smiles = "CCN(CC)CCOC(=O)c1ccc(N=Cc2ccccc2C(=O)OC)cc1"
+aldehyde_smiles = "COC(=O)c1ccccc1C=O"
+aldehyde_inchikey = "YRMODRRGEUGHTF-UHFFFAOYSA-N"
+amine_smiles = "CCN(CC)CCOC(=O)c1ccc(N)cc1"
+amine_inchikey = "MFDFERRIHVXMIY-UHFFFAOYSA-N"
+
+[KHXKUKVRQYEQNF-UHFFFAOYSA-N]
+imine_smiles = "COC(=O)c1ccccc1C=Nc1ccc(C(C)C)cc1"
+aldehyde_smiles = "COC(=O)c1ccccc1C=O"
+aldehyde_inchikey = "YRMODRRGEUGHTF-UHFFFAOYSA-N"
+amine_smiles = "CC(C)c1ccc(N)cc1"
+amine_inchikey = "LRTFPLFDLJYEKT-UHFFFAOYSA-N"
+
+[NXHLQBANRLGSKA-UHFFFAOYSA-N]
+imine_smiles = "COC(=O)c1ccccc1C=NCC(C)C"
+aldehyde_smiles = "COC(=O)c1ccccc1C=O"
+aldehyde_inchikey = "YRMODRRGEUGHTF-UHFFFAOYSA-N"
+amine_smiles = "CC(C)CN"
+amine_inchikey = "KDSNLYIMUZNERS-UHFFFAOYSA-N"
+
+[VWXCJMXPEWWJMY-UHFFFAOYSA-N]
+imine_smiles = "COC(=O)c1ccccc1C=NCCN1CCNCC1"
+aldehyde_smiles = "COC(=O)c1ccccc1C=O"
+aldehyde_inchikey = "YRMODRRGEUGHTF-UHFFFAOYSA-N"
+amine_smiles = "NCCN1CCNCC1"
+amine_inchikey = "IMUDHTPIFIBORV-UHFFFAOYSA-N"
+
+[SMROARCWFARHIP-UHFFFAOYSA-N]
+imine_smiles = "COC(=O)c1ccccc1C=NC(c1ccccc1)c1ccccc1"
+aldehyde_smiles = "COC(=O)c1ccccc1C=O"
+aldehyde_inchikey = "YRMODRRGEUGHTF-UHFFFAOYSA-N"
+amine_smiles = "NC(c1ccccc1)c1ccccc1"
+amine_inchikey = "MGHPNCMVUAKAIE-UHFFFAOYSA-N"
+
+[NDZSIAXOORILDJ-UHFFFAOYSA-N]
+imine_smiles = "COC(=O)c1ccccc1C=NCc1cccc(OC)c1"
+aldehyde_smiles = "COC(=O)c1ccccc1C=O"
+aldehyde_inchikey = "YRMODRRGEUGHTF-UHFFFAOYSA-N"
+amine_smiles = "COc1cccc(CN)c1"
+amine_inchikey = "GRRIMVWABNHKBX-UHFFFAOYSA-N"
+
+[OOSZLBPEVCOMJS-UHFFFAOYSA-N]
+imine_smiles = "COC(=O)c1ccccc1C=Nc1cccc(Br)c1"
+aldehyde_smiles = "COC(=O)c1ccccc1C=O"
+aldehyde_inchikey = "YRMODRRGEUGHTF-UHFFFAOYSA-N"
+amine_smiles = "Nc1cccc(Br)c1"
+amine_inchikey = "DHYHYLGCQVVLOQ-UHFFFAOYSA-N"
+
+[NZRYGJJHISHNRB-UHFFFAOYSA-N]
+imine_smiles = "COC(=O)c1ccccc1C=Nc1c(C(C)C)cccc1C(C)C"
+aldehyde_smiles = "COC(=O)c1ccccc1C=O"
+aldehyde_inchikey = "YRMODRRGEUGHTF-UHFFFAOYSA-N"
+amine_smiles = "CC(C)c1cccc(C(C)C)c1N"
+amine_inchikey = "WKBALTUBRZPIPZ-UHFFFAOYSA-N"
+
+[WWNMFGXXNSVBCF-UHFFFAOYSA-N]
+imine_smiles = "COC(=O)c1ccccc1C=NCCCN(C)C"
+aldehyde_smiles = "COC(=O)c1ccccc1C=O"
+aldehyde_inchikey = "YRMODRRGEUGHTF-UHFFFAOYSA-N"
+amine_smiles = "CN(C)CCCN"
+amine_inchikey = "IUNMPGNGSSIWFP-UHFFFAOYSA-N"
+
+[GHPHVWXAEHVHBG-UHFFFAOYSA-N]
+imine_smiles = "COC(=O)c1ccccc1C=Nc1ccc(F)c(F)c1"
+aldehyde_smiles = "COC(=O)c1ccccc1C=O"
+aldehyde_inchikey = "YRMODRRGEUGHTF-UHFFFAOYSA-N"
+amine_smiles = "Nc1ccc(F)c(F)c1"
+amine_inchikey = "AXNUZKSSQHTNPZ-UHFFFAOYSA-N"
+
+[LPPSGAWGVGMPSV-UHFFFAOYSA-N]
+imine_smiles = "CCCCCCCN=Cc1ccccc1C(=O)OC"
+aldehyde_smiles = "COC(=O)c1ccccc1C=O"
+aldehyde_inchikey = "YRMODRRGEUGHTF-UHFFFAOYSA-N"
+amine_smiles = "CCCCCCCN"
+amine_inchikey = "WJYIASZWHGOTOU-UHFFFAOYSA-N"
+
+[CYADLJLSGADMJH-UHFFFAOYSA-N]
+imine_smiles = "COC(=O)c1ccccc1C=Nc1cccc(Br)n1"
+aldehyde_smiles = "COC(=O)c1ccccc1C=O"
+aldehyde_inchikey = "YRMODRRGEUGHTF-UHFFFAOYSA-N"
+amine_smiles = "Nc1cccc(Br)n1"
+amine_inchikey = "BKLJUYPLUWUEOQ-UHFFFAOYSA-N"
+
+[MJXOEABPGSCFIT-UHFFFAOYSA-N]
+imine_smiles = "CCOC(=O)c1ccc(N=Cc2ccccc2C(=O)OC)cc1"
+aldehyde_smiles = "COC(=O)c1ccccc1C=O"
+aldehyde_inchikey = "YRMODRRGEUGHTF-UHFFFAOYSA-N"
+amine_smiles = "CCOC(=O)c1ccc(N)cc1"
+amine_inchikey = "BLFLLBZGZJTVJG-UHFFFAOYSA-N"
+
+[VFGGOTFOTSKOMP-UHFFFAOYSA-N]
+imine_smiles = "COC(=O)c1ccccc1C=Nc1cc(OC)ccc1OC"
+aldehyde_smiles = "COC(=O)c1ccccc1C=O"
+aldehyde_inchikey = "YRMODRRGEUGHTF-UHFFFAOYSA-N"
+amine_smiles = "COc1ccc(OC)c(N)c1"
+amine_inchikey = "NAZDVUBIEPVUKE-UHFFFAOYSA-N"
+
+[MCWPOGDZWDJITN-UHFFFAOYSA-N]
+imine_smiles = "COC(=O)c1ccccc1C=Nc1ccc(C#N)cc1"
+aldehyde_smiles = "COC(=O)c1ccccc1C=O"
+aldehyde_inchikey = "YRMODRRGEUGHTF-UHFFFAOYSA-N"
+amine_smiles = "N#Cc1ccc(N)cc1"
+amine_inchikey = "YBAZINRZQSAIAY-UHFFFAOYSA-N"
+
+[BVJXLDOOKVYDSE-UHFFFAOYSA-N]
+imine_smiles = "COC(=O)c1ccccc1C=Nc1c(Cl)cccc1Cl"
+aldehyde_smiles = "COC(=O)c1ccccc1C=O"
+aldehyde_inchikey = "YRMODRRGEUGHTF-UHFFFAOYSA-N"
+amine_smiles = "Nc1c(Cl)cccc1Cl"
+amine_inchikey = "JDMFXJULNGEPOI-UHFFFAOYSA-N"
+
+[UGXMDPFNYAEYBP-UHFFFAOYSA-N]
+imine_smiles = "COC(=O)c1ccccc1C=Nc1cc(C)nn1C"
+aldehyde_smiles = "COC(=O)c1ccccc1C=O"
+aldehyde_inchikey = "YRMODRRGEUGHTF-UHFFFAOYSA-N"
+amine_smiles = "Cc1cc(N)n(C)n1"
+amine_inchikey = "ZFDGMMZLXSFNFU-UHFFFAOYSA-N"
+
+[WJAHBUDSGIRDGY-UHFFFAOYSA-N]
+imine_smiles = "CCOC(=O)c1c(C)csc1N=Cc1ccccc1C(=O)OC"
+aldehyde_smiles = "COC(=O)c1ccccc1C=O"
+aldehyde_inchikey = "YRMODRRGEUGHTF-UHFFFAOYSA-N"
+amine_smiles = "CCOC(=O)c1c(C)csc1N"
+amine_inchikey = "ILYCZKOBLRJJSW-UHFFFAOYSA-N"
+
+[GKXKAKKDVCGDEW-UHFFFAOYSA-N]
+imine_smiles = "COC(=O)c1ccccc1C=NCc1ccccc1"
+aldehyde_smiles = "COC(=O)c1ccccc1C=O"
+aldehyde_inchikey = "YRMODRRGEUGHTF-UHFFFAOYSA-N"
+amine_smiles = "NCc1ccccc1"
+amine_inchikey = "WGQKYBSKWIADBV-UHFFFAOYSA-N"
+
+[FVCJUYSGRRJELJ-UHFFFAOYSA-N]
+imine_smiles = "COC(=O)c1ccc(N=Cc2scnc2C)cc1"
+aldehyde_smiles = "Cc1ncsc1C=O"
+aldehyde_inchikey = "JJVIEMFQPALZOZ-UHFFFAOYSA-N"
+amine_smiles = "COC(=O)c1ccc(N)cc1"
+amine_inchikey = "LZXXNPOYQCLXRS-UHFFFAOYSA-N"
+
+[ROQAWULEYBAKQG-UHFFFAOYSA-N]
+imine_smiles = "CCN(CC)CCOC(=O)c1ccc(N=Cc2scnc2C)cc1"
+aldehyde_smiles = "Cc1ncsc1C=O"
+aldehyde_inchikey = "JJVIEMFQPALZOZ-UHFFFAOYSA-N"
+amine_smiles = "CCN(CC)CCOC(=O)c1ccc(N)cc1"
+amine_inchikey = "MFDFERRIHVXMIY-UHFFFAOYSA-N"
+
+[XMJAENKUKMQHOM-UHFFFAOYSA-N]
+imine_smiles = "Cc1ncsc1C=Nc1ccc(C(C)C)cc1"
+aldehyde_smiles = "Cc1ncsc1C=O"
+aldehyde_inchikey = "JJVIEMFQPALZOZ-UHFFFAOYSA-N"
+amine_smiles = "CC(C)c1ccc(N)cc1"
+amine_inchikey = "LRTFPLFDLJYEKT-UHFFFAOYSA-N"
+
+[YWBQIPIQXYUUOH-UHFFFAOYSA-N]
+imine_smiles = "Cc1ncsc1C=NCC(C)C"
+aldehyde_smiles = "Cc1ncsc1C=O"
+aldehyde_inchikey = "JJVIEMFQPALZOZ-UHFFFAOYSA-N"
+amine_smiles = "CC(C)CN"
+amine_inchikey = "KDSNLYIMUZNERS-UHFFFAOYSA-N"
+
+[MRNGRLPAKUBNFH-UHFFFAOYSA-N]
+imine_smiles = "Cc1ncsc1C=NCCN1CCNCC1"
+aldehyde_smiles = "Cc1ncsc1C=O"
+aldehyde_inchikey = "JJVIEMFQPALZOZ-UHFFFAOYSA-N"
+amine_smiles = "NCCN1CCNCC1"
+amine_inchikey = "IMUDHTPIFIBORV-UHFFFAOYSA-N"
+
+[MRQJEFCDGUEUQL-UHFFFAOYSA-N]
+imine_smiles = "Cc1ncsc1C=NC(c1ccccc1)c1ccccc1"
+aldehyde_smiles = "Cc1ncsc1C=O"
+aldehyde_inchikey = "JJVIEMFQPALZOZ-UHFFFAOYSA-N"
+amine_smiles = "NC(c1ccccc1)c1ccccc1"
+amine_inchikey = "MGHPNCMVUAKAIE-UHFFFAOYSA-N"
+
+[YBZIQSILDNXFEG-UHFFFAOYSA-N]
+imine_smiles = "COc1cccc(CN=Cc2scnc2C)c1"
+aldehyde_smiles = "Cc1ncsc1C=O"
+aldehyde_inchikey = "JJVIEMFQPALZOZ-UHFFFAOYSA-N"
+amine_smiles = "COc1cccc(CN)c1"
+amine_inchikey = "GRRIMVWABNHKBX-UHFFFAOYSA-N"
+
+[SDYZDUPMHCDXKD-UHFFFAOYSA-N]
+imine_smiles = "Cc1ncsc1C=Nc1cccc(Br)c1"
+aldehyde_smiles = "Cc1ncsc1C=O"
+aldehyde_inchikey = "JJVIEMFQPALZOZ-UHFFFAOYSA-N"
+amine_smiles = "Nc1cccc(Br)c1"
+amine_inchikey = "DHYHYLGCQVVLOQ-UHFFFAOYSA-N"
+
+[GPPCJSXCLLQZJY-UHFFFAOYSA-N]
+imine_smiles = "Cc1ncsc1C=Nc1c(C(C)C)cccc1C(C)C"
+aldehyde_smiles = "Cc1ncsc1C=O"
+aldehyde_inchikey = "JJVIEMFQPALZOZ-UHFFFAOYSA-N"
+amine_smiles = "CC(C)c1cccc(C(C)C)c1N"
+amine_inchikey = "WKBALTUBRZPIPZ-UHFFFAOYSA-N"
+
+[BCILDUJIMRRTRO-UHFFFAOYSA-N]
+imine_smiles = "Cc1ncsc1C=NCCCN(C)C"
+aldehyde_smiles = "Cc1ncsc1C=O"
+aldehyde_inchikey = "JJVIEMFQPALZOZ-UHFFFAOYSA-N"
+amine_smiles = "CN(C)CCCN"
+amine_inchikey = "IUNMPGNGSSIWFP-UHFFFAOYSA-N"
+
+[RKESLIDPLPSKJO-UHFFFAOYSA-N]
+imine_smiles = "Cc1ncsc1C=Nc1ccc(F)c(F)c1"
+aldehyde_smiles = "Cc1ncsc1C=O"
+aldehyde_inchikey = "JJVIEMFQPALZOZ-UHFFFAOYSA-N"
+amine_smiles = "Nc1ccc(F)c(F)c1"
+amine_inchikey = "AXNUZKSSQHTNPZ-UHFFFAOYSA-N"
+
+[FBEACDQZRDJZDS-UHFFFAOYSA-N]
+imine_smiles = "CCCCCCCN=Cc1scnc1C"
+aldehyde_smiles = "Cc1ncsc1C=O"
+aldehyde_inchikey = "JJVIEMFQPALZOZ-UHFFFAOYSA-N"
+amine_smiles = "CCCCCCCN"
+amine_inchikey = "WJYIASZWHGOTOU-UHFFFAOYSA-N"
+
+[XGOMMGHCHOQEJB-UHFFFAOYSA-N]
+imine_smiles = "Cc1ncsc1C=Nc1cccc(Br)n1"
+aldehyde_smiles = "Cc1ncsc1C=O"
+aldehyde_inchikey = "JJVIEMFQPALZOZ-UHFFFAOYSA-N"
+amine_smiles = "Nc1cccc(Br)n1"
+amine_inchikey = "BKLJUYPLUWUEOQ-UHFFFAOYSA-N"
+
+[MNOFNKXWOYJJJE-UHFFFAOYSA-N]
+imine_smiles = "CCOC(=O)c1ccc(N=Cc2scnc2C)cc1"
+aldehyde_smiles = "Cc1ncsc1C=O"
+aldehyde_inchikey = "JJVIEMFQPALZOZ-UHFFFAOYSA-N"
+amine_smiles = "CCOC(=O)c1ccc(N)cc1"
+amine_inchikey = "BLFLLBZGZJTVJG-UHFFFAOYSA-N"
+
+[SCUMABIVWIPYIW-UHFFFAOYSA-N]
+imine_smiles = "COc1ccc(OC)c(N=Cc2scnc2C)c1"
+aldehyde_smiles = "Cc1ncsc1C=O"
+aldehyde_inchikey = "JJVIEMFQPALZOZ-UHFFFAOYSA-N"
+amine_smiles = "COc1ccc(OC)c(N)c1"
+amine_inchikey = "NAZDVUBIEPVUKE-UHFFFAOYSA-N"
+
+[HRFSHIWRJWPMLO-UHFFFAOYSA-N]
+imine_smiles = "Cc1ncsc1C=Nc1ccc(C#N)cc1"
+aldehyde_smiles = "Cc1ncsc1C=O"
+aldehyde_inchikey = "JJVIEMFQPALZOZ-UHFFFAOYSA-N"
+amine_smiles = "N#Cc1ccc(N)cc1"
+amine_inchikey = "YBAZINRZQSAIAY-UHFFFAOYSA-N"
+
+[TZMYOWQEYKYGIC-UHFFFAOYSA-N]
+imine_smiles = "Cc1ncsc1C=Nc1c(Cl)cccc1Cl"
+aldehyde_smiles = "Cc1ncsc1C=O"
+aldehyde_inchikey = "JJVIEMFQPALZOZ-UHFFFAOYSA-N"
+amine_smiles = "Nc1c(Cl)cccc1Cl"
+amine_inchikey = "JDMFXJULNGEPOI-UHFFFAOYSA-N"
+
+[SPFVIDGCAHTNBW-UHFFFAOYSA-N]
+imine_smiles = "Cc1cc(N=Cc2scnc2C)n(C)n1"
+aldehyde_smiles = "Cc1ncsc1C=O"
+aldehyde_inchikey = "JJVIEMFQPALZOZ-UHFFFAOYSA-N"
+amine_smiles = "Cc1cc(N)n(C)n1"
+amine_inchikey = "ZFDGMMZLXSFNFU-UHFFFAOYSA-N"
+
+[ZPMINQOAZUELNG-UHFFFAOYSA-N]
+imine_smiles = "CCOC(=O)c1c(C)csc1N=Cc1scnc1C"
+aldehyde_smiles = "Cc1ncsc1C=O"
+aldehyde_inchikey = "JJVIEMFQPALZOZ-UHFFFAOYSA-N"
+amine_smiles = "CCOC(=O)c1c(C)csc1N"
+amine_inchikey = "ILYCZKOBLRJJSW-UHFFFAOYSA-N"
+
+[GUANZFVNFZNSCK-UHFFFAOYSA-N]
+imine_smiles = "Cc1ncsc1C=NCc1ccccc1"
+aldehyde_smiles = "Cc1ncsc1C=O"
+aldehyde_inchikey = "JJVIEMFQPALZOZ-UHFFFAOYSA-N"
+amine_smiles = "NCc1ccccc1"
+amine_inchikey = "WGQKYBSKWIADBV-UHFFFAOYSA-N"
+
+[OYNMKENXQHRRMH-UHFFFAOYSA-N]
+imine_smiles = "COC(=O)c1ccc(N=Cc2ccc(F)cc2)cc1"
+aldehyde_smiles = "O=Cc1ccc(F)cc1"
+aldehyde_inchikey = "UOQXIWFBQSVDPP-UHFFFAOYSA-N"
+amine_smiles = "COC(=O)c1ccc(N)cc1"
+amine_inchikey = "LZXXNPOYQCLXRS-UHFFFAOYSA-N"
+
+[ANHSJSUULWVOKQ-UHFFFAOYSA-N]
+imine_smiles = "CCN(CC)CCOC(=O)c1ccc(N=Cc2ccc(F)cc2)cc1"
+aldehyde_smiles = "O=Cc1ccc(F)cc1"
+aldehyde_inchikey = "UOQXIWFBQSVDPP-UHFFFAOYSA-N"
+amine_smiles = "CCN(CC)CCOC(=O)c1ccc(N)cc1"
+amine_inchikey = "MFDFERRIHVXMIY-UHFFFAOYSA-N"
+
+[INGQXRSOMXQQHG-UHFFFAOYSA-N]
+imine_smiles = "CC(C)c1ccc(N=Cc2ccc(F)cc2)cc1"
+aldehyde_smiles = "O=Cc1ccc(F)cc1"
+aldehyde_inchikey = "UOQXIWFBQSVDPP-UHFFFAOYSA-N"
+amine_smiles = "CC(C)c1ccc(N)cc1"
+amine_inchikey = "LRTFPLFDLJYEKT-UHFFFAOYSA-N"
+
+[AEZKXTGZRBHKCK-UHFFFAOYSA-N]
+imine_smiles = "CC(C)CN=Cc1ccc(F)cc1"
+aldehyde_smiles = "O=Cc1ccc(F)cc1"
+aldehyde_inchikey = "UOQXIWFBQSVDPP-UHFFFAOYSA-N"
+amine_smiles = "CC(C)CN"
+amine_inchikey = "KDSNLYIMUZNERS-UHFFFAOYSA-N"
+
+[WDQZYKNQHDSGGL-UHFFFAOYSA-N]
+imine_smiles = "Fc1ccc(C=NCCN2CCNCC2)cc1"
+aldehyde_smiles = "O=Cc1ccc(F)cc1"
+aldehyde_inchikey = "UOQXIWFBQSVDPP-UHFFFAOYSA-N"
+amine_smiles = "NCCN1CCNCC1"
+amine_inchikey = "IMUDHTPIFIBORV-UHFFFAOYSA-N"
+
+[WLOWEXAFJXHCCC-UHFFFAOYSA-N]
+imine_smiles = "Fc1ccc(C=NC(c2ccccc2)c2ccccc2)cc1"
+aldehyde_smiles = "O=Cc1ccc(F)cc1"
+aldehyde_inchikey = "UOQXIWFBQSVDPP-UHFFFAOYSA-N"
+amine_smiles = "NC(c1ccccc1)c1ccccc1"
+amine_inchikey = "MGHPNCMVUAKAIE-UHFFFAOYSA-N"
+
+[XQMRPLPNGRTPBR-UHFFFAOYSA-N]
+imine_smiles = "COc1cccc(CN=Cc2ccc(F)cc2)c1"
+aldehyde_smiles = "O=Cc1ccc(F)cc1"
+aldehyde_inchikey = "UOQXIWFBQSVDPP-UHFFFAOYSA-N"
+amine_smiles = "COc1cccc(CN)c1"
+amine_inchikey = "GRRIMVWABNHKBX-UHFFFAOYSA-N"
+
+[RONGKBNGEYZKAQ-UHFFFAOYSA-N]
+imine_smiles = "Fc1ccc(C=Nc2cccc(Br)c2)cc1"
+aldehyde_smiles = "O=Cc1ccc(F)cc1"
+aldehyde_inchikey = "UOQXIWFBQSVDPP-UHFFFAOYSA-N"
+amine_smiles = "Nc1cccc(Br)c1"
+amine_inchikey = "DHYHYLGCQVVLOQ-UHFFFAOYSA-N"
+
+[MWOVNCQTLFSKMG-UHFFFAOYSA-N]
+imine_smiles = "CC(C)c1cccc(C(C)C)c1N=Cc1ccc(F)cc1"
+aldehyde_smiles = "O=Cc1ccc(F)cc1"
+aldehyde_inchikey = "UOQXIWFBQSVDPP-UHFFFAOYSA-N"
+amine_smiles = "CC(C)c1cccc(C(C)C)c1N"
+amine_inchikey = "WKBALTUBRZPIPZ-UHFFFAOYSA-N"
+
+[UHUSCDXBYAHOPJ-UHFFFAOYSA-N]
+imine_smiles = "CN(C)CCCN=Cc1ccc(F)cc1"
+aldehyde_smiles = "O=Cc1ccc(F)cc1"
+aldehyde_inchikey = "UOQXIWFBQSVDPP-UHFFFAOYSA-N"
+amine_smiles = "CN(C)CCCN"
+amine_inchikey = "IUNMPGNGSSIWFP-UHFFFAOYSA-N"
+
+[MDJZKTPEHRZEKE-UHFFFAOYSA-N]
+imine_smiles = "Fc1ccc(C=Nc2ccc(F)c(F)c2)cc1"
+aldehyde_smiles = "O=Cc1ccc(F)cc1"
+aldehyde_inchikey = "UOQXIWFBQSVDPP-UHFFFAOYSA-N"
+amine_smiles = "Nc1ccc(F)c(F)c1"
+amine_inchikey = "AXNUZKSSQHTNPZ-UHFFFAOYSA-N"
+
+[CZMNQIZYIPBVFH-UHFFFAOYSA-N]
+imine_smiles = "CCCCCCCN=Cc1ccc(F)cc1"
+aldehyde_smiles = "O=Cc1ccc(F)cc1"
+aldehyde_inchikey = "UOQXIWFBQSVDPP-UHFFFAOYSA-N"
+amine_smiles = "CCCCCCCN"
+amine_inchikey = "WJYIASZWHGOTOU-UHFFFAOYSA-N"
+
+[NJRXHLSDBXJDQB-UHFFFAOYSA-N]
+imine_smiles = "Fc1ccc(C=Nc2cccc(Br)n2)cc1"
+aldehyde_smiles = "O=Cc1ccc(F)cc1"
+aldehyde_inchikey = "UOQXIWFBQSVDPP-UHFFFAOYSA-N"
+amine_smiles = "Nc1cccc(Br)n1"
+amine_inchikey = "BKLJUYPLUWUEOQ-UHFFFAOYSA-N"
+
+[LFEWMDYDRJCFTL-UHFFFAOYSA-N]
+imine_smiles = "CCOC(=O)c1ccc(N=Cc2ccc(F)cc2)cc1"
+aldehyde_smiles = "O=Cc1ccc(F)cc1"
+aldehyde_inchikey = "UOQXIWFBQSVDPP-UHFFFAOYSA-N"
+amine_smiles = "CCOC(=O)c1ccc(N)cc1"
+amine_inchikey = "BLFLLBZGZJTVJG-UHFFFAOYSA-N"
+
+[OAALVZZNTSHIBA-UHFFFAOYSA-N]
+imine_smiles = "COc1ccc(OC)c(N=Cc2ccc(F)cc2)c1"
+aldehyde_smiles = "O=Cc1ccc(F)cc1"
+aldehyde_inchikey = "UOQXIWFBQSVDPP-UHFFFAOYSA-N"
+amine_smiles = "COc1ccc(OC)c(N)c1"
+amine_inchikey = "NAZDVUBIEPVUKE-UHFFFAOYSA-N"
+
+[HEULZTAKOVCOBQ-UHFFFAOYSA-N]
+imine_smiles = "N#Cc1ccc(N=Cc2ccc(F)cc2)cc1"
+aldehyde_smiles = "O=Cc1ccc(F)cc1"
+aldehyde_inchikey = "UOQXIWFBQSVDPP-UHFFFAOYSA-N"
+amine_smiles = "N#Cc1ccc(N)cc1"
+amine_inchikey = "YBAZINRZQSAIAY-UHFFFAOYSA-N"
+
+[BXRXYYNEPHMEJE-UHFFFAOYSA-N]
+imine_smiles = "Fc1ccc(C=Nc2c(Cl)cccc2Cl)cc1"
+aldehyde_smiles = "O=Cc1ccc(F)cc1"
+aldehyde_inchikey = "UOQXIWFBQSVDPP-UHFFFAOYSA-N"
+amine_smiles = "Nc1c(Cl)cccc1Cl"
+amine_inchikey = "JDMFXJULNGEPOI-UHFFFAOYSA-N"
+
+[YXOXNCBAUVIPQC-UHFFFAOYSA-N]
+imine_smiles = "Cc1cc(N=Cc2ccc(F)cc2)n(C)n1"
+aldehyde_smiles = "O=Cc1ccc(F)cc1"
+aldehyde_inchikey = "UOQXIWFBQSVDPP-UHFFFAOYSA-N"
+amine_smiles = "Cc1cc(N)n(C)n1"
+amine_inchikey = "ZFDGMMZLXSFNFU-UHFFFAOYSA-N"
+
+[AMSWUUMGBVYWAC-UHFFFAOYSA-N]
+imine_smiles = "CCOC(=O)c1c(C)csc1N=Cc1ccc(F)cc1"
+aldehyde_smiles = "O=Cc1ccc(F)cc1"
+aldehyde_inchikey = "UOQXIWFBQSVDPP-UHFFFAOYSA-N"
+amine_smiles = "CCOC(=O)c1c(C)csc1N"
+amine_inchikey = "ILYCZKOBLRJJSW-UHFFFAOYSA-N"
+
+[HABFBCQZUWJBIJ-UHFFFAOYSA-N]
+imine_smiles = "Fc1ccc(C=NCc2ccccc2)cc1"
+aldehyde_smiles = "O=Cc1ccc(F)cc1"
+aldehyde_inchikey = "UOQXIWFBQSVDPP-UHFFFAOYSA-N"
+amine_smiles = "NCc1ccccc1"
+amine_inchikey = "WGQKYBSKWIADBV-UHFFFAOYSA-N"
+
+[MJJASYLWKZHPJA-UHFFFAOYSA-N]
+imine_smiles = "COC(=O)c1ccc(N=Cc2ccc(F)c([N+](=O)[O-])c2)cc1"
+aldehyde_smiles = "O=Cc1ccc(F)c([N+](=O)[O-])c1"
+aldehyde_inchikey = "ILKWFRCNNILIJW-UHFFFAOYSA-N"
+amine_smiles = "COC(=O)c1ccc(N)cc1"
+amine_inchikey = "LZXXNPOYQCLXRS-UHFFFAOYSA-N"
+
+[LLKNUZKMJXGKNK-UHFFFAOYSA-N]
+imine_smiles = "CCN(CC)CCOC(=O)c1ccc(N=Cc2ccc(F)c([N+](=O)[O-])c2)cc1"
+aldehyde_smiles = "O=Cc1ccc(F)c([N+](=O)[O-])c1"
+aldehyde_inchikey = "ILKWFRCNNILIJW-UHFFFAOYSA-N"
+amine_smiles = "CCN(CC)CCOC(=O)c1ccc(N)cc1"
+amine_inchikey = "MFDFERRIHVXMIY-UHFFFAOYSA-N"
+
+[GQCFLCRHJIVTBC-UHFFFAOYSA-N]
+imine_smiles = "CC(C)c1ccc(N=Cc2ccc(F)c([N+](=O)[O-])c2)cc1"
+aldehyde_smiles = "O=Cc1ccc(F)c([N+](=O)[O-])c1"
+aldehyde_inchikey = "ILKWFRCNNILIJW-UHFFFAOYSA-N"
+amine_smiles = "CC(C)c1ccc(N)cc1"
+amine_inchikey = "LRTFPLFDLJYEKT-UHFFFAOYSA-N"
+
+[CJKGGYCFRLGPJG-UHFFFAOYSA-N]
+imine_smiles = "CC(C)CN=Cc1ccc(F)c([N+](=O)[O-])c1"
+aldehyde_smiles = "O=Cc1ccc(F)c([N+](=O)[O-])c1"
+aldehyde_inchikey = "ILKWFRCNNILIJW-UHFFFAOYSA-N"
+amine_smiles = "CC(C)CN"
+amine_inchikey = "KDSNLYIMUZNERS-UHFFFAOYSA-N"
+
+[DXPTWVUBFYKVSY-UHFFFAOYSA-N]
+imine_smiles = "O=[N+]([O-])c1cc(C=NCCN2CCNCC2)ccc1F"
+aldehyde_smiles = "O=Cc1ccc(F)c([N+](=O)[O-])c1"
+aldehyde_inchikey = "ILKWFRCNNILIJW-UHFFFAOYSA-N"
+amine_smiles = "NCCN1CCNCC1"
+amine_inchikey = "IMUDHTPIFIBORV-UHFFFAOYSA-N"
+
+[WWOYCYBLAJDLMI-UHFFFAOYSA-N]
+imine_smiles = "O=[N+]([O-])c1cc(C=NC(c2ccccc2)c2ccccc2)ccc1F"
+aldehyde_smiles = "O=Cc1ccc(F)c([N+](=O)[O-])c1"
+aldehyde_inchikey = "ILKWFRCNNILIJW-UHFFFAOYSA-N"
+amine_smiles = "NC(c1ccccc1)c1ccccc1"
+amine_inchikey = "MGHPNCMVUAKAIE-UHFFFAOYSA-N"
+
+[ILGYXYPOUBDKBG-UHFFFAOYSA-N]
+imine_smiles = "COc1cccc(CN=Cc2ccc(F)c([N+](=O)[O-])c2)c1"
+aldehyde_smiles = "O=Cc1ccc(F)c([N+](=O)[O-])c1"
+aldehyde_inchikey = "ILKWFRCNNILIJW-UHFFFAOYSA-N"
+amine_smiles = "COc1cccc(CN)c1"
+amine_inchikey = "GRRIMVWABNHKBX-UHFFFAOYSA-N"
+
+[LJHHBVJCGHYRJL-UHFFFAOYSA-N]
+imine_smiles = "O=[N+]([O-])c1cc(C=Nc2cccc(Br)c2)ccc1F"
+aldehyde_smiles = "O=Cc1ccc(F)c([N+](=O)[O-])c1"
+aldehyde_inchikey = "ILKWFRCNNILIJW-UHFFFAOYSA-N"
+amine_smiles = "Nc1cccc(Br)c1"
+amine_inchikey = "DHYHYLGCQVVLOQ-UHFFFAOYSA-N"
+
+[UVEWAFGVTZGKHD-UHFFFAOYSA-N]
+imine_smiles = "CC(C)c1cccc(C(C)C)c1N=Cc1ccc(F)c([N+](=O)[O-])c1"
+aldehyde_smiles = "O=Cc1ccc(F)c([N+](=O)[O-])c1"
+aldehyde_inchikey = "ILKWFRCNNILIJW-UHFFFAOYSA-N"
+amine_smiles = "CC(C)c1cccc(C(C)C)c1N"
+amine_inchikey = "WKBALTUBRZPIPZ-UHFFFAOYSA-N"
+
+[HUROETBCMXWJLZ-UHFFFAOYSA-N]
+imine_smiles = "CN(C)CCCN=Cc1ccc(F)c([N+](=O)[O-])c1"
+aldehyde_smiles = "O=Cc1ccc(F)c([N+](=O)[O-])c1"
+aldehyde_inchikey = "ILKWFRCNNILIJW-UHFFFAOYSA-N"
+amine_smiles = "CN(C)CCCN"
+amine_inchikey = "IUNMPGNGSSIWFP-UHFFFAOYSA-N"
+
+[KOBLBTLNQMWFQK-UHFFFAOYSA-N]
+imine_smiles = "O=[N+]([O-])c1cc(C=Nc2ccc(F)c(F)c2)ccc1F"
+aldehyde_smiles = "O=Cc1ccc(F)c([N+](=O)[O-])c1"
+aldehyde_inchikey = "ILKWFRCNNILIJW-UHFFFAOYSA-N"
+amine_smiles = "Nc1ccc(F)c(F)c1"
+amine_inchikey = "AXNUZKSSQHTNPZ-UHFFFAOYSA-N"
+
+[AEIKOXDFNQGONH-UHFFFAOYSA-N]
+imine_smiles = "CCCCCCCN=Cc1ccc(F)c([N+](=O)[O-])c1"
+aldehyde_smiles = "O=Cc1ccc(F)c([N+](=O)[O-])c1"
+aldehyde_inchikey = "ILKWFRCNNILIJW-UHFFFAOYSA-N"
+amine_smiles = "CCCCCCCN"
+amine_inchikey = "WJYIASZWHGOTOU-UHFFFAOYSA-N"
+
+[RFHOENHUBJTVEV-UHFFFAOYSA-N]
+imine_smiles = "O=[N+]([O-])c1cc(C=Nc2cccc(Br)n2)ccc1F"
+aldehyde_smiles = "O=Cc1ccc(F)c([N+](=O)[O-])c1"
+aldehyde_inchikey = "ILKWFRCNNILIJW-UHFFFAOYSA-N"
+amine_smiles = "Nc1cccc(Br)n1"
+amine_inchikey = "BKLJUYPLUWUEOQ-UHFFFAOYSA-N"
+
+[IAZSBHQKQZQNEG-UHFFFAOYSA-N]
+imine_smiles = "CCOC(=O)c1ccc(N=Cc2ccc(F)c([N+](=O)[O-])c2)cc1"
+aldehyde_smiles = "O=Cc1ccc(F)c([N+](=O)[O-])c1"
+aldehyde_inchikey = "ILKWFRCNNILIJW-UHFFFAOYSA-N"
+amine_smiles = "CCOC(=O)c1ccc(N)cc1"
+amine_inchikey = "BLFLLBZGZJTVJG-UHFFFAOYSA-N"
+
+[WCMZGCAVRQVICV-UHFFFAOYSA-N]
+imine_smiles = "COc1ccc(OC)c(N=Cc2ccc(F)c([N+](=O)[O-])c2)c1"
+aldehyde_smiles = "O=Cc1ccc(F)c([N+](=O)[O-])c1"
+aldehyde_inchikey = "ILKWFRCNNILIJW-UHFFFAOYSA-N"
+amine_smiles = "COc1ccc(OC)c(N)c1"
+amine_inchikey = "NAZDVUBIEPVUKE-UHFFFAOYSA-N"
+
+[QWYRPOVBOHCCOX-UHFFFAOYSA-N]
+imine_smiles = "N#Cc1ccc(N=Cc2ccc(F)c([N+](=O)[O-])c2)cc1"
+aldehyde_smiles = "O=Cc1ccc(F)c([N+](=O)[O-])c1"
+aldehyde_inchikey = "ILKWFRCNNILIJW-UHFFFAOYSA-N"
+amine_smiles = "N#Cc1ccc(N)cc1"
+amine_inchikey = "YBAZINRZQSAIAY-UHFFFAOYSA-N"
+
+[SVAXDXVWVIJJAX-UHFFFAOYSA-N]
+imine_smiles = "O=[N+]([O-])c1cc(C=Nc2c(Cl)cccc2Cl)ccc1F"
+aldehyde_smiles = "O=Cc1ccc(F)c([N+](=O)[O-])c1"
+aldehyde_inchikey = "ILKWFRCNNILIJW-UHFFFAOYSA-N"
+amine_smiles = "Nc1c(Cl)cccc1Cl"
+amine_inchikey = "JDMFXJULNGEPOI-UHFFFAOYSA-N"
+
+[HKEXJVAHFXLVDC-UHFFFAOYSA-N]
+imine_smiles = "Cc1cc(N=Cc2ccc(F)c([N+](=O)[O-])c2)n(C)n1"
+aldehyde_smiles = "O=Cc1ccc(F)c([N+](=O)[O-])c1"
+aldehyde_inchikey = "ILKWFRCNNILIJW-UHFFFAOYSA-N"
+amine_smiles = "Cc1cc(N)n(C)n1"
+amine_inchikey = "ZFDGMMZLXSFNFU-UHFFFAOYSA-N"
+
+[YCVKZLPRTZREHZ-UHFFFAOYSA-N]
+imine_smiles = "CCOC(=O)c1c(C)csc1N=Cc1ccc(F)c([N+](=O)[O-])c1"
+aldehyde_smiles = "O=Cc1ccc(F)c([N+](=O)[O-])c1"
+aldehyde_inchikey = "ILKWFRCNNILIJW-UHFFFAOYSA-N"
+amine_smiles = "CCOC(=O)c1c(C)csc1N"
+amine_inchikey = "ILYCZKOBLRJJSW-UHFFFAOYSA-N"
+
+[CISZJQMPFGJESB-UHFFFAOYSA-N]
+imine_smiles = "O=[N+]([O-])c1cc(C=NCc2ccccc2)ccc1F"
+aldehyde_smiles = "O=Cc1ccc(F)c([N+](=O)[O-])c1"
+aldehyde_inchikey = "ILKWFRCNNILIJW-UHFFFAOYSA-N"
+amine_smiles = "NCc1ccccc1"
+amine_inchikey = "WGQKYBSKWIADBV-UHFFFAOYSA-N"
+
+[YDJSCWZSXGBLCQ-UHFFFAOYSA-N]
+imine_smiles = "COC(=O)c1ccc(N=Cc2cccc(C)c2O)cc1"
+aldehyde_smiles = "Cc1cccc(C=O)c1O"
+aldehyde_inchikey = "IPPQNXSAJZOTJZ-UHFFFAOYSA-N"
+amine_smiles = "COC(=O)c1ccc(N)cc1"
+amine_inchikey = "LZXXNPOYQCLXRS-UHFFFAOYSA-N"
+
+[OIFNDLBBDRZXHV-UHFFFAOYSA-N]
+imine_smiles = "CCN(CC)CCOC(=O)c1ccc(N=Cc2cccc(C)c2O)cc1"
+aldehyde_smiles = "Cc1cccc(C=O)c1O"
+aldehyde_inchikey = "IPPQNXSAJZOTJZ-UHFFFAOYSA-N"
+amine_smiles = "CCN(CC)CCOC(=O)c1ccc(N)cc1"
+amine_inchikey = "MFDFERRIHVXMIY-UHFFFAOYSA-N"
+
+[GOGNRMLJEZMTMD-UHFFFAOYSA-N]
+imine_smiles = "Cc1cccc(C=Nc2ccc(C(C)C)cc2)c1O"
+aldehyde_smiles = "Cc1cccc(C=O)c1O"
+aldehyde_inchikey = "IPPQNXSAJZOTJZ-UHFFFAOYSA-N"
+amine_smiles = "CC(C)c1ccc(N)cc1"
+amine_inchikey = "LRTFPLFDLJYEKT-UHFFFAOYSA-N"
+
+[ZNMLEJDLEFQAOR-UHFFFAOYSA-N]
+imine_smiles = "Cc1cccc(C=NCC(C)C)c1O"
+aldehyde_smiles = "Cc1cccc(C=O)c1O"
+aldehyde_inchikey = "IPPQNXSAJZOTJZ-UHFFFAOYSA-N"
+amine_smiles = "CC(C)CN"
+amine_inchikey = "KDSNLYIMUZNERS-UHFFFAOYSA-N"
+
+[CLOJUBZQMYGVJQ-UHFFFAOYSA-N]
+imine_smiles = "Cc1cccc(C=NCCN2CCNCC2)c1O"
+aldehyde_smiles = "Cc1cccc(C=O)c1O"
+aldehyde_inchikey = "IPPQNXSAJZOTJZ-UHFFFAOYSA-N"
+amine_smiles = "NCCN1CCNCC1"
+amine_inchikey = "IMUDHTPIFIBORV-UHFFFAOYSA-N"
+
+[VKQYZOWXMUEXCI-UHFFFAOYSA-N]
+imine_smiles = "Cc1cccc(C=NC(c2ccccc2)c2ccccc2)c1O"
+aldehyde_smiles = "Cc1cccc(C=O)c1O"
+aldehyde_inchikey = "IPPQNXSAJZOTJZ-UHFFFAOYSA-N"
+amine_smiles = "NC(c1ccccc1)c1ccccc1"
+amine_inchikey = "MGHPNCMVUAKAIE-UHFFFAOYSA-N"
+
+[KRFYPCVFWSUARS-UHFFFAOYSA-N]
+imine_smiles = "COc1cccc(CN=Cc2cccc(C)c2O)c1"
+aldehyde_smiles = "Cc1cccc(C=O)c1O"
+aldehyde_inchikey = "IPPQNXSAJZOTJZ-UHFFFAOYSA-N"
+amine_smiles = "COc1cccc(CN)c1"
+amine_inchikey = "GRRIMVWABNHKBX-UHFFFAOYSA-N"
+
+[BSGSPFDKRAHJMP-UHFFFAOYSA-N]
+imine_smiles = "Cc1cccc(C=Nc2cccc(Br)c2)c1O"
+aldehyde_smiles = "Cc1cccc(C=O)c1O"
+aldehyde_inchikey = "IPPQNXSAJZOTJZ-UHFFFAOYSA-N"
+amine_smiles = "Nc1cccc(Br)c1"
+amine_inchikey = "DHYHYLGCQVVLOQ-UHFFFAOYSA-N"
+
+[JAMLJLKYKYJDKR-UHFFFAOYSA-N]
+imine_smiles = "Cc1cccc(C=Nc2c(C(C)C)cccc2C(C)C)c1O"
+aldehyde_smiles = "Cc1cccc(C=O)c1O"
+aldehyde_inchikey = "IPPQNXSAJZOTJZ-UHFFFAOYSA-N"
+amine_smiles = "CC(C)c1cccc(C(C)C)c1N"
+amine_inchikey = "WKBALTUBRZPIPZ-UHFFFAOYSA-N"
+
+[HBQOZGHQDDHYMB-UHFFFAOYSA-N]
+imine_smiles = "Cc1cccc(C=NCCCN(C)C)c1O"
+aldehyde_smiles = "Cc1cccc(C=O)c1O"
+aldehyde_inchikey = "IPPQNXSAJZOTJZ-UHFFFAOYSA-N"
+amine_smiles = "CN(C)CCCN"
+amine_inchikey = "IUNMPGNGSSIWFP-UHFFFAOYSA-N"
+
+[YRTOBKIDTWTUCV-UHFFFAOYSA-N]
+imine_smiles = "Cc1cccc(C=Nc2ccc(F)c(F)c2)c1O"
+aldehyde_smiles = "Cc1cccc(C=O)c1O"
+aldehyde_inchikey = "IPPQNXSAJZOTJZ-UHFFFAOYSA-N"
+amine_smiles = "Nc1ccc(F)c(F)c1"
+amine_inchikey = "AXNUZKSSQHTNPZ-UHFFFAOYSA-N"
+
+[CJAZLDVMTUBBLW-UHFFFAOYSA-N]
+imine_smiles = "CCCCCCCN=Cc1cccc(C)c1O"
+aldehyde_smiles = "Cc1cccc(C=O)c1O"
+aldehyde_inchikey = "IPPQNXSAJZOTJZ-UHFFFAOYSA-N"
+amine_smiles = "CCCCCCCN"
+amine_inchikey = "WJYIASZWHGOTOU-UHFFFAOYSA-N"
+
+[OAEGOCKNUKOFOS-UHFFFAOYSA-N]
+imine_smiles = "Cc1cccc(C=Nc2cccc(Br)n2)c1O"
+aldehyde_smiles = "Cc1cccc(C=O)c1O"
+aldehyde_inchikey = "IPPQNXSAJZOTJZ-UHFFFAOYSA-N"
+amine_smiles = "Nc1cccc(Br)n1"
+amine_inchikey = "BKLJUYPLUWUEOQ-UHFFFAOYSA-N"
+
+[NWJGMENXFVQIDI-UHFFFAOYSA-N]
+imine_smiles = "CCOC(=O)c1ccc(N=Cc2cccc(C)c2O)cc1"
+aldehyde_smiles = "Cc1cccc(C=O)c1O"
+aldehyde_inchikey = "IPPQNXSAJZOTJZ-UHFFFAOYSA-N"
+amine_smiles = "CCOC(=O)c1ccc(N)cc1"
+amine_inchikey = "BLFLLBZGZJTVJG-UHFFFAOYSA-N"
+
+[XPUHUHVLXJPDSJ-UHFFFAOYSA-N]
+imine_smiles = "COc1ccc(OC)c(N=Cc2cccc(C)c2O)c1"
+aldehyde_smiles = "Cc1cccc(C=O)c1O"
+aldehyde_inchikey = "IPPQNXSAJZOTJZ-UHFFFAOYSA-N"
+amine_smiles = "COc1ccc(OC)c(N)c1"
+amine_inchikey = "NAZDVUBIEPVUKE-UHFFFAOYSA-N"
+
+[LEUFBQUPTJORSG-UHFFFAOYSA-N]
+imine_smiles = "Cc1cccc(C=Nc2ccc(C#N)cc2)c1O"
+aldehyde_smiles = "Cc1cccc(C=O)c1O"
+aldehyde_inchikey = "IPPQNXSAJZOTJZ-UHFFFAOYSA-N"
+amine_smiles = "N#Cc1ccc(N)cc1"
+amine_inchikey = "YBAZINRZQSAIAY-UHFFFAOYSA-N"
+
+[LHLHYIZNEZDDTO-UHFFFAOYSA-N]
+imine_smiles = "Cc1cccc(C=Nc2c(Cl)cccc2Cl)c1O"
+aldehyde_smiles = "Cc1cccc(C=O)c1O"
+aldehyde_inchikey = "IPPQNXSAJZOTJZ-UHFFFAOYSA-N"
+amine_smiles = "Nc1c(Cl)cccc1Cl"
+amine_inchikey = "JDMFXJULNGEPOI-UHFFFAOYSA-N"
+
+[RFBBQEZQUFDPKT-UHFFFAOYSA-N]
+imine_smiles = "Cc1cc(N=Cc2cccc(C)c2O)n(C)n1"
+aldehyde_smiles = "Cc1cccc(C=O)c1O"
+aldehyde_inchikey = "IPPQNXSAJZOTJZ-UHFFFAOYSA-N"
+amine_smiles = "Cc1cc(N)n(C)n1"
+amine_inchikey = "ZFDGMMZLXSFNFU-UHFFFAOYSA-N"
+
+[QRASDZJKNBKDHS-UHFFFAOYSA-N]
+imine_smiles = "CCOC(=O)c1c(C)csc1N=Cc1cccc(C)c1O"
+aldehyde_smiles = "Cc1cccc(C=O)c1O"
+aldehyde_inchikey = "IPPQNXSAJZOTJZ-UHFFFAOYSA-N"
+amine_smiles = "CCOC(=O)c1c(C)csc1N"
+amine_inchikey = "ILYCZKOBLRJJSW-UHFFFAOYSA-N"
+
+[BHKFIOIMUBBRPB-UHFFFAOYSA-N]
+imine_smiles = "Cc1cccc(C=NCc2ccccc2)c1O"
+aldehyde_smiles = "Cc1cccc(C=O)c1O"
+aldehyde_inchikey = "IPPQNXSAJZOTJZ-UHFFFAOYSA-N"
+amine_smiles = "NCc1ccccc1"
+amine_inchikey = "WGQKYBSKWIADBV-UHFFFAOYSA-N"
+
+[IBAGZBKTWQBEJS-UHFFFAOYSA-N]
+imine_smiles = "CCOc1cc(C=Nc2ccc(C(=O)OC)cc2)ccc1O"
+aldehyde_smiles = "CCOc1cc(C=O)ccc1O"
+aldehyde_inchikey = "CBOQJANXLMLOSS-UHFFFAOYSA-N"
+amine_smiles = "COC(=O)c1ccc(N)cc1"
+amine_inchikey = "LZXXNPOYQCLXRS-UHFFFAOYSA-N"
+
+[WHEHOCKJCXQBHR-UHFFFAOYSA-N]
+imine_smiles = "CCOc1cc(C=Nc2ccc(C(=O)OCCN(CC)CC)cc2)ccc1O"
+aldehyde_smiles = "CCOc1cc(C=O)ccc1O"
+aldehyde_inchikey = "CBOQJANXLMLOSS-UHFFFAOYSA-N"
+amine_smiles = "CCN(CC)CCOC(=O)c1ccc(N)cc1"
+amine_inchikey = "MFDFERRIHVXMIY-UHFFFAOYSA-N"
+
+[INPDIAXCABLODP-UHFFFAOYSA-N]
+imine_smiles = "CCOc1cc(C=Nc2ccc(C(C)C)cc2)ccc1O"
+aldehyde_smiles = "CCOc1cc(C=O)ccc1O"
+aldehyde_inchikey = "CBOQJANXLMLOSS-UHFFFAOYSA-N"
+amine_smiles = "CC(C)c1ccc(N)cc1"
+amine_inchikey = "LRTFPLFDLJYEKT-UHFFFAOYSA-N"
+
+[GAQXBOFEYZRTCF-UHFFFAOYSA-N]
+imine_smiles = "CCOc1cc(C=NCC(C)C)ccc1O"
+aldehyde_smiles = "CCOc1cc(C=O)ccc1O"
+aldehyde_inchikey = "CBOQJANXLMLOSS-UHFFFAOYSA-N"
+amine_smiles = "CC(C)CN"
+amine_inchikey = "KDSNLYIMUZNERS-UHFFFAOYSA-N"
+
+[BGBHQKIOSPOBHF-UHFFFAOYSA-N]
+imine_smiles = "CCOc1cc(C=NCCN2CCNCC2)ccc1O"
+aldehyde_smiles = "CCOc1cc(C=O)ccc1O"
+aldehyde_inchikey = "CBOQJANXLMLOSS-UHFFFAOYSA-N"
+amine_smiles = "NCCN1CCNCC1"
+amine_inchikey = "IMUDHTPIFIBORV-UHFFFAOYSA-N"
+
+[CCSRXRAISPXGMT-UHFFFAOYSA-N]
+imine_smiles = "CCOc1cc(C=NC(c2ccccc2)c2ccccc2)ccc1O"
+aldehyde_smiles = "CCOc1cc(C=O)ccc1O"
+aldehyde_inchikey = "CBOQJANXLMLOSS-UHFFFAOYSA-N"
+amine_smiles = "NC(c1ccccc1)c1ccccc1"
+amine_inchikey = "MGHPNCMVUAKAIE-UHFFFAOYSA-N"
+
+[DUZXZIBHYGDEOM-UHFFFAOYSA-N]
+imine_smiles = "CCOc1cc(C=NCc2cccc(OC)c2)ccc1O"
+aldehyde_smiles = "CCOc1cc(C=O)ccc1O"
+aldehyde_inchikey = "CBOQJANXLMLOSS-UHFFFAOYSA-N"
+amine_smiles = "COc1cccc(CN)c1"
+amine_inchikey = "GRRIMVWABNHKBX-UHFFFAOYSA-N"
+
+[ZHNIYSMDUZYEOF-UHFFFAOYSA-N]
+imine_smiles = "CCOc1cc(C=Nc2cccc(Br)c2)ccc1O"
+aldehyde_smiles = "CCOc1cc(C=O)ccc1O"
+aldehyde_inchikey = "CBOQJANXLMLOSS-UHFFFAOYSA-N"
+amine_smiles = "Nc1cccc(Br)c1"
+amine_inchikey = "DHYHYLGCQVVLOQ-UHFFFAOYSA-N"
+
+[WDUHRNGCBQKLNI-UHFFFAOYSA-N]
+imine_smiles = "CCOc1cc(C=Nc2c(C(C)C)cccc2C(C)C)ccc1O"
+aldehyde_smiles = "CCOc1cc(C=O)ccc1O"
+aldehyde_inchikey = "CBOQJANXLMLOSS-UHFFFAOYSA-N"
+amine_smiles = "CC(C)c1cccc(C(C)C)c1N"
+amine_inchikey = "WKBALTUBRZPIPZ-UHFFFAOYSA-N"
+
+[UEQKDOOQWBGUJO-UHFFFAOYSA-N]
+imine_smiles = "CCOc1cc(C=NCCCN(C)C)ccc1O"
+aldehyde_smiles = "CCOc1cc(C=O)ccc1O"
+aldehyde_inchikey = "CBOQJANXLMLOSS-UHFFFAOYSA-N"
+amine_smiles = "CN(C)CCCN"
+amine_inchikey = "IUNMPGNGSSIWFP-UHFFFAOYSA-N"
+
+[YCUNYKNHIRHTTG-UHFFFAOYSA-N]
+imine_smiles = "CCOc1cc(C=Nc2ccc(F)c(F)c2)ccc1O"
+aldehyde_smiles = "CCOc1cc(C=O)ccc1O"
+aldehyde_inchikey = "CBOQJANXLMLOSS-UHFFFAOYSA-N"
+amine_smiles = "Nc1ccc(F)c(F)c1"
+amine_inchikey = "AXNUZKSSQHTNPZ-UHFFFAOYSA-N"
+
+[DGIQGMYXKBZTLW-UHFFFAOYSA-N]
+imine_smiles = "CCCCCCCN=Cc1ccc(O)c(OCC)c1"
+aldehyde_smiles = "CCOc1cc(C=O)ccc1O"
+aldehyde_inchikey = "CBOQJANXLMLOSS-UHFFFAOYSA-N"
+amine_smiles = "CCCCCCCN"
+amine_inchikey = "WJYIASZWHGOTOU-UHFFFAOYSA-N"
+
+[TVHOJKOVNCHQEV-UHFFFAOYSA-N]
+imine_smiles = "CCOc1cc(C=Nc2cccc(Br)n2)ccc1O"
+aldehyde_smiles = "CCOc1cc(C=O)ccc1O"
+aldehyde_inchikey = "CBOQJANXLMLOSS-UHFFFAOYSA-N"
+amine_smiles = "Nc1cccc(Br)n1"
+amine_inchikey = "BKLJUYPLUWUEOQ-UHFFFAOYSA-N"
+
+[PUPAUXUCCBJVAE-UHFFFAOYSA-N]
+imine_smiles = "CCOC(=O)c1ccc(N=Cc2ccc(O)c(OCC)c2)cc1"
+aldehyde_smiles = "CCOc1cc(C=O)ccc1O"
+aldehyde_inchikey = "CBOQJANXLMLOSS-UHFFFAOYSA-N"
+amine_smiles = "CCOC(=O)c1ccc(N)cc1"
+amine_inchikey = "BLFLLBZGZJTVJG-UHFFFAOYSA-N"
+
+[UFKZAYCLXUSNAP-UHFFFAOYSA-N]
+imine_smiles = "CCOc1cc(C=Nc2cc(OC)ccc2OC)ccc1O"
+aldehyde_smiles = "CCOc1cc(C=O)ccc1O"
+aldehyde_inchikey = "CBOQJANXLMLOSS-UHFFFAOYSA-N"
+amine_smiles = "COc1ccc(OC)c(N)c1"
+amine_inchikey = "NAZDVUBIEPVUKE-UHFFFAOYSA-N"
+
+[ANJIODMXAGZNNJ-UHFFFAOYSA-N]
+imine_smiles = "CCOc1cc(C=Nc2ccc(C#N)cc2)ccc1O"
+aldehyde_smiles = "CCOc1cc(C=O)ccc1O"
+aldehyde_inchikey = "CBOQJANXLMLOSS-UHFFFAOYSA-N"
+amine_smiles = "N#Cc1ccc(N)cc1"
+amine_inchikey = "YBAZINRZQSAIAY-UHFFFAOYSA-N"
+
+[VIKOIPDENXDEAL-UHFFFAOYSA-N]
+imine_smiles = "CCOc1cc(C=Nc2c(Cl)cccc2Cl)ccc1O"
+aldehyde_smiles = "CCOc1cc(C=O)ccc1O"
+aldehyde_inchikey = "CBOQJANXLMLOSS-UHFFFAOYSA-N"
+amine_smiles = "Nc1c(Cl)cccc1Cl"
+amine_inchikey = "JDMFXJULNGEPOI-UHFFFAOYSA-N"
+
+[KDDNPNLNFCSRKR-UHFFFAOYSA-N]
+imine_smiles = "CCOc1cc(C=Nc2cc(C)nn2C)ccc1O"
+aldehyde_smiles = "CCOc1cc(C=O)ccc1O"
+aldehyde_inchikey = "CBOQJANXLMLOSS-UHFFFAOYSA-N"
+amine_smiles = "Cc1cc(N)n(C)n1"
+amine_inchikey = "ZFDGMMZLXSFNFU-UHFFFAOYSA-N"
+
+[XQDPIVCQPSKNRR-UHFFFAOYSA-N]
+imine_smiles = "CCOC(=O)c1c(C)csc1N=Cc1ccc(O)c(OCC)c1"
+aldehyde_smiles = "CCOc1cc(C=O)ccc1O"
+aldehyde_inchikey = "CBOQJANXLMLOSS-UHFFFAOYSA-N"
+amine_smiles = "CCOC(=O)c1c(C)csc1N"
+amine_inchikey = "ILYCZKOBLRJJSW-UHFFFAOYSA-N"
+
+[MEVKDJMWCIJELN-UHFFFAOYSA-N]
+imine_smiles = "CCOc1cc(C=NCc2ccccc2)ccc1O"
+aldehyde_smiles = "CCOc1cc(C=O)ccc1O"
+aldehyde_inchikey = "CBOQJANXLMLOSS-UHFFFAOYSA-N"
+amine_smiles = "NCc1ccccc1"
+amine_inchikey = "WGQKYBSKWIADBV-UHFFFAOYSA-N"
